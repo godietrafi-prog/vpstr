@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:17:43Z",
+  "updated": "2026-11-30T17:55:19Z",
   "items": [
     {
       "title": "Nationally determined contributions that threaten African pastoral livelihoods will be ineffective for climate change mitigation",
@@ -202,12 +202,22 @@
       "screen": "left"
     },
     {
-      "title": "Mechanism-driven design of bio-inspired edible coatings exhibiting self-healing functionality",
-      "abstract": "Food spoilage and post-harvest losses remain persistent challenges for global food systems, undermining food security, sustainability goals, and supply chain efficiency. Although conventional edible coatings have emerged as an effective strategy to slow deterioration, their protective function is often short-lived, as mechanical damage or microcrack formation can irreversibly compromises barrier performance. To address this limitation, this review aims to characterize and evaluate bio-inspired self-healing edible coatings that emulate repair mechanisms found in natural systems, such as plant cuticles, hydrogels, mucus layers, and biological tissues. Recent advances in self-healing edible coatings with particular emphasis on their biological inspiration, material selection, and healing mechanisms are summarized. Polysaccharide, protein, lipid, and hybrid biopolymer systems are examined alongside physical and chemical healing pathways, including moisture-induced chain mobility, hydrogen bonding, ionic crosslinking, dynamic covalent interactions, catechol-mediated adhesion, and enzyme-assisted repair. The implications of these mechanisms for crack closure, gas and moisture barrier restoration, antimicrobial effectiveness, and shelf life studies are critically discussed across diverse food categories. Review highlighted the need for mechanism-based design and reliable performance assessment to support the development of self-healing edible coatings for practical food preservation from an environmental and sustainability perspective. Key challenges related to scalability, food s…",
-      "authors": "Turgay Cetinkaya, Sukhmandeep Kaur, Ditimoni Dutta et al.",
+      "title": "Effects of parboiling, milling and packaging material on rice (Oryza spp.) contamination during storage",
+      "abstract": "IntroductionInsufficient rice for consumers in sub-Saharan African countries is significantly aggravated by huge post-harvest losses caused by insect infestation and fungal contamination during storage. Processing methods and commonly used packaging materials reduced these loses, but their effectiveness require further evaluation.MethodsThis study evaluated the contamination of rice by insects and fungi at three milling levels (paddy, brown rice and milled rice) and two processing levels (parboiled and non-parboiled) during 10 months of storage at room conditions in Cameroon.ResultsAcross packaging materials and milling levels paddy rice samples recorded higher discoloured grains ranging from 1.58% - 1.76% as compared to brown rice (0.50% – 0.78%) and milled rice (0.36% – 0.56%). The highest insect-damaged grains were observed in non-parboiled brown rice stored in polypropylene (4.94%) and lowest in non-parboiled milled rice stored in polyethylene bags (0.0%). Nine fungal taxa belonging to 6 genera were identified, seven to species level and 2 to genus level. Nine taxa were identified from polypropylene bags and 8 from polyethylene bags, although fungal occurrence was higher in polyethylene for 7 of the 9 taxa. The infestation and severity of Tribolium castaneum, Rhyzopertha dominica and Sitophilus oryzae were very low (less than 1.0%) in all the rice samples.DiscussionRice processing positively influenced grain characteristics and significantly contributed to improving both physical and chemical quality of rice in storage. The observed higher insect infestation and severit…",
+      "authors": "Nora Mangwi Zoum, Blaise Nangsingnyuy Tatah, Delphine Mapiemfu-Lamare et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1959577",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1915853",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Understanding the engineering approach in formulation of shengule, a traditional Indian product using composite flour",
+      "abstract": "Shengule is a cereal- and legume-based pasta-like traditional food popular in the Maharashtra region of India. Shengule was prepared using blends of wheat flour, sorghum flour, and chickpea flour. The D-optimal mixture design, an effective statistical tool for optimizing formulation, was utilized to evaluate the optimal proportions of wheat flour (WF, 10–80%), sorghum flour (SF, 10–80%), and chickpea flour (CF, 10–40%). The influence of different composite flours on dough properties, cooking, textural, and sensory attributes of shengule was evaluated. The optimal formulation of shengule contains wheat flour (65.31%), sorghum flour (23.43%), and chickpea flour (11.24%). In the optimized formulation, the redness of shengule increased with an increase in SF and CF. Increased WF resulted in less cooking time and less hardness. The overall acceptability of shengule was inversely proportional to the amount of SF and CF in the blend. The shengule formulation was optimized using D-optimal mixture experimental design. The optimally desirable product had the following properties: water required for dough formation, 51.52%; hardness of dough, 25.02 N; stickiness of dough, 24.89 N; cooking time, 9.56 min; cooking loss, 7.69%; water absorption, 90.12%; lightness, 62.34; redness, 2.19; yellowness, 22.34; hardness, 108.23 N; overall acceptability, 7.25.",
+      "authors": "Aarti S. Ghanate, Harsh B. Jadhav, Uday Annapure",
+      "published": "Nov 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1973137",
       "image": "",
       "screen": "left"
     },
@@ -222,22 +232,12 @@
       "screen": "left"
     },
     {
-      "title": "Postbiotics: technological and scientific advances based on patentometric and scientometric analyses",
-      "abstract": "Postbiotics have emerged as a promising alternative due to their potential benefits and applications in healthcare, food, and biotechnology. This study aimed to analyze the technological and scientific landscape of postbiotics through an integrated patentometric and scientometric approach, identifying trends, gaps, and innovation opportunities. Data were collected from patent documents (Espacenet and Patentscope) and scientific articles (Scopus and Web of Science) using terms related to the concept of postbiotics. After applying the eligibility criteria, a total of 1,023 patent documents and 1,483 scientific articles were analyzed. Inactivated cells (60.23%) in patent documents and cell derivatives (54.46%) in scientific articles were the most frequently reported postbiotic categories, with lactic acid bacteria, particularly Lactiplantibacillus plantarum, being the primary microbial source in both datasets. The publications surged between 2020 and 2021, peaking in 2025 with 269 patent documents and 435 scientific articles, while technological life cycle analysis indicated a growth phase for postbiotic-related technologies. The production of patent documents was concentrated in the Asia-Pacific region (77.95%), while scientific output was more distributed (50.88%). China accounted for 61.48% of patent documents and 24.18% of scientific articles worldwide. These findings showed that the integrated scientific and technological approach of this study highlighted a substantial translational divide between academic goals and industrial applications. Overall, it was demonstrated t…",
-      "authors": "Luis Alfonso Beltrán-Cotta, Anna Rafaela Cavalcante Braga, Katherine Gutiérrez-Álzate et al.",
+      "title": "Mechanism-driven design of bio-inspired edible coatings exhibiting self-healing functionality",
+      "abstract": "Food spoilage and post-harvest losses remain persistent challenges for global food systems, undermining food security, sustainability goals, and supply chain efficiency. Although conventional edible coatings have emerged as an effective strategy to slow deterioration, their protective function is often short-lived, as mechanical damage or microcrack formation can irreversibly compromises barrier performance. To address this limitation, this review aims to characterize and evaluate bio-inspired self-healing edible coatings that emulate repair mechanisms found in natural systems, such as plant cuticles, hydrogels, mucus layers, and biological tissues. Recent advances in self-healing edible coatings with particular emphasis on their biological inspiration, material selection, and healing mechanisms are summarized. Polysaccharide, protein, lipid, and hybrid biopolymer systems are examined alongside physical and chemical healing pathways, including moisture-induced chain mobility, hydrogen bonding, ionic crosslinking, dynamic covalent interactions, catechol-mediated adhesion, and enzyme-assisted repair. The implications of these mechanisms for crack closure, gas and moisture barrier restoration, antimicrobial effectiveness, and shelf life studies are critically discussed across diverse food categories. Review highlighted the need for mechanism-based design and reliable performance assessment to support the development of self-healing edible coatings for practical food preservation from an environmental and sustainability perspective. Key challenges related to scalability, food s…",
+      "authors": "Turgay Cetinkaya, Sukhmandeep Kaur, Ditimoni Dutta et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1989846",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Innovative alkalinity neutralization approaches improve tomato yield, quality and influence soil properties in semi–arid agroecosystems with irrigation (bi)carbonates hazard",
-      "abstract": "IntroductionIrrigation alkalinity with high residual sodium carbonate (RSC) adversely affects soil chemical properties, nutrient availability, and tomato fruit quality. This study evaluated the effectiveness of neutralization strategies such as acid neutralizer (AN), liquid sulphur (LS), and CSSRI elemental sulphur (S°) reaction product (CSRP) mixed with irrigation water (RSC 3 and 6 me L–1) to bring the RSC equivalent to 1 me L–1 in improving soil ionic composition, nutrient availability, and the nutritional quality of tomato under alkali–irrigated sodic soil.MethodsTreatments were allocated in a randomized block design in lysimeters filled with sodic soil (pH1:2 9.88, EC1:2 2.1 dS m–1). Irrigation water was applied through drip based on the crop coefficient and evapotranspiration demand of the summer–season tomato crop.Results and DiscussionNeutralization approaches significantly increased Ca2+, Mg2+, and SO42– concentrations and reduced carbonate/bicarbonate [H(CO3)n–], soil pH and alkalinity. The CSRP was most effective in increasing Ca2+ 12.9 and SO42– (49.0 meq L–1) content in soil solution and lowering soil pH. CaCl2–S also increased under CSRP treatment. The soil improvement significantly enhanced tomato yield and fruit quality by increasing total soluble solids, pulp pH, and total antioxidants. Under CSRP, lycopene and total soluble solids were 3.80 mg 100 g–1 fresh weight and 7.27° Brix, respectively. Changes in soil properties due to RSC irrigation neutralization explained about 81% (P = 0.046) of the variability in yield and fruit quality. Dissolved reactive P, …",
-      "authors": "Nirmalendu Basak, Priyanka Chandra, Arvind Kumar Rai et al.",
-      "published": "Nov 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1976109",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1959577",
       "image": "",
       "screen": "left"
     },
@@ -362,6 +362,16 @@
       "screen": "left"
     },
     {
+      "title": "How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that",
+      "abstract": "With global consumption projected to exceed 2.6 million metric tons (2.9 million short tons) in 2024, walnuts are among the most popular nuts—and not just during the Christmas season. Whether as a snack or as an ingredient in baked goods and confectionery, they are prized above all for their characteristic aroma. Yet the odorants responsible for the typical walnut aroma remained unknown for a long time.",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2025/walnuts.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst",
       "abstract": "Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage pulses. The calculations suggest that this allows CO₂ to be converted preferentially into formic acid. The findings have been published in Advanced Functional Materials.",
       "authors": "",
@@ -389,16 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-11-rubik-cube-molecule-gen-semiconductors.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/rubiks-cube-molecule-p.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Phosphate boosts nitrate conversion tenfold, helping copper catalysts produce ammonia",
-      "abstract": "Nitrate is a major water pollutant, and remediation technologies like catalytic electrochemical reduction remove nitrate by converting it into other compounds. This complex chemical reaction has many end products, among which is ammonia. Ammonia has many uses in agriculture and chemistry, but it is difficult to obtain as an end product using a copper catalyst.",
-      "authors": "",
-      "published": "Nov 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-11-phosphate-boosts-nitrate-conversion-tenfold.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/local-action-microenvi.jpg",
       "screen": "right"
     },
     {
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+      "abstract": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+      "image": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+      "screen": "right"
+    },
+    {
       "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
       "abstract": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.",
       "authors": "",
@@ -472,22 +482,22 @@
       "screen": "right"
     },
     {
-      "title": "Your daily coffee may be changing your gut in surprising ways",
-      "abstract": "New research suggests that drinking coffee regularly may change how the digestive system works in surprising ways. Frequent coffee drinkers had more diverse gut bacteria, higher acidity in the small intestine, and more contractions in the colon. These contractions could promote healthy digestion and help prevent constipation. Scientists hope the findings could eventually lead to natural ways of improving intestinal function.",
-      "authors": "",
+      "title": "Effect of ultrasound-assisted extraction on physicochemical, structural, and gelling properties of protein isolates from a neglected black chickpea landrace",
+      "abstract": "This study investigated the effect of ultrasound-assisted extraction (UAE) on the physicochemical, structural, colloidal, and gelling properties of protein isolates from a neglected black chickpea (Cicer arietinum L.) landrace. Protein isolates were obtained by conventional alkaline extraction (STD) and ultrasound-assisted extraction (UAE) with cumulative ultrasound ON times of 5 min (US1), 10 min (US2), and 15 min (US3). UAE significantly improved protein extraction yield, increasing recovery from 58.18% (STD) to approximately 71%, while slightly reducing protein purity (p < 0.05). In addition, UAE was associated with higher quantified amino acid contents and changes in the mineral composition of the protein isolates. Structural characterization indicated that UAE induced conformational rearrangements, partial protein unfolding, and changes in protein aggregation without evidence of extensive polypeptide fragmentation. These structural modifications were accompanied by increased surface hydrophobicity and turbidity, with higher hydrodynamic diameter observed at longer sonication times, and reduced protein solubility, potentially associated with enhanced intermolecular interactions. Regarding gelling functionality, UAE significantly increased water-holding capacity (p < 0.05), while ultrasound-treated samples also showed higher storage modulus values, particularly for US2 and US3. Gel microstructure was also affected by ultrasound treatment, with US1 exhibiting the most homogeneous network. Overall, UAE enhanced protein recovery and improved gel-forming properties, highligh…",
+      "authors": "Marco Torre, Lucas Sales Queiroz, Aberham Hailu Feyissa et al.",
       "published": "Nov 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
-      "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1905284",
+      "image": "",
       "screen": "right"
     },
     {
-      "title": "Structural characteristics of a fennel stem-and-leaf polysaccharide and its protective effects against oxidative stress in Caenorhabditis elegans",
-      "abstract": "Fennel (Foeniculum vulgare Mill.) stems and leaves are an underexplored source of potentially bioactive polysaccharides. Their structural characteristics and protective effects against oxidative stress remain poorly understood, particularly the relationships among polysaccharide structure, endogenous antioxidant responses, and host-associated bacterial communities. This study aimed to isolate and characterize polysaccharides from fennel stems and leaves and evaluate their protective effects against oxidative stress in Caenorhabditis elegans. Activity-guided fractionation was combined with structural characterization, biochemical assays, gene-expression profiling, and bacterial-community analysis. Hot-water extraction and graded ethanol precipitation yielded three polysaccharide fractions, of which fennel polysaccharide fraction 2 (FVP2) showed the strongest protective activity. At 1.0 mg/mL, FVP2 increased the mean of the median lifespans obtained in independent experiments from 18.17 ± 0.29 to 22.00 ± 0.00 days, an increase of 21.1%, and increased mean survival time under oxidative stress by 25.54%. Further purification yielded FVP2-2, an apparently homogeneous acidic heteropolysaccharide with an estimated molecular weight of 1.8 × 105 Da and galacturonic acid accounting for 53.3 mol% of the monosaccharide composition. Methylation analysis suggested a branched structure, while microscopy revealed irregular lamellar structures and aggregates. In hydrogen peroxide (H₂O₂)-challenged worms, FVP2-2 significantly increased superoxide dismutase and catalase activities, reduced ma…",
-      "authors": "He Teng, Liru Zhang, Liping Sun et al.",
+      "title": "Maternal diet, human milk components, and infant gut microbial features in clinically defined food allergy: an exploratory cohort study",
+      "abstract": "BackgroundMaternal diet, human milk components, and infant gut microbiota may be associated with food allergy (FA), but few studies have evaluated these factors together in exclusively breastfed infants.MethodsThis prospective cohort study included 73 exclusively breastfed, full-term mother–infant dyads [30 infants with clinically defined food allergy (FA) and 43 non-FA (NFA) controls] recruited at Children’s Hospital of Chongqing Medical University, Chongqing, China. Maternal dietary intake, dietary avoidance, human milk short-chain fatty acids (SCFAs), human milk oligosaccharides (HMOs), infant fecal SCFAs, and genus-level fecal microbiota were assessed. Human milk 2′-fucosyllactose (2′-FL) concentration was used to define exploratory subgroups, without direct maternal FUT2 genotyping.ResultsPrincipal component analysis (PCA) identified two dietary components, with PC2 scores differing significantly between the FA and NFA groups (p < 0.001). Maternal dietary avoidance was more prevalent in the FA group (83.3% vs. 18.6%). Maternal intake of allergenic foods, particularly wheat, egg, and soy, showed inverse associations with several human milk SCFAs, whereas no diet–HMO associations remained significant after false discovery rate (FDR) correction. The overall association between human milk SCFAs and genus-level gut microbial composition was not statistically significant (adjusted R2 = 0.066, p = 0.087), and no individual SCFA–genus correlations survived FDR correction. Using an exploratory 2′-FL cutoff of 792 μg/mL, Bifidobacterium sequence counts were nominally higher in F…",
+      "authors": "Jun Fang, Zhanzhan Zhang, Yuanfeng Zhong et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2003530",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1961282",
       "image": "",
       "screen": "right"
     },
@@ -502,23 +512,83 @@
       "screen": "right"
     },
     {
-      "title": "Clinical profile of food addiction in adults seeking metabolic and bariatric surgery in Chile: baseline findings from a prospective multicenter study",
-      "abstract": "BackgroundFood addiction (FA) has been described in candidates for metabolic and bariatric surgery (MBS), but its preoperative psychological and metabolic correlates remain uncertain. This study aimed to characterize the clinical profile of FA in a Chilean multicenter cohort of patients undergoing preoperative evaluation for MBS.MethodsThis cross-sectional baseline analysis included 416 adults awaiting MBS at five Chilean medical centers. FA was measured using the Chilean Yale Food Addiction Scale 2.0. Baseline characteristics were compared by FA status. Group comparisons used Welch’s t-test, Mann–Whitney U, or categorical tests as appropriate; symptom-count correlations used Spearman’s rho. Multivariable logistic regression examined baseline associations, with center adjustment and influence diagnostics as sensitivity analyses.ResultsParticipants had a mean age of 37.8 ± 10.1 years; 76.4% were women. FA was present in 28.4% participants (n = 118), of whom 72.0% met criteria for severe FA. Current psychological treatment was associated with greater odds of FA (aOR = 1.91; 95% CI, 1.22–2.98; p = 0.005), with similar results after center adjustment (aOR = 1.97; 95% CI, 1.25–3.10). Differences in anthropometric and biochemical measures were not robust to multiplicity adjustment. FA symptom count was weakly correlated with fasting insulin (rho = 0.158; Holm-adjusted p = 0.045).ConclusionFA was common and predominantly severe but was not characterized by a consistent adverse anthropometric or metabolic profile. Current psychological treatment showed the most robust association w…",
-      "authors": "Ximena Díaz-Torrente, Ana Cristina Palacio, Marcela Cosentino et al.",
+      "title": "Association between diet quality and depressive and anxiety symptoms among adolescent girls: a cross-sectional analysis for school-aged children",
+      "abstract": "BackgroundDietary quality may influence adolescent mental health, but evidence remains heterogeneous. We examined the association between the Chinese Healthy Eating Index for School-Aged Children (CHEI-SC) and depressive and anxiety symptoms among Chinese adolescent girls.MethodsWe conducted a cross-sectional analysis of 1,200 Chinese adolescent girls. Dietary quality was assessed using the CHEI-SC, while depressive and anxiety symptoms were measured using the Patient Health Questionnaire-9 (PHQ-9) and Generalized Anxiety Disorder-7 (GAD-7), respectively. Multivariable linear regression was used to assess associations with continuous symptom scores, and logistic regression was used for categorical outcomes. Subgroup analyses and interaction tests assessed effect modification.ResultsIn fully adjusted models, each 10-point increase in CHEI-SC was associated with lower PHQ-9 scores (β = −0.92, 95% CI − 1.15 to −0.70) and GAD-7 scores (β = −0.80, 95% CI − 1.00 to −0.60). Compared with the lowest CHEI-SC tertile, participants in the highest tertile had lower odds of depressive symptoms (OR = 0.39, 95% CI 0.23–0.68) and anxiety symptoms (OR = 0.41, 95% CI 0.22–0.76). Subgroup analyses suggested that the association with depressive symptoms differed by BMI (P-interaction = 0.021) and screen time (P-interaction = 0.039), whereas the association with anxiety symptoms differed by sleep duration (P-interaction = 0.005).ConclusionIn this cross-sectional analysis, better overall diet quality was associated with lower depressive and anxiety symptom burden among adolescent girls.",
+      "authors": "Shenghui Xia, Sunjun Li, Xiaolan Wen et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1978589",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2022741",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Dietary fiber content of enteral formulas and time to first defecation in mechanically ventilated patients",
-      "abstract": "BackgroundConstipation is frequently encountered in mechanically ventilated critically ill patients receiving opioid sedation. Dietary fiber may enhance bowel motility, but evidence in critically ill patients remains limited.MethodsIn this prospective observational study, 66 mechanically ventilated adults with community-acquired pneumonia receiving enteral nutrition (EN) were categorized by formula fiber content as none, low (1.26–1.5 g/100 mL) or high (≥2.0 g/100 mL). The primary outcome was time to first defecation under the complete clinical management protocol, including rescue laxatives. Kaplan–Meier curves and Cox proportional hazards models adjusted for potential confounders were used to evaluate associations between fiber content and bowel motility.ResultsThe overall median Richmond Agitation-Sedation Scale score was −3 and did not differ between groups. Median time to first defecation was 4 (IQR 3–5), 5 (IQR 5–6) and 6 (IQR 5–7) days in high-, low- and no-fiber groups, respectively. High-fiber EN was associated with significantly earlier defecation compared with fiber-free formulas (HR = 2.68; 95% CI 1.44–5.01; p = 0.002), whereas low-fiber formulas showed no significant difference (HR = 1.28; 95% CI 0.48–3.40; p = 0.615). The association persisted after adjustment for remifentanil dose and formula osmolarity (adjusted HR = 3.10; 95% CI 1.51–6.34; p = 0.002) and in a competing-risks sensitivity analysis (subdistribution HR = 3.96; 95% CI 1.69–9.29; p = 0.002). However, the estimate depended on the formula characteristics included in the model, and was attenuated wh…",
-      "authors": "Olcay Dilken, Mustafa Altınay, Mehmet Nuri Yakar et al.",
+      "title": "Nutrients, Vol. 18, Pages 4039: Metabolic Reprogramming and the Ketogenic Diet in Cancer: Biochemical Mechanisms, Cancer Heterogeneity, and Clinical Translation",
+      "abstract": "Background: Metabolic reprogramming, particularly aerobic glycolysis (the Warburg effect), is a hallmark of cancer that supports proliferation and therapeutic resistance. The ketogenic diet (KD) has emerged as a promising adjuvant strategy aimed at exploiting this metabolic vulnerability by inducing nutritional ketosis. Methods: A structured literature search was conducted across PubMed and Scopus databases up to October 2026 to evaluate preclinical and clinical evidence regarding KD in oncology, focusing on biochemical mechanisms, cancer heterogeneity, and clinical translation. Results: Preclinical models demonstrate that carbohydrate restriction and elevated &beta;-hydroxybutyrate levels can induce metabolic stress, reduce insulin/IGF-1 signalling, and enhance oxidative pressure, thereby sensitising certain cancers to chemo- and radiotherapy. However, clinical translation remains incomplete. While pilot studies suggest that ketogenic diets are safe and feasible in selected patients, there is still insufficient evidence that they improve survival. One possible explanation is that cancer cells differ in their metabolism. Some can use alternative energy sources, including fatty acids and ketone bodies, depending on the activity of enzymes such as BDH1 and OXCT1. Conclusions: KDs are not currently established as anticancer treatments. More research is needed to understand how different cancers respond to these diets and which patients might benefit from them. Any potential use in cancer care must also consider the patient&rsquo;s clinical and nutritional condition, with the s…",
+      "authors": "Michela Codini, Eleonora Manuali, Tommaso Beccari et al.",
       "published": "Nov 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1903075",
-      "image": "",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4039",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04039/article_deploy/nutrients-18-04039-ag.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4038: Mitochondrial Function in Doxorubicin-Induced Cardiotoxicity: Molecular Mechanism, Nutritional Strategies, Modeling Method and Future Strategies",
+      "abstract": "Doxorubicin (DOX) remains an anthracycline widely used to treat various malignancies. However, its clinical application is limited by cumulative dose-dependent and frequently irreversible cardiotoxicity. As the central bioenergetic hub of cardiomyocytes, mitochondria generate over 90% of cellular ATP via oxidative phosphorylation (OXPHOS). Accumulating evidence has demonstrated that mitochondria are intimately implicated in multiple pathophysiological stages of DOX-induced cardiotoxicity (DIC). Consequently, ameliorating mitochondrial function represents a highly effective therapeutic strategy against DIC. This review systematically describes mitochondrial dysfunction in DIC, focusing on OXPHOS impairment, ferroptosis, calcium overload, and dysregulated mitochondrial quality control (MQC). We discuss mitochondria-related molecules as potential biomarkers and therapeutic targets, and summarize cardioprotective effects of dietary nutrients, supplements and natural compounds that maintain mitochondrial homeostasis. Available in vivo and in vitro DIC experimental models are also outlined. This work provides insights for future mechanistic investigation and therapeutic development for DIC.",
+      "authors": "Wenrui Song, Ya Geng, Mengyu Jia et al.",
+      "published": "Nov 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4038",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?9c2a50916d08fddc",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4036: Effects of Electroacupuncture and Time-Restricted Feeding on Adipose Tissue Morphology and Circulating Metabolic Markers in Female and Male Rats with Diet-Induced Obesity",
+      "abstract": "Background/Objectives: Obesity alters adipose morphology and metabolic regulation. We evaluated electroacupuncture (EA) and 16:8 time-restricted feeding (TRF), separately and combined, in female and male rats with high-fat diet (HFD)-induced obesity. Methods: After eight weeks of HFD feeding to induce obesity, Sprague&ndash;Dawley rats continued HFD alone (HFD) or with EA (HFD+EA), TRF (HFD+TRF), or both (HFD+EA+TRF) for eight weeks; controls (CON) received standard chow throughout (seven per sex/group). Weekly Lee indices underwent linear mixed-effects analysis. Terminal outcomes included adipocyte morphometry, serum triglycerides (TG), HDL-C, LDL-C, and exploratory circulating biomarkers: orexin-A, spexin, obestatin, adiponectin, and omentin-1. Results: Adipocyte area and diameter were generally lower in intervention groups than HFD, varying by depot and sex. In females, the Lee index was lower than HFD only in HFD+EA+TRF at weeks 7 and 8. In males, HFD+EA had a lower Lee index than HFD during weeks 2&ndash;8, whereas HFD+EA+TRF differed only at week 8; HFD+TRF did not differ. TG was lower than HFD only with HFD+TRF in females; no male intervention group differed. HDL-C was higher in HFD than CON in both sexes and lower than HFD with TRF-containing interventions in females only. LDL-C did not differ significantly. Compared with HFD, all female intervention groups had higher orexin-A and spexin and lower omentin-1; TRF-containing groups had higher adiponectin. In males, all intervention groups had lower obestatin and higher adiponectin than HFD. Conclusions: EA and TRF gen…",
+      "authors": "Dilek Canlar Akar, Funda Kıral, Meltem Kumaş et al.",
+      "published": "Nov 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4036",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?9c2a50916d08fddc",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4037: Interpretable Machine Learning Models to Distinguish Gastric Cancer Cases from Controls Using Demographic, Lifestyle, Clinical History, and Dietary Data: A Case–Control Study",
+      "abstract": "Background: Gastric cancer (GC) remains a major health challenge, particularly in East Asia. This study aimed to develop and internally validate interpretable machine learning (ML) models that distinguish newly diagnosed GC from controls using demographic, lifestyle, clinical history, and dietary information. Methods: A case&ndash;control study was conducted in Fujian, China, between January 2023 and November 2024. Newly diagnosed hospital cases and community controls were divided into training and internal validation sets (70:30). Least absolute shrinkage and selection operator (LASSO) regression selected predictors within the training set. Eight classification models were developed, with hyperparameters tuned using 10-fold cross-validation within the training set. Discrimination was assessed using the area under the receiver operating characteristic curve (AUC-ROC). Paired DeLong tests with Holm correction compared the best-performing model with the other models. Shapley additive explanations (SHAP) and local interpretable model-agnostic explanations (LIME) characterized the best-performing model predictions. Results: A total of 884 participants (456 cases and 428 controls) were included. No significant differences in baseline characteristics were observed between the training and internal validation sets. Fourteen predictors were selected for model development, including demographic, lifestyle, and dietary variables. Among the eight evaluated algorithms, Random Forest (RF) achieved the highest observed AUC-ROC (0.896; 95%CI: 0.859&ndash;0.933), followed by extreme gradie…",
+      "authors": "Xinyu Chen, Shihan Wang, Wanling Zeng et al.",
+      "published": "Nov 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4037",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?9c2a50916d08fddc",
+      "screen": "right"
+    },
+    {
+      "title": "Beyond total ultra-processed food intake: food group-specific contributions to diet quality across four European countries",
+      "abstract": "Purpose The present study aims to examine the associations of total ultra-processed food (UPF) consumption with diet quality and to determine which UPF subgroup(s) account for the greatest proportion of explained variance. Methods Individual-level dietary data from national surveys conducted in Finland, Italy, the Netherlands, and Romania were analysed. Diet quality was assessed using three complementary indices: the Global Diet Quality Score (GDQS), the Probability of Adequate Nutrient Intake (PANDiet), and the EAT-Lancet Index (ELI). Foods were classified according to the Nova framework, and the energy share of UPF was calculated for each participant. Associations between total UPF consumption and diet quality were assessed using adjusted multivariable linear regression models. To determine the relative contribution of each UPF subgroup to explained variance in diet quality, dominance analysis was applied to country-pooled models. Results Each 10% increase in energy from UPF was associated with a reduction of 0.63–1.00 GDQS points, ​0.42–2.6 PANDiet points, and 0.25–1.01 ELI points. UPF red and processed meat accounted for the greatest proportion of explained variance (19.5–32.5% of R 2 ), followed by sugar-sweetened beverages (SSB), juices, and sweets (7.9–28.5% of R 2 ). Sensitivity analyses yielded consistent results, supporting the robustness of the findings. Conclusion Total UPF consumption was inversely associated with diet quality across the four countries assessed, but dominance analyses showed that this association was primarily driven by red and processed meats,…",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "Eur. J. Nutrition",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04151-z",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04151-z/MediaObjects/394_2026_4151_Fig1_HTML.png",
+      "screen": "right"
+    },
+    {
+      "title": "Joint association between dietary total antioxidant capacity and dietary inflammatory index with mortality risk: findings from a large prospective cohort study",
+      "abstract": "Purpose Chronic diseases are linked to oxidative stress and systemic inflammation. Dietary total antioxidant capacity (DTAC) and the dietary inflammatory index (DII ® ) measure the diet’s antioxidant and inflammatory potential. This study investigated individual and joint associations of DTAC and DII scores with all-cause and cause-specific mortality among U.S. adults. Methods Based on the data from 463,076 NIH-AARP Diet and Health Study participants (aged 50–71 years at enro​llment), energy-adjusted DTAC (E-DTAC) and DII (E-DII™) were calculated using a food frequency questionnaire. Cox proportional hazards models estimated hazard ratios (HRs) and 95% confidence intervals (CIs) for all-cause, cardiovascular disease-specific, and cancer-specific mortality across E-DTAC and E-DII quintiles and nine joint categories. Results During a 23.1-year median follow-up (237,710 deat​hs), higher E-DTAC (representing higher antioxidant capacity) and lower E-DII (representing lower inflammatory potential) were individually associated with reduced mortality risk after adjusting for sociodemographic, lifestyle, and clinical factors. In joint analyses, combining lower E-DII with higher E-DTAC exhibited lower all-cause and cancer mortality risks, without significant interaction. For CVD mortality, lower risk was mainly observed in the low E-DII category across all E-DTAC levels. These associations were consistent across most subgroups, regardless of sex, age group, obesity and smoking status, except for CVD mortality among individuals with obesity and among non-smokers. Conclusion Higher E-D…",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "Eur. J. Nutrition",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04160-y",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04160-y/MediaObjects/394_2026_4160_Fig1_HTML.png",
+      "screen": "right"
+    },
+    {
+      "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
+      "abstract": "Background Bromelain, a proteolytic enzyme with anti-inflammatory and antioxidant properties, has been investigated as a potential adjunct therapy for ulcerative colitis in experimental studies. This study aimed to evaluate the effects of bromelain supplementation on inflammatory, oxidative, and clinical parameters in UC patients, with and without concomitant primary sclerosing cholangitis (PSC + and PSC − , respectively). Methods In this controlled clinical trial, Seventy patients were assigned to receive either 600 mg bromelain or the same amount of placebo for eight weeks. Serum levels of TNF- α , hs-CRP, TAC, and bilirubin fractions, as well as fecal calprotectin, IBDQ, and SCCAI scores, were measured at baseline and the end of intervention. Results Our analysis showed that bromelain supplementation resulted in a significant reduction in stool calprotectin levels in the PSC − ( P < 0.01), a significant reduction in TNF- α in the PSC − groups ( P < 0.01), a significant increase in TAC in both PSC − ( P < 0.01) and PSC + ( P < 0.01), a significant reduction in indirect bilirubin in PSC + interventions compared with controls ( P = 0.01), a significant increase in both intervention groups (PSC + and PSC − ), and a significant reduction in PSC + and PSC − patients with UC ( P < 0.01). Conclusions In conclusion, our results indicate that bromelain may act as a complementary therapeutic agent in UC, especially in patients with concurrent PSC, where it can enhance antioxidant capacity and improve clinical outcomes. Further studies are needed to find the optimal dosage in PSC + …",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "Eur. J. Nutrition",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04168-4",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04168-4/MediaObjects/394_2026_4168_Fig1_HTML.png",
       "screen": "right"
     },
     {
@@ -529,36 +599,6 @@
       "feedName": "Eur. J. Nutrition",
       "url": "https://link.springer.com/article/10.1007/s00394-026-04171-9",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04171-9/MediaObjects/394_2026_4171_Fig1_HTML.png",
-      "screen": "right"
-    },
-    {
-      "title": "Dietary oat protein hydrolysate and B-glucan improve glycemic control in diet-induced obese male mice",
-      "abstract": "Purpose Oat protein hydrolysate (OPH) has been shown to inhibit dipeptidyl peptidase-4 (DPP-4) in vitro, thereby potentially enhancing the effect of glucagon like peptide-1 (GLP-1) to improve glucose metabolism. However, its physiological effect in vivo has not been tested. This study aimed to investigate the preventive and therapeutic effects of OPH on glucose regulation in non-obese and obese male mice, respectively. Methods Two different animal trials were conducted; trial-1 using non-obese mice and trial-2 using diet-induced obese mice. In both trials, mice were randomized into one of five dietary groups: a high-fat (HF) diet as control, HF with 25% protein replaced by oat protein (OP), HF with 25% protein replaced by OPH (OPH), HF with 10% fiber replaced by β-glucan (BG), and HF combining OPH and BG (OPH+BG). Glucose tolerance and insulin sensitivity were assessed, along with plasma insulin and active GLP-1 levels. At week 5 of intervention, a subset of control obese mice underwent a meal tolerance test (MTT) following an oral dose of dextrose combined with OP, OPH, or casein. Results OPH reduced body weight gain in both non-obese and obese mice, while food intake was similar across the groups. Improvement in glucose tolerance was observed in obese mice receiving OPH+BG, whereas no significant differences were seen in insulin sensitivity, plasma insulin, or GLP-1 levels. The MTT revealed no differences in glucose tolerance or insulin responses across the diets. Conclusion Despite OPH being associated with reduced body weight gain in both non-obese and obese mice, it di…",
-      "authors": "",
-      "published": "Nov 2026",
-      "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04147-9",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04147-9/MediaObjects/394_2026_4147_Fig1_HTML.png",
-      "screen": "right"
-    },
-    {
-      "title": "Intragastric administration of the bitter tastant, quinine, reduces postprandial plasma glucose without affecting gastric emptying in health",
-      "abstract": "Purpose In health and type 2 diabetes, intraluminal administration of quinine stimulates glucoregulatory hormones and slows gastric emptying, key determinants of postprandial plasma glucose, following oral carbohydrate. We have now investigated these effects following a mixed solid-liquid meal, with gastric emptying quantified using scintigraphy, the ‘gold-standard’ technique. Methods On three separate days, nine middle-aged individuals without diabetes (age: 51 ± 8 years) received 0 (‘control’), 300 (‘Q300’) or 600 (‘Q600’) mg quinine hydrochloride intragastrically, 60 min before a standardised mixed solid-liquid meal (100 g beef burger radiolabelled with 99m Tc-phytate and 150 mL 10% glucose drink radiolabelled with 67 Ga-EDTA), in randomised, double-blind fashion. Plasma glucose, insulin and glucagon were measured at baseline, for 60 min before, and for 120 min after, the meal. Gastric emptying was measured using scintigraphy. Data were analysed using repeated-measures ANOVA. Results Q600 and Q300 both reduced plasma glucose immediately before the meal, at t=–5 min, as well as overall and peak postprandial glucose, when compared with control, in a dose-dependent manner ( P < 0.05). Q600 stimulated plasma insulin before the meal at t=–20 min ( P = 0.04), and the postprandial plasma insulin-to-glucose ratio ( P = 0.02), compared with control. Both overall and peak postprandial plasma glucose were inversely related to plasma insulin at t=–20 min ( R <–0.51, P < 0.05). Quinine did not affect plasma glucagon or gastric emptying. Conclusion Intragastric quinine lowers the plas…",
-      "authors": "",
-      "published": "Nov 2026",
-      "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04170-w",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04170-w/MediaObjects/394_2026_4170_Fig1_HTML.png",
-      "screen": "right"
-    },
-    {
-      "title": "Maternal and cord blood fatty acids are associated with anthropometric measures in adolescent children",
-      "abstract": "Purpose India carries a high burden of small-for-gestational-age (SGA) births, influenced by maternal nutrition. Fatty acids (FA) are crucial for fetal growth and pregnancy outcomes. We previously reported a positive association between maternal n-6:n-3 ratio with greater skinfold thickness in children aged 3–7 years. This study examines whether maternal and cord fatty acid status is associated with anthropometry in adolescence. Methods This prospective cohort included 509 adolescents aged 11–17 years (SGA = 213; appropriate for gestational age [AGA] = 296). Anthropometry includes height, weight, BMI, mid upper arm circumference (MUAC), waist circumference (WC), hip circumference (HipC) and sum of skinfold thickness (SS). Puberty was classified as early or mid-late. Multivariable linear regression assessed associations between maternal and cord FA and anthropometry. Results Adolescents born SGA had lower BMI ( p < 0.05) and anthropometric measures ( p < 0.01) than AGA, while SS was comparable. In mid-late puberty, higher maternal saturated FA and n-6:n-3 ratio were positively associated with BMI, SS, WC and HipC ( p < 0.05), whereas maternal n-3 and total polyunsaturated FA levels were inversely associated with HipC and SS respectively (both p < 0.05). The maternal Δ6 desaturase index was positively associated with BMI, WC and HipC ( p < 0.05). Cord n-3 FA levels showed an inverse association with BMI, SS, WC and HipC ( p < 0.01). No associations were observed between maternal FA and anthropometric measures among children in early puberty, Conversely, the cord Δ5 desaturase…",
-      "authors": "",
-      "published": "Nov 2026",
-      "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04149-7",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04149-7/MediaObjects/394_2026_4149_Fig1_HTML.png",
       "screen": "right"
     },
     {

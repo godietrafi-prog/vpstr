@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:27:03Z",
+  "updated": "2026-11-30T05:17:43Z",
   "items": [
     {
       "title": "Nationally determined contributions that threaten African pastoral livelihoods will be ineffective for climate change mitigation",
@@ -402,6 +402,16 @@
       "screen": "right"
     },
     {
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "abstract": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+      "authors": "",
+      "published": "Nov 2026",
+      "feedName": "ScienceDaily Biotech",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "image": "https://www.sciencedaily.com/images/1920/chaetoderma-shenloong-dracosphera-bacteria-symbiosis.webp",
+      "screen": "right"
+    },
+    {
       "title": "Something strange is living beneath the skin of deep-sea pigs",
       "abstract": "Scientists have discovered a strange bacterium hiding beneath the skin of deep-sea creatures known as sea pigs, revealing an unexpected biological partnership. The microbe has an unusually tiny genome, yet more than a quarter of its DNA is devoted to making surface proteins, some of them exceptionally large. Researchers suspect it depends heavily on its host for survival, but what the sea pigs gain in return remains a mystery.",
       "authors": "",
@@ -432,13 +442,13 @@
       "screen": "right"
     },
     {
-      "title": "The “glue” holding your cells together has a surprising second job",
-      "abstract": "Scientists have discovered that E-cadherin, a protein best known as the “glue” holding cells and tissues together, has a surprising second job: helping epithelial cells swallow nearby dead cells. Using live zebrafish and mouse embryos, researchers found that cells can dramatically reshape their lower surfaces to engulf cellular debris while keeping their upper surfaces stable, allowing protective barriers to remain sealed.",
+      "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+      "abstract": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.",
       "authors": "",
-      "published": "Oct 2026",
-      "feedName": "ScienceDaily Biotech",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261002080023.htm",
-      "image": "https://www.sciencedaily.com/images/1920/living-zebrafish-embryo-with-actin.webp",
+      "published": "Nov 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+      "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
       "screen": "right"
     },
     {
@@ -472,52 +482,42 @@
       "screen": "right"
     },
     {
-      "title": "This dietary supplement may have an unexpected benefit for the brain",
-      "abstract": "A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with obesity, researchers found that taking the supplement daily for four weeks increased blood flow to the brain during a challenging memory task, particularly in a region involved in working memory.",
-      "authors": "",
-      "published": "Nov 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045311.htm",
-      "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Inflammation–nutrition status and sleep disturbance: cross-sectional evidence on the red blood cell distribution width-to-albumin ratio across population and exploratory hospital comparison",
-      "abstract": "BackgroundSleep disturbance is associated with inflammation and nutritional imbalance, but its relationship with the red blood cell distribution width-to-albumin ratio (RAR) remains unclear. We examined the association between RAR and reported sleep disturbance among US adults and conducted an exploratory comparison using records from a hospital pain medicine department.MethodsWe analyzed cross-sectional data from NHANES 2005–2014. Adults aged ≥20 years with available RAR and sleep disturbance data were included. Analyses included survey-weighted logistic regression, restricted cubic splines, two-piecewise regression, subgroup analyses, and receiver operating characteristic curves. The exploratory hospital comparison included 200 patients treated at Wuxi No. 2 People’s Hospital between January 2024 and May 2026.ResultsAmong 23,275 NHANES participants, 3,666 reported sleep disturbance. Higher RAR was associated with greater odds of sleep disturbance in the primary adjusted model (odds ratio [OR] per 1-unit increase, 1.26; 95% confidence interval [CI], 1.14–1.39; p < 0.001). The highest RAR quartile was associated with higher odds than the lowest quartile (OR, 1.25; 95% CI, 1.09–1.43; p = 0.002). RAR showed limited discrimination (area under the receiver operating characteristic curve, 0.570; 95% CI, 0.559–0.580). In the hospital sample, the adjusted continuous estimate was imprecise (OR, 1.77, 95% CI, 0.94–3.36, p = 0.079). Only the ordinal trend across RAR quartiles reached statistical significance (p = 0.035).ConclusionHigher RAR was modestly associated with reported sleep…",
-      "authors": "Jinfang Zeng, Ying Ye, Dongxiao Huang et al.",
+      "title": "Structural characteristics of a fennel stem-and-leaf polysaccharide and its protective effects against oxidative stress in Caenorhabditis elegans",
+      "abstract": "Fennel (Foeniculum vulgare Mill.) stems and leaves are an underexplored source of potentially bioactive polysaccharides. Their structural characteristics and protective effects against oxidative stress remain poorly understood, particularly the relationships among polysaccharide structure, endogenous antioxidant responses, and host-associated bacterial communities. This study aimed to isolate and characterize polysaccharides from fennel stems and leaves and evaluate their protective effects against oxidative stress in Caenorhabditis elegans. Activity-guided fractionation was combined with structural characterization, biochemical assays, gene-expression profiling, and bacterial-community analysis. Hot-water extraction and graded ethanol precipitation yielded three polysaccharide fractions, of which fennel polysaccharide fraction 2 (FVP2) showed the strongest protective activity. At 1.0 mg/mL, FVP2 increased the mean of the median lifespans obtained in independent experiments from 18.17 ± 0.29 to 22.00 ± 0.00 days, an increase of 21.1%, and increased mean survival time under oxidative stress by 25.54%. Further purification yielded FVP2-2, an apparently homogeneous acidic heteropolysaccharide with an estimated molecular weight of 1.8 × 105 Da and galacturonic acid accounting for 53.3 mol% of the monosaccharide composition. Methylation analysis suggested a branched structure, while microscopy revealed irregular lamellar structures and aggregates. In hydrogen peroxide (H₂O₂)-challenged worms, FVP2-2 significantly increased superoxide dismutase and catalase activities, reduced ma…",
+      "authors": "He Teng, Liru Zhang, Liping Sun et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1967306",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2003530",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "The efficacy of non-pharmacological interventions on non-alcoholic fatty liver disease in adults: an umbrella meta-analysis",
-      "abstract": "ObjectiveNon-alcoholic fatty liver disease (NAFLD) is the most prevalent chronic liver disease worldwide, while the efficacy and evidence certainty of non-pharmacological interventions remain unclear. This umbrella meta-analysis evaluated their effectiveness and credibility in adults with NAFLD.MethodsPubMed, Web of Science, Embase, and the Cochrane Library were searched from inception to June 3, 2026. Eligible meta-analyses of non-pharmacological interventions for NAFLD-related outcomes in adults were included. Study selection and data extraction were conducted according to predefined criteria, while methodological quality and evidence certainty were assessed using AMSTAR-2 and GRADE, respectively.ResultsOf the 2,260 records identified, 34 meta-analyses covering 23 distinct non-pharmacological interventions and 183 intervention–outcome associations were included. Dietary interventions, including intermittent fasting, calorie restriction, the Mediterranean diet, and oil-based dietary interventions, were associated with statistically significant changes in liver enzymes, hepatic steatosis, lipid profiles, and metabolic parameters. Similarly, exercise interventions, including resistance training, high-intensity interval training, aerobic training, and combined aerobic-resistance exercise, showed significant effects on selected measures of liver function, intrahepatic fat, body composition, and insulin resistance. Nutritional supplementation with omega-3 fatty acids, vitamin D, curcumin-piperine, Nigella sativa, and resveratrol was associated with changes in selected biochemic…",
-      "authors": "Jinjin He, Li Ai, Guoai Liu et al.",
+      "title": "Associations of maternal adiposity and metabolic markers during pregnancy with offspring trajectories for abdominal fat and hepatic fat content from childhood through adolescence",
+      "abstract": "IntroductionEarly-life nutritional exposures may increase offspring obesity risk, but associations with accrual of metabolically adverse abdominal and hepatic fat depots remain unclear. We examined associations of maternal pre-pregnancy body mass index (BMI), fasting glucose, and fasting triglycerides (TG) during pregnancy with offspring abdominal subcutaneous adipose tissue (SAT) area, visceral adipose tissue (VAT) area, and hepatic fat content trajectories from early childhood through adolescence.MethodsThis study included 446 mother–child pairs from the Healthy Start Study, a longitudinal pre-birth cohort. Maternal pre-pregnancy BMI was calculated from pre-pregnancy weight and height. Fasting glucose and TG were assessed from blood draws in late pregnancy (~27 weeks’ gestation). Offspring abdominal SAT and VAT areas and hepatic proton density fat fraction (PDFF) were measured by magnetic resonance imaging in a subset during early childhood (~4.5 years), middle childhood (~8.6 years), and early adolescence (~11.5 years). Linear mixed models estimated associations of maternal risk markers with offspring adiposity (SAT, VAT, hepatic PDFF) trajectories.ResultsMean values for offspring SAT, VAT, and hepatic PDFF increased significantly from early childhood to adolescence (p < 0.001). Higher maternal pre-pregnancy BMI was associated with progressively higher offspring adiposity over time. With each 1-SD increase in pre-pregnancy BMI (6.8 kg/m2), the adjusted mean difference for SAT increased from 8.4 cm2 (95% CI: 5.7, 11.2) at age 5 to 50.1 cm2 (38.2, 62.0) at age 12, from 1.0…",
+      "authors": "Catherine C. Cohen, Erin K. Englund, Madeline Farron et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1959965",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1958656",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Prognostic nutritional index: a biomarker for short-term and long-term mortality in CKD patients admitted in ICU",
-      "abstract": "ObjectiveThis study aimed to explore the relationship between prognostic nutritional index (PNI) and mortality of short-term and long-term in patients with chronic kidney disease (CKD) admitted in intensive care unit (ICU).MethodsIt was a retrospective study which included the CKD patients admitted in ICU of Changsha Central Hospital between January 2020 and July 2024. For exploring the association between PNI and mortality in CKD, different models were performed by multivariate regression analysis. Generalized liner model was utilized for constructing the smooth fitting curve. For evaluating the predictive performance of PNI in mortality in CKD, the receiver-operator characteristic (ROC) analysis and the area under the curve (AUC) was done.ResultsA total of 586 CKD patients were included. The 90-day and 1-year mortality were 76.19% and 85.03%, respectively. After adjusting potential confounders, each one-unit increase in PNI was associated with 6% lower adjusted odds of 90-day mortality (OR = 0.94, 95%CI:0.91–0.97, p = 0.0004) and 7% lower adjusted odds of 1-year mortality (OR = 0.93, 95%CI 0.89–0.96, p < 0.0001). The AUCs of PNI for predicting 90-day and 1-year mortality were 0.624 (95%CI: 0.577–0.669) and 0.635 (95%CI: 0.585–0.685), respectively.ConclusionPNI is associated with 90-day and 1-year mortality in CKD patients admitted in ICU. PNI could be a biomarker for mortality in CKD.",
-      "authors": "Bowen Xiong, Jiao Qin, Ning Ding",
+      "title": "Clinical profile of food addiction in adults seeking metabolic and bariatric surgery in Chile: baseline findings from a prospective multicenter study",
+      "abstract": "BackgroundFood addiction (FA) has been described in candidates for metabolic and bariatric surgery (MBS), but its preoperative psychological and metabolic correlates remain uncertain. This study aimed to characterize the clinical profile of FA in a Chilean multicenter cohort of patients undergoing preoperative evaluation for MBS.MethodsThis cross-sectional baseline analysis included 416 adults awaiting MBS at five Chilean medical centers. FA was measured using the Chilean Yale Food Addiction Scale 2.0. Baseline characteristics were compared by FA status. Group comparisons used Welch’s t-test, Mann–Whitney U, or categorical tests as appropriate; symptom-count correlations used Spearman’s rho. Multivariable logistic regression examined baseline associations, with center adjustment and influence diagnostics as sensitivity analyses.ResultsParticipants had a mean age of 37.8 ± 10.1 years; 76.4% were women. FA was present in 28.4% participants (n = 118), of whom 72.0% met criteria for severe FA. Current psychological treatment was associated with greater odds of FA (aOR = 1.91; 95% CI, 1.22–2.98; p = 0.005), with similar results after center adjustment (aOR = 1.97; 95% CI, 1.25–3.10). Differences in anthropometric and biochemical measures were not robust to multiplicity adjustment. FA symptom count was weakly correlated with fasting insulin (rho = 0.158; Holm-adjusted p = 0.045).ConclusionFA was common and predominantly severe but was not characterized by a consistent adverse anthropometric or metabolic profile. Current psychological treatment showed the most robust association w…",
+      "authors": "Ximena Díaz-Torrente, Ana Cristina Palacio, Marcela Cosentino et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1941378",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1978589",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Formulated compound oligosaccharides ameliorate DSS-induced ulcerative colitis in mice via regulating the gut microbiota and bile acid metabolism",
-      "abstract": "IntroductionFunctional oligosaccharides were used as an alternative natural substances to prevent ulcerative colitis (UC). However, there is lack of scientific and accepted standards for intake dose guidelines of functional oligosaccharides.MethodsThe daily intake of dietary components in Chinese Food Guide Pagoda and the recommended daily intake of 25-30 g dietary fiber for adults were referenced to design the composition of Formulated Compound Oligosaccharides (FCOS), including fructooligosaccharides (FOS), chitosan oligosaccharides (COS), galactooligosaccharides (GOS), and xylo-oligosaccharides (XOS), xanthan gum oligosaccharides (XGOS) and Auricularia Heimuer oligosaccharide (AHO). The effect of FCOS on UC was investigated by analyzing the inflammation cytokines, gut microbiome and bile acid metabolism.Results and discussionFCOS intervention effectively alleviated colitis related symptoms in DSS-induced UC mice by alleviating weight loss, shortened colon length, and spleen index, and colonic tissue damage. FCOS significantly inhibited the inflammatory response by enhancing the level of IL-10, and reducing the levels of TNF-α, IL-6, INF-γ, and oxidative stress-related enzymes MPO. Moreover, FCOS ameliorated the gut microbial community and bile acid metabolism in UC mice in terms of the increased relative abundance of the family Lachnospiraceae, genus Lactobacillus, Akkermansia, and norank_f_Muribaculaceae that aligned with the elevated level of HDCA and LCA, indicating that FCOS protected against the pathological process of UC by regulating gut microbiota and bile acid m…",
-      "authors": "Fang Gao, Zhenzhu Yang, Mengyuan Hao et al.",
+      "title": "Dietary fiber content of enteral formulas and time to first defecation in mechanically ventilated patients",
+      "abstract": "BackgroundConstipation is frequently encountered in mechanically ventilated critically ill patients receiving opioid sedation. Dietary fiber may enhance bowel motility, but evidence in critically ill patients remains limited.MethodsIn this prospective observational study, 66 mechanically ventilated adults with community-acquired pneumonia receiving enteral nutrition (EN) were categorized by formula fiber content as none, low (1.26–1.5 g/100 mL) or high (≥2.0 g/100 mL). The primary outcome was time to first defecation under the complete clinical management protocol, including rescue laxatives. Kaplan–Meier curves and Cox proportional hazards models adjusted for potential confounders were used to evaluate associations between fiber content and bowel motility.ResultsThe overall median Richmond Agitation-Sedation Scale score was −3 and did not differ between groups. Median time to first defecation was 4 (IQR 3–5), 5 (IQR 5–6) and 6 (IQR 5–7) days in high-, low- and no-fiber groups, respectively. High-fiber EN was associated with significantly earlier defecation compared with fiber-free formulas (HR = 2.68; 95% CI 1.44–5.01; p = 0.002), whereas low-fiber formulas showed no significant difference (HR = 1.28; 95% CI 0.48–3.40; p = 0.615). The association persisted after adjustment for remifentanil dose and formula osmolarity (adjusted HR = 3.10; 95% CI 1.51–6.34; p = 0.002) and in a competing-risks sensitivity analysis (subdistribution HR = 3.96; 95% CI 1.69–9.29; p = 0.002). However, the estimate depended on the formula characteristics included in the model, and was attenuated wh…",
+      "authors": "Olcay Dilken, Mustafa Altınay, Mehmet Nuri Yakar et al.",
       "published": "Nov 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2021771",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1903075",
       "image": "",
       "screen": "right"
     },
@@ -560,6 +560,86 @@
       "url": "https://link.springer.com/article/10.1007/s00394-026-04149-7",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04149-7/MediaObjects/394_2026_4149_Fig1_HTML.png",
       "screen": "right"
+    },
+    {
+      "title": "Opportunities and limitations of image analysis-based microplastic quantification and characterization in a hydrological context",
+      "abstract": "Precise characterization of microplastic morphology and size distribution is essential for understanding particle mobility through porous media, since particle size and morphology strongly influence filtration, retention, and transport behavior. Image analysis has been investigated as a cost-effective and efficient way to quantify and measure polydisperse environmental microplastics, but it has yet to be proven effective for use in hydrological studies. In this study, three common image-analysis workflows were evaluated to quantify concentrations and size distributions of Nile Red-stained microplastics in laboratory transport studies. Filter images were captured using (1) a digital single-lens reflex camera; or (2) a stereomicroscope, both as random frames or as stitched full-filter images. Automated particle counts were compared to manual counts from various dilutions, based on panoramic full-filter images. Then, a controlled sand column experiment was conducted as proof-of-concept to evaluate method performance under advective transport conditions. All imaging approaches exhibited concentration-dependent sensitivity, with high particle densities causing quantification and sizing errors due to particle overlap (coincidence) and fluorescence halo effects. Stitched full-filter stereomicroscopic images were deemed too time-consuming for use in high-throughput hydrological studies, but DSLR photography and random frame-stereomicroscopy identified comparable breakthrough timing and mobility trends. Differences in particle recovery and relative concentration magnitudes were driv…",
+      "authors": "Ofir Meidan, I. Zohar, S. Arnon et al.",
+      "published": "2026",
+      "venue": "Microplastics and Nanoplastics",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "c1cb297987f2c744cd9d263c55831499cfb6769a",
+      "url": "https://doi.org/10.1186/s43591-026-00212-6",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "Phosphorus in Balance: Evaluating the Costs and Benefits of a Circular Economy Approach",
+      "abstract": "This paper presents a comprehensive cost-benefit analysis of producing alternative phosphorus (P) fertilizers from recycled water treatment residuals (Fe-WTR) and cowshed effluents. The cost-benefit values of Fe-WTR are compared to the net costs of recycling P using a synthetic adsorbent (commonly used practice-layered double hydroxide, P-LDH) and the costs of commercial fertilizers. Dairy wastewater is used as a source of P. The cost of 1 ton P using the Fe-WTR process is €329. In contrast, synthetic adsorbents (P-LDH) incur significantly higher costs, amounting to €3329 per ton, underscoring the economic advantage of utilizing waste-derived materials. Adopting Fe-WTR fertilizer not only offers substantial cost savings by avoiding landfill fees (€40 per ton) and wastewater discharge fines (€500 per ton) but also reduces environmental impacts when compared to the use of commercial P fertilizers (non-recycled P). The Fe-WTR method mitigates eutrophication and pollution, presenting the dual benefit of cost-effectiveness and environmental protection, which exceeds the common P recycling practice (LDH). Our conclusions are based on production processes in Israel and compared to previous cost estimations at the world level, assessing the potential gain from such circular production of P globally. Recycling P from waste streams can be economically viable and environmentally preferable at small and large economic scales, supporting global sustainability goals.",
+      "authors": "H. E. Ganem, I. Zohar, M. Litaor et al.",
+      "published": "2024",
+      "venue": "Journal of Environmental Science Studies",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": null,
+      "s2_paper_id": "5a7645fb724f2527117a809194848a4b84de25da",
+      "url": "https://doi.org/10.20849/jess.v7i2.1469",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "The impact of alternative recycled and synthetic phosphorus sources on plant growth and responses, soil interactions and sustainable agriculture - lettuce (Lactuca sativa) as a case model.",
+      "abstract": "This research assesses the efficacy of two phosphorus (P) adsorbents as alternative fertilizers in promoting lettuce growth. A synthetic Mg/Al-layered double hydroxide (LDH) and an iron-based recycled water treatment residual (Fe-WTR), both enriched with P from dairy wastewater and added at three dosage levels. We hypothesized that the adsorbents' physicochemical nature will overshadow the biological efforts in the plant ecosystem to increase P solubility, impacting plant growth, nutritional composition, and metabolite profiles. Fe-WTR significantly enhanced lettuce biomass compared to LDH. Yet, elemental analysis revealed higher or equal P concentrations in the low-biomass LDH plants relative to other treatments. Phosphorus uptake appears to influence the assimilation of other nutrients that divided into two groups: calcium, magnesium, zinc, and copper with notable correlations to P and nitrogen, iron, aluminum, vanadium and manganese with low correlations to P. Conversely, P retained poor correlation with most metabolites whereas iron showed a higher correlation with numerous metabolites. Analysis of metabolites, encompassing carbohydrates, the Krebs cycle, amino acids, nucleic acids, and stress and regulatory pathways, revealed diminished levels in the LDH treatments. Overall, carbon assimilation (plant growth) was more effectively predicted by soil P availability (adsorbent type and dose) rather than by cellular P concentration, suggesting root signaling was at play, influencing carbohydrate translocation to the roots. Diminished levels of cellular sugars further affect…",
+      "authors": "I. Zohar, H. E. Ganem, D. DiSegni et al.",
+      "published": "2024",
+      "venue": "Science of the Total Environment",
+      "feedName": "Lab Research",
+      "citationCount": 9,
+      "recentCitations": 1,
+      "quartile": "Q1",
+      "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
+      "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "Biogeochemical impacts on soil phosphorus and other macro- and micro elements solubility, ratios and forms during heatwaves",
+      "abstract": "Increased frequency and amplitude of extreme heat events can affect soil temperature, and biogeochemical processes. High temperatures may have contradicting geochemical and biological effects on essential elements solubility and forms. Endothermic behavior of minerals and oxides results in decreased solubility with increased temperature, while bio-mineralization is stimulated in response to high temperature. To elucidate heatwave impacts on soil biogeochemical processes, we performed a controlled soil incubation experiment and a field survey. Wet and dry alluvial soil sets were incubated at background temperature (33°C) for two weeks and then, a sequence of three heat events was induced (41°C/33°C alternations, five days each) followed by two short events of extreme heat (48°C for two days). Most soil indices changed trends after about 25-30 days. At the first part of the period, P, Al, Fe appeared to reflect endothermic behavior of (hydr)oxides and minerals in the dry soil (i.e., sorbed P was likely dependent on Fe (hydr)oxides dissolution), while trends of Fe/Al in the wet soil followed the dissolved organic C trend. Phosphatases enzymatic activities fluctuated positively with temperature, emphasizing the activity of residual extracellular enzymes sorbed to soil particles (dry soil) in addition to living cells excreted enzymes (wet soil). With the 3 rd heatwave, soluble P dramatically fluctuated with temperature, suggesting a sequence of temperature-enhanced bio-mineralization, releasing P to the soil solution, counteracted by geochemical sorption, removing P from solutio…",
+      "authors": "I. Zohar, Maria Khoury, Yael Kirshenbaum et al.",
+      "published": "2023",
+      "venue": "Goldschmidt2023 abstracts",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": null,
+      "s2_paper_id": "e71980935a3dcce1c2b9257fe6bd261b6cf61461",
+      "url": "https://doi.org/10.7185/gold2023.18565",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
     },
     {
       "title": "Effect of Quinoa Protein Concentrate in Particulate and Fibrillar Forms on the Physico-Chemical Properties of Quinoa Starch Gels",

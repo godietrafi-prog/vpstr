@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:40:42Z",
+  "updated": "2026-12-04T07:10:48Z",
   "items": [
     {
       "title": "Indonesia’s deforestation gamble undermines its own food security",
@@ -42,42 +42,42 @@
       "screen": "left"
     },
     {
-      "title": "Cultivar-dependent processing suitability of kiwifruit under radio frequency-vacuum drying: Insights from dielectric properties, product quality, and multi-criteria evaluations",
+      "title": "Storage effect on enzymatic browning susceptibility of russet-type potato cultivars",
       "abstract": "",
-      "authors": "Jingfang Ao, Jilong Gao, Tingting Xu et al.",
+      "authors": "Pankaj Kumar Yadav, Samuel Paytosh, Jessica Smith et al.",
       "published": "Jan 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S030881462604584X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S030881462604611X?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Effects of tannic acid and laccase on the rheological properties of Marama Bean ( Tylosema esculentum ) protein concentrate dough",
+      "title": "Fermentation-driven chemical remodeling of buckwheat by Meju-derived Lactobacillus murinus (BKW-6): phenolic enrichment and oxidative stress bioactivity in cellular and mouse models",
       "abstract": "",
-      "authors": "Daddy Kgonothi, Kwaku Gyebi Duodu, Mohammad Naushad Emmambux",
+      "authors": "Harshavardhan Mohan, Pavithra Muthukumar Sathya, Satabdi Acharya et al.",
       "published": "Jan 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626044730?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046005?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Development of walnut oil microcapsules stabilized by ultrasound-pretreated bean protein-maltodextrin Maillard conjugates: Physicochemical stability, antioxidant potential, and in vitro biocompatibility",
+      "title": "A novel HPLC-MS approach for petroselinic acid quantification in Apiaceae seed oils: moving beyond derivatization",
       "abstract": "",
-      "authors": "Rukiye Gundogan, Hannah Behnsen, Frank Steinbach et al.",
+      "authors": "Eleonora Spinozzi, Giada Trebaiocchi, Andrea De Angelis et al.",
       "published": "Jan 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626044791?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626045875?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Improving the aqueous solubility of hesperetin 7-O-glucoside through cyclodextrin inclusion: Physicochemical characterization, molecular simulation and in vivo antioxidant evaluation",
+      "title": "Pocket-guided screening of lactoferrin-bioactive compound complexes: Molecular interactions, physicochemical characterization, antioxidant activity, and apparent iron-binding modulation",
       "abstract": "",
-      "authors": "Ping Chen, Chao Li, Siming Zhu et al.",
+      "authors": "Xin Liu, Pei yang Wang, Jie Liu et al.",
       "published": "Jan 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046261?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626045735?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -242,6 +242,16 @@
       "screen": "left"
     },
     {
+      "title": "One whey, two ways: bacterial and fungal components of pingo microbiome, the endogenous starter of Minas Artisanal Cheese, carry distinct spatiotemporal signatures",
+      "abstract": "",
+      "authors": "Gustavo Augusto Lacorte, Daniel Arantes Pereira, Daniele Stornino de Freitas et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003321?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Tulane virus—a human norovirus surrogate—persistence during hydroponic cultivation of leaf lettuce based on soilless substrate type",
       "abstract": "",
       "authors": "Gayatri Rajashekhar Dhulappanavar, Ryan W. Dickson, Kristen E. Gibson",
@@ -272,13 +282,23 @@
       "screen": "left"
     },
     {
-      "title": "Fluorescent tracer-guided evaluation of synergistic elimination against intestinal Salmonella Enteritidis infection by bacteriophage P2 combined with Lacticaseibacillus paracasei",
+      "title": "Assessing novel acoustic freezing methods for bivalve seafood: Impacts on nutrient and tissue integrity in Mytilus edulis",
       "abstract": "",
-      "authors": "Lei Yuan, Jiao Li, Caowei Chen et al.",
-      "published": "Apr 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003515?dgcid=rss_sd_all",
-      "image": "",
+      "authors": "Broderick J. House, Lorraine Archer, Daniel A. Cossey et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01095-w",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01095-w/MediaObjects/41538_2026_1095_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Mapping protein quality and environmental sustainability across commonly consumed foods in the USA",
+      "abstract": "",
+      "authors": "Chris Vogliano, Selena Ahmed, Katharine M. Ng et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01161-3",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01161-3/MediaObjects/41538_2026_1161_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -299,26 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01246-z",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01246-z/MediaObjects/41538_2026_1246_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Critical review on flavor characteristics, formation mechanisms, bioactivities and future perspectives of large-leaf yellow tea",
-      "abstract": "",
-      "authors": "Xiangyang Guo, Xiaochun Wan, Chi-Tang Ho",
-      "published": "Nov 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01241-4",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01241-4/MediaObjects/41538_2026_1241_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Surface assembling of individual probiotics with pH-responsive epigallocatechin gallate nanoparticles against DSS-induced colitis",
-      "abstract": "",
-      "authors": "Suqing Lan, Jike Shuai, Ziyang Deng et al.",
-      "published": "Nov 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01142-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01142-6/MediaObjects/41538_2026_1142_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,43 +362,43 @@
       "screen": "left"
     },
     {
-      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
-      "abstract": "Researchers from Skoltech—a VEB.RF Group institution—and the Zelinsky Institute of Organic Chemistry of the Russian Academy of Sciences have devised an algorithm that automatically spots palladium-containing ions in mass spectrometry data. These data come from high-tech devices that determine the composition of chemical mixtures and help scientists study how palladium-catalyzed reactions, among whose products are drugs and agrochemicals, actually unfold. Interpreting mass spectrometry data by hand, however, is time-consuming and requires highly trained specialists. Automating this step saves time and reduces the need for experts. The study is published in Nature Communications.",
+      "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
+      "abstract": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/ai-tool-spots-palladiu.jpg",
+      "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/how-an-ancient-asteroi.jpg",
       "screen": "right"
     },
     {
-      "title": "Sensor system for popular sports changes color in response to pressure",
-      "abstract": "Materials that change color when subjected to mechanical force offer a wide range of fascinating applications, from monitoring force-sensitive processes in industry and skilled trades with visual pressure measurement layers to visualizing forces during medical procedures. Researchers at the Fraunhofer Institute for Applied Polymer Research IAP use these chromogenic materials to manufacture products such as coatings and films. They are now working under contract with U.S.–based Omega Sports Technology to develop a chromogenic sensor system for a wide range of ball sports: A reversible color change reveals where the ball strikes the ground.",
+      "title": "Measuring the nanoscale chemistry of airborne particles",
+      "abstract": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets suspended in the air: aerosols.",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-sensor-popular-sports-response-pressure.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/sensor-system-for-popu.jpg",
+      "url": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pinpointing-pollution-1.jpg",
       "screen": "right"
     },
     {
-      "title": "New SEM–EDS mapping approach gives scientists a broader view of fine particles collected from air",
-      "abstract": "University of Kentucky researchers have developed a systematic approach for examining heterogeneous atmospheric PM2.5 deposits. When scientists use electron microscopy to study atmospheric particulate matter, a seemingly simple decision can influence what they ultimately observe: Where on the filter should they look?",
+      "title": "Robotic measurement system speeds up the search for new catalysts",
+      "abstract": "Whether for producing green hydrogen or for fuel cells, many key technologies of the energy transition depend on electrocatalysts—materials that speed up chemical reactions at electrodes. Alloys made of several metals are considered particularly promising because their properties can be finely tuned through their composition. In theory, there are millions of possible combinations, and the challenge lies in finding the right ones. A research team at Ruhr University Bochum has now developed a measurement system that explores such vast material spaces largely on its own.",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-semeds-approach-scientists-broader-view.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/new-semeds-mapping-app.jpg",
+      "url": "https://phys.org/news/2026-12-robotic-catalysts.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/robotic-measurement-sy.jpg",
       "screen": "right"
     },
     {
-      "title": "A new portable technology for faster detection of respiratory viruses",
-      "abstract": "Rapid, reliable detection of respiratory viruses is essential for controlling infectious diseases and responding to future outbreaks. Polymerase chain reaction (PCR) is widely recognized as a reliable method for identifying viruses, but conventional PCR systems often require bulky equipment, considerable energy and lengthy temperature cycling.",
+      "title": "Newly developed reusable sensing material enables ultrafast dual-mode detection of glyphosate",
+      "abstract": "Chinese researchers have developed a reusable sensing material for the rapid detection of glyphosate. The material, named FCP@NR, is based on a Schiff base complex and enables highly sensitive detection through changes in fluorescence and color. The study, led by professor Jiang Changlong from the Institute of Solid State Physics at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, was published in Talanta on Nov. 20.",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-new-portable-technol.jpg",
+      "url": "https://phys.org/news/2026-12-newly-reusable-material-enables-ultrafast.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/newly-developed-reusab.jpg",
       "screen": "right"
     },
     {
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "This popular fermented food could help flush nanoplastics from your body",
+      "abstract": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+      "image": "https://www.sciencedaily.com/images/1920/microplastic-particles-on-fingers-hand.webp",
+      "screen": "right"
+    },
+    {
       "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
       "abstract": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
       "authors": "",
@@ -472,52 +482,42 @@
       "screen": "right"
     },
     {
-      "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-      "abstract": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
-      "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Independent and joint associations of tooth count and cMIND diet with hearing impairment in Chinese older adults: a nationwide cross-sectional study",
-      "abstract": "BackgroundThe tooth count is a structural indicator of oral health and affects overall health. However, the association between tooth count, the Chinese version of the MIND (cMIND) diet, and hearing impairment (HI) in older adults remains unclear.MethodsUsing data from the 2017–2018 wave of the Chinese Longitudinal Healthy Longevity Survey (CLHLS), we included 14,714 participants with complete data on tooth count, dietary frequency, and self-reported hearing impairment in the final analysis. Multivariable logistic regression was used to examine the associations of tooth count and cMIND diet with HI, reporting odds ratios (OR) and 95% confidence intervals (95% CI), and to test for interaction. Subgroup and sensitivity analyses were subsequently performed.ResultsThe prevalence of HI was 22%. The analysis revealed that, compared with 0 teeth, the ORs for 1–19 teeth and ≥20 teeth were 0.70 (95% CI: 0.62–0.80) and 0.54 (95% CI: 0.43–0.67), respectively. Each 1-point increase in the continuous cMIND diet score was associated with lower odds of HI (OR = 0.93, 95% CI: 0.89–0.97, p = 0.002), but the high cMIND diet group was not significantly associated with HI (OR = 0.87, 95% CI: 0.74–1.01, p = 0.075). In the joint analysis, the lowest point estimate was observed among participants with ≥20 teeth and a high cMIND diet level (OR = 0.49, 95% CI: 0.34–0.73); this finding is descriptive. The robustness of the results was verified through several sensitivity analyses.ConclusionAmong Chinese older adults, retaining more teeth and higher continuous cMIND diet scores were both inversely as…",
-      "authors": "Chen Wu, Tongxu Zhang, Yuhan Liu et al.",
+      "title": "Machine learning insights into the interplay of serum 25(OH)D and plasma fatty acids in breast and gastric tumors",
+      "abstract": "ObjectiveData regarding the combined impact of vitamin D and fatty acid metabolism on solid tumors in Northeast China remain scarce. This study investigated the associations between serum 25(OH)D, plasma fatty acid profiles, and clinicopathological features in breast and gastric tumor patients to elucidate metabolic interaction networks.MethodsIn this single-center cross-sectional study of 343 patients (160 malignant breast, 97 benign breast, and 86 malignant gastric tumors), serum 25(OH)D, total cholesterol, and 31 plasma fatty acid metrics were quantified via LC–MS/MS and enzymatic assays. Analyses integrated 1:2 propensity score matching (PSM) for age, collinearity-filtered (VIF < 5) knowledge-informed multivariable regression, nested cross-validated elastic-net and support vector machine (SVM) modeling, PLS-DA, and bootstrap-validated Gaussian graphical models (GGMs).ResultsVitamin D deficiency was highly prevalent across all cohorts. Post-PSM (n = 198), lower plasma eicosapentaenoic acid (EPA; OR = 0.33 per 1-SD, p = 0.002) and higher docosatetraenoic acid (DTA; OR = 2.35, p = 0.028) and total cholesterol (OR = 1.95, p = 0.010), rather than 25(OH)D (p = 0.895), were independently associated with breast malignancy versus benign status. Within malignant breast cancer, serum 25(OH)D was the sole stable predictor inversely associated with advanced TNM stage (OR = 0.267 per 1-SD, p < 0.001; bootstrap selection frequency = 100%) and varied across molecular subtypes (p = 0.039). Exploratory network analysis confirmed a stable inverse 25(OH)D-TNM stage partial correlation (par…",
+      "authors": "Yu Zhong, Liyuan Ke, Yu Li et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2017117",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1980924",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients",
-      "abstract": "BackgroundPediatric end-stage liver disease (ESLD) is associated with high mortality, and liver transplantation is its only curative therapy. However, the perioperative period of pediatric liver transplantation is prone to malnutrition, which is linked to poor outcomes. Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study summarizes the best available evidence to address this gap.MethodsFollowing the “6S” evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. Eligible document types included clinical practice guidelines, evidence summaries, expert consensuses, systematic reviews/meta-analyses, and original studies focusing on perioperative nutritional management in pediatric liver transplant patients. The search covered all databases from their inception to November 13, 2025. Two researchers independently performed literature screening, quality assessment, and evidence extraction.ResultsA total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies. Twenty-five pieces of best evidence were synthesized across six core domains: establishment of a multi-disciplinary team, nutritional screening and assessment, preoperative nutritional management, intraoperative nutritional management, postoperative nutritional management, and nutr…",
-      "authors": "Xiangyun Li, Ying Jiang, Man Wang et al.",
+      "title": "Impact of GNRI-defined nutritional status on postoperative prognosis after hip arthroplasty for femoral neck fracture in older adults",
+      "abstract": "BackgroundGNRI-defined nutritional risk seems to be a strong, but still underexplored, factor influencing results in elderly individuals who undergo hip arthroplasty for femoral neck fractures.ObjectiveTo explore the effect of GNRI-defined nutritional risk on perioperative outcomes, the pace of functional recuperation, and mortality in older adults after hip arthroplasty.MethodsThis single-center retrospective cohort included 900 patients aged ≥65 years treated between 2018 and 2023. Patients were classified into NNF (n = 398), MNF (n = 332), and SNF (n = 170) according to the study nutritional-risk classification. Group comparisons used analysis of variance and chi-square tests. Logistic regression estimated crude and adjusted odds ratios (ORs), controlling for age, sex, ASA class ≥III, Charlson Comorbidity Index, diabetes, chronic kidney disease, cognitive impairment, and preoperative delay.ResultsAmong 900 patients, 398 were NNF, 332 MNF, and 170 SNF. SNF patients were older (80.79 ± 8.43 vs. 75.34 ± 6.53 years), with lower BMI (21.81 ± 3.91 vs. 25.06 ± 3.95 kg/m2) and albumin (2.94 ± 0.61 vs. 3.87 ± 0.41 g/dL; p < 0.001). Transfusion was more frequent (38.8% vs. 17.6%; p < 0.001). Delirium affected 27.1% versus 9.3%, and pneumonia 17.6% versus 6.0% (p < 0.001). One-year mortality was 13.3%, 23.8%, and 36.5% in NNF, MNF, and SNF, respectively (p < 0.001). After adjustment for age, sex, ASA class, and Charlson index, SNF was associated with mortality (OR 4.20, 95% CI 2.53–6.96), complications (OR 3.16, 95% CI 2.00–5.00), and delirium (OR 3.93, 95% CI 2.22–6.93). All p-val…",
+      "authors": "Chongxiao Sun, Yue Liu, Zhi Wang",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1885121",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1945382",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Immunonutritional indices and 24-h neurological response after intravenous thrombolysis for acute ischemic stroke: a single-center retrospective cohort study",
-      "abstract": "BackgroundThe clinical relevance of routine immunonutritional indices for very early neurological response after intravenous thrombolysis (IVT) remains uncertain. We compared the prognostic nutritional index (PNI), hemoglobin-albumin-lymphocyte-platelet (HALP) score, and controlling nutritional status (CONUT) score in patients with acute ischemic stroke.MethodsThis single-center retrospective cohort included 631 adults with acute ischemic stroke treated with IVT at Changsha Central Hospital between January 2020 and May 2026. Early neurological improvement (ENI) was defined as a reduction of at least 4 points in the National Institutes of Health Stroke Scale (NIHSS) score or a 24-h NIHSS score of 0–1. Associations were examined using multivariable logistic regression, quartile analyses, and restricted cubic splines. Incremental discrimination was assessed by comparing a clinical model with models adding each index in a common complete-case cohort.ResultsAmong 631 patients, 204 (32.3%) achieved ENI. Higher PNI (per 5-point increase: odds ratio [OR] 1.295, 95% confidence interval [CI] 1.106–1.515; P = 0.001; n = 523) and HALP (per 10-unit increase: OR 1.112, 95% CI 1.043–1.186; P = 0.001; n = 521) were associated with ENI after full adjustment. CONUT was not independently associated with ENI (per-point OR 0.890, 95% CI 0.782–1.012; P = 0.076; n = 503). In the common cohort (n = 502), adding PNI, HALP, or CONUT changed the area under the receiver operating characteristic curve by 0.014, 0.017, and 0.004, respectively; none of these increments was statistically significant.Concl…",
-      "authors": "Yanwen Zeng, Huan Liang, Cai Zhou",
+      "title": "Vitamin D status and parathyroid hormone levels in adults with type 2 diabetes: nonlinear associations and an exploratory breakpoint analysis",
+      "abstract": "BackgroundThe vitamin D-parathyroid hormone (PTH) axis is central to calcium-phosphate homeostasis, but its dose-response pattern in adults with type 2 diabetes (T2D) and preserved eGFR remains unclear.MethodsClinical data from adults with T2D and eGFR ≥ 60 mL/min/1.73 m2 at the Metabolic Management Center were analyzed in this cross-sectional study. Serum 25(OH)D was examined continuously and by quartiles in relation to PTH using multivariable linear regression, smooth curve fitting, and two-piecewise linear regression. Multiple imputation was used for the primary analyses, with complete-case and additional sensitivity analyses accounting for serum calcium and medication-record variables.ResultsA total of 1,271 participants were included. In the primary fully adjusted model (n = 1,271), each 1 ng/mL increase in serum 25(OH)D was associated with a 0.40 pg/mL lower PTH level (β = −0.40, 95% CI: −0.52 to −0.27; P < 0.001), with lower PTH also observed across higher 25(OH)D quartiles. The search-adjusted global test of slope change supported a nonlinear association (P = 0.014). Exploratory piecewise regression identified a potential estimated breakpoint at 16.66 ng/mL. The inverse association was stronger below this estimated point (β = −1.51, 95% CI: −2.20 to −0.82; P < 0.001) and weaker above it (β = −0.23, 95% CI: −0.37 to −0.08; P = 0.022). The association differed by age (P for interaction = 0.010).ConclusionAmong adults with T2D and preserved eGFR, higher serum 25(OH)D was associated with lower PTH, particularly at low 25(OH)D concentrations. The estimated breakpoint was…",
+      "authors": "Chunyi Xu, Yiming Zhang, Chunyan Zhu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2011201",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1955719",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Perceived sport nutrition literacy and dietary quality among Chinese college athletes: the chain mediating role of nutrition attitudes and self-efficacy",
-      "abstract": "IntroductionSport nutrition literacy is increasingly viewed as a modifiable contributor to athletes’ eating behavior, yet how it relates to dietary quality scored against dietary guidelines remains unclear. This study tested a chain mediation model in which nutrition attitudes and nutrition self-efficacy link perceived sport nutrition literacy to dietary quality among Chinese college athletes.MethodsA cross-sectional survey was conducted in eight universities in Zhengzhou, Henan Province, China. Valid responses came from 742 student-athletes (58.2% male; mean age = 20.56 years) after quality screening of 884 questionnaire openings. Perceived sport nutrition literacy, nutrition attitudes, and nutrition self-efficacy were measured with Likert scales adapted from validated instruments, and dietary quality was indexed by the Chinese Healthy Eating Index computed from an abbreviated food frequency questionnaire. Confirmatory factor analysis tested the measurement model, and the chain mediation model was estimated with covariate-adjusted regressions, with inference based on bias-corrected bootstrap confidence intervals from 5,000 resamples and robustness checked through university fixed effects and sex-stratified models.ResultsThe three-factor model fit the data well and clearly outperformed a single-factor model, and heterotrait-monotrait ratios below 0.56 supported discriminant validity. Perceived sport nutrition literacy was positively associated with dietary quality (beta = 0.389, p < 0.001). Bootstrap intervals excluded zero for all three indirect routes: through nutrition a…",
-      "authors": "Di Zhang, Xianfa Liu, Yu Huo et al.",
+      "title": "Decoding millet adoption behavior in Northern India: integrating the theory of consumption values and the theory of planned behavior",
+      "abstract": "IntroductionThis study aims to examine the linkages among consumption values, attitude, perceived behavioral control, subjective norms, and behavioral intention to adopt millets with respect to the Theory of Consumption Values (TCV) and the Theory of Planned Behavior (TPB). To get a holistic viewpoint of the association, it also analyzes the mediating role of the three TPB determinants and the moderating role of generation (GenY and GenZ).MethodsA quantitative, cross-sectional research design was employed, using primary data collected through a structured questionnaire from respondents in Northern India, specifically Punjab, Chandigarh, and the National Capital Region (NCR). Of the 1,200 individuals surveyed, 730 responses were deemed suitable for examination. The data were examined using Variance-Based Structural Equation Modeling (VB-SEM) in SmartPLS 4.ResultsThe results show that consumption values significantly influence attitude, perceived behavioral control, subjective norms, and behavioral intention. All three behavioral determinants positively affect intention and partially mediate the relationship between consumption values and intention. Moreover, the interaction between consumption values and generation is positive and significant, indicating that the association between consumption values and behavioral intention is stronger among Gen Z than Gen Y.DiscussionThis study contributes to the literature by integrating TCV and TPB into a holistic framework for analyzing millet adoption. These findings have practical implications for improving consumers’ perceptions of …",
+      "authors": "Harsh Preet Singh Neerav, Padma Kumar Nair, Mohit Taneja et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2033482",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1972373",
       "image": "",
       "screen": "right"
     },
@@ -689,7 +689,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 6,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
@@ -749,7 +749,7 @@
       "venue": "Journal of food science and technology",
       "feedName": "Lab Research",
       "citationCount": 12,
-      "recentCitations": 2,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
       "url": "https://doi.org/10.1007/s13197-022-05534-w",
@@ -768,7 +768,7 @@
       "published": "2024",
       "venue": "Toxins",
       "feedName": "Lab Research",
-      "citationCount": 21,
+      "citationCount": 22,
       "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
@@ -968,8 +968,8 @@
       "published": "2024",
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
-      "citationCount": 21,
-      "recentCitations": 0,
+      "citationCount": 22,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",

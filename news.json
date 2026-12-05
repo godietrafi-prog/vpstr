@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:34:00Z",
+  "updated": "2026-12-05T00:27:08Z",
   "items": [
     {
       "title": "Soil degradation leads to agricultural and economic costs in a major global breadbasket",
@@ -362,6 +362,26 @@
       "screen": "left"
     },
     {
+      "title": "Portable test strip can detect phosphate pollution in water",
+      "abstract": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/november-2026-cover-of.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Record-length nanopores hold molecules longer for improved detection",
+      "abstract": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/record-length-nanopore.jpg",
+      "screen": "right"
+    },
+    {
       "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
       "abstract": "While preparing his lecture notes, Farshid Jafarpour stumbled upon something he had long taken for granted. But this time, he began to question it. He soon realized that an assumption he had been teaching his students was wrong. He waited until the end of the semester, put his findings on paper and submitted his calculations just two weeks later. The results suggest that physicists may have been teaching something fundamentally wrong for nearly half a century. His paper is published in Physical Review Letters.",
       "authors": "",
@@ -379,26 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/how-an-ancient-asteroi.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Measuring the nanoscale chemistry of airborne particles",
-      "abstract": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets suspended in the air: aerosols.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pinpointing-pollution-1.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Robotic measurement system speeds up the search for new catalysts",
-      "abstract": "Whether for producing green hydrogen or for fuel cells, many key technologies of the energy transition depend on electrocatalysts—materials that speed up chemical reactions at electrodes. Alloys made of several metals are considered particularly promising because their properties can be finely tuned through their composition. In theory, there are millions of possible combinations, and the challenge lies in finding the right ones. A research team at Ruhr University Bochum has now developed a measurement system that explores such vast material spaces largely on its own.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-robotic-catalysts.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/robotic-measurement-sy.jpg",
       "screen": "right"
     },
     {
@@ -749,7 +749,7 @@
       "venue": "Journal of food science and technology",
       "feedName": "Lab Research",
       "citationCount": 12,
-      "recentCitations": 2,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
       "url": "https://doi.org/10.1007/s13197-022-05534-w",

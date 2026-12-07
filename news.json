@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:39:06Z",
+  "updated": "2026-12-07T10:49:21Z",
   "items": [
     {
       "title": "Soil degradation leads to agricultural and economic costs in a major global breadbasket",
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "abstract": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+      "image": "https://www.sciencedaily.com/images/1920/hands-pouring-white-round-pills-from-plastic-bottle-medicine-vitamins-melatonin-supplements.webp",
+      "screen": "right"
+    },
+    {
       "title": "This popular fermented food could help flush nanoplastics from your body",
       "abstract": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
       "authors": "",
@@ -462,32 +472,42 @@
       "screen": "right"
     },
     {
-      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
-      "abstract": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake of four essential nutrients: iodine, calcium, riboflavin, and vitamin B12.",
+      "title": "Scientists discover a surprising source of protein we’ve been throwing away",
+      "abstract": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into valuable ingredients.",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
-      "image": "https://www.sciencedaily.com/images/1920/alternative-milk-dairy-free-plant-based.webp",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+      "image": "https://www.sciencedaily.com/images/1920/marigold-flowers-blooming.webp",
       "screen": "right"
     },
     {
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "abstract": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-      "image": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Machine learning insights into the interplay of serum 25(OH)D and plasma fatty acids in breast and gastric tumors",
-      "abstract": "ObjectiveData regarding the combined impact of vitamin D and fatty acid metabolism on solid tumors in Northeast China remain scarce. This study investigated the associations between serum 25(OH)D, plasma fatty acid profiles, and clinicopathological features in breast and gastric tumor patients to elucidate metabolic interaction networks.MethodsIn this single-center cross-sectional study of 343 patients (160 malignant breast, 97 benign breast, and 86 malignant gastric tumors), serum 25(OH)D, total cholesterol, and 31 plasma fatty acid metrics were quantified via LC–MS/MS and enzymatic assays. Analyses integrated 1:2 propensity score matching (PSM) for age, collinearity-filtered (VIF < 5) knowledge-informed multivariable regression, nested cross-validated elastic-net and support vector machine (SVM) modeling, PLS-DA, and bootstrap-validated Gaussian graphical models (GGMs).ResultsVitamin D deficiency was highly prevalent across all cohorts. Post-PSM (n = 198), lower plasma eicosapentaenoic acid (EPA; OR = 0.33 per 1-SD, p = 0.002) and higher docosatetraenoic acid (DTA; OR = 2.35, p = 0.028) and total cholesterol (OR = 1.95, p = 0.010), rather than 25(OH)D (p = 0.895), were independently associated with breast malignancy versus benign status. Within malignant breast cancer, serum 25(OH)D was the sole stable predictor inversely associated with advanced TNM stage (OR = 0.267 per 1-SD, p < 0.001; bootstrap selection frequency = 100%) and varied across molecular subtypes (p = 0.039). Exploratory network analysis confirmed a stable inverse 25(OH)D-TNM stage partial correlation (par…",
-      "authors": "Yu Zhong, Liyuan Ke, Yu Li et al.",
+      "title": "Intermittent fasting induces sex-dependent, tissue-specific metabolic adaptations in Fischer-344 rats",
+      "abstract": "AimIntermittent fasting (IF) has gained significant popularity in the general population and the research community for its potential metabolic and neurological effects. Alternate-day fasting (ADF) is an IF paradigm that alternates 24-h feeding and fasting periods. In this study, we hypothesized that tissue-specific metabolic adaptations and shifts in body composition contribute to sex-dependent responses to ADF.Methods36, 2-month-old Fisher-344 rats were randomly assigned to four groups: ad libitum (AL) males, ADF males, AL females, and ADF females. The AL group had 24/7 access to food and water, while the ADF group followed an ADF regimen during the 4-week intervention. Body composition was assessed between study days 15 and 19, grip strength on days 20–23, and the Novel Object Recognition (NOR) task was assessed on days 24–28. Skeletal muscles, hippocampi, and adipose tissues were collected for protein analysis.ResultsADF significantly reduced lean, fat, and body masses in males (p < 0.0001), but females exhibited comparatively limited changes in body composition. Recognition memory was the highest in ADF females (p = 0.0313). In the soleus muscle, female ADF tissue had increased PGC1α protein levels and a reduced abundance of the atrophy-associated proteins Atrogin-1 and MuRF1 compared to female AL. In adipose tissue, UCP1 expression was sex-dependent. Hippocampal CPT1 and TSC1 expression were significantly greater in males independent of diet, whereas p-mTOR signaling was unchanged.ConclusionADF induces sex- and tissue-specific metabolic adaptations, with females exhib…",
+      "authors": "Keshari H. Sudasinghe, Zachary J. White, Sabrina A. Veith et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1980924",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1938911",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Editorial: The impact of dietary patterns and nutrients on cardiometabolic diseases",
+      "abstract": "",
+      "authors": "Yifei Feng, Yacong Bo, Sisi Cao et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2049553",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis",
+      "abstract": "ObjectivesCreatine supplementation combined with resistance training has been widely used to improve muscle strength and body composition in middle-aged and older adults. However, whether these muscular adaptations translate into improvements in physical function remains unclear. This study aimed to evaluate the effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults.MethodsThis study was conducted in accordance with the PRISMA 2020 statement. PubMed, Web of Science, Embase, the Cochrane Library, and EBSCO databases were systematically searched from inception to March 11, 2026. Randomized controlled trials comparing oral creatine supplementation combined with resistance training with placebo combined with resistance training were included. The primary quantitative outcome was sit-to-stand performance. Hedges’ g, representing the bias-corrected standardized mean difference (SMD), was pooled using a random-effects model. Other physical function outcomes, pain-related outcomes, and disease-specific functional status outcomes were synthesized narratively.ResultsEight randomized controlled trials were included in the qualitative synthesis, of which five provided data suitable for the meta-analysis of sit-to-stand performance. Compared with placebo combined with resistance training, creatine supplementation combined with resistance training significantly improved sit-to-stand performance (Hedges’ g = 0.501, 95% CI: 0.093–0.909, p = 0.016), with low between-study heterogeneity (I2 = 23.3%). The narrative synthesis …",
+      "authors": "Youwei Yao, Xuesong Niu",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1936501",
       "image": "",
       "screen": "right"
     },
@@ -502,62 +522,42 @@
       "screen": "right"
     },
     {
-      "title": "Vitamin D status and parathyroid hormone levels in adults with type 2 diabetes: nonlinear associations and an exploratory breakpoint analysis",
-      "abstract": "BackgroundThe vitamin D-parathyroid hormone (PTH) axis is central to calcium-phosphate homeostasis, but its dose-response pattern in adults with type 2 diabetes (T2D) and preserved eGFR remains unclear.MethodsClinical data from adults with T2D and eGFR ≥ 60 mL/min/1.73 m2 at the Metabolic Management Center were analyzed in this cross-sectional study. Serum 25(OH)D was examined continuously and by quartiles in relation to PTH using multivariable linear regression, smooth curve fitting, and two-piecewise linear regression. Multiple imputation was used for the primary analyses, with complete-case and additional sensitivity analyses accounting for serum calcium and medication-record variables.ResultsA total of 1,271 participants were included. In the primary fully adjusted model (n = 1,271), each 1 ng/mL increase in serum 25(OH)D was associated with a 0.40 pg/mL lower PTH level (β = −0.40, 95% CI: −0.52 to −0.27; P < 0.001), with lower PTH also observed across higher 25(OH)D quartiles. The search-adjusted global test of slope change supported a nonlinear association (P = 0.014). Exploratory piecewise regression identified a potential estimated breakpoint at 16.66 ng/mL. The inverse association was stronger below this estimated point (β = −1.51, 95% CI: −2.20 to −0.82; P < 0.001) and weaker above it (β = −0.23, 95% CI: −0.37 to −0.08; P = 0.022). The association differed by age (P for interaction = 0.010).ConclusionAmong adults with T2D and preserved eGFR, higher serum 25(OH)D was associated with lower PTH, particularly at low 25(OH)D concentrations. The estimated breakpoint was…",
-      "authors": "Chunyi Xu, Yiming Zhang, Chunyan Zhu et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1955719",
-      "image": "",
-      "screen": "right"
-    },
-    {
-      "title": "Decoding millet adoption behavior in Northern India: integrating the theory of consumption values and the theory of planned behavior",
-      "abstract": "IntroductionThis study aims to examine the linkages among consumption values, attitude, perceived behavioral control, subjective norms, and behavioral intention to adopt millets with respect to the Theory of Consumption Values (TCV) and the Theory of Planned Behavior (TPB). To get a holistic viewpoint of the association, it also analyzes the mediating role of the three TPB determinants and the moderating role of generation (GenY and GenZ).MethodsA quantitative, cross-sectional research design was employed, using primary data collected through a structured questionnaire from respondents in Northern India, specifically Punjab, Chandigarh, and the National Capital Region (NCR). Of the 1,200 individuals surveyed, 730 responses were deemed suitable for examination. The data were examined using Variance-Based Structural Equation Modeling (VB-SEM) in SmartPLS 4.ResultsThe results show that consumption values significantly influence attitude, perceived behavioral control, subjective norms, and behavioral intention. All three behavioral determinants positively affect intention and partially mediate the relationship between consumption values and intention. Moreover, the interaction between consumption values and generation is positive and significant, indicating that the association between consumption values and behavioral intention is stronger among Gen Z than Gen Y.DiscussionThis study contributes to the literature by integrating TCV and TPB into a holistic framework for analyzing millet adoption. These findings have practical implications for improving consumers’ perceptions of …",
-      "authors": "Harsh Preet Singh Neerav, Padma Kumar Nair, Mohit Taneja et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1972373",
-      "image": "",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4050: Neurological Disorders: Diets and Nutrition",
-      "abstract": "The relationship between nutrition and neurological disorders is increasingly recognised as bidirectional, extending beyond the consequences of nutritional deficiencies [...]",
-      "authors": "Rafaella Theologou, Panagiotis Zis",
+      "title": "Nutrients, Vol. 18, Pages 4114: Maternal Plasma TMAO-Related Metabolites in Early Pregnancy and Offspring Neurodevelopment",
+      "abstract": "Background: Trimethylamine N-oxide(TMAO) and the related metabolites&mdash;choline, betaine, and carnitine&mdash;have distinct biological functions, but their role in offspring neurodevelopment remains unclear. We investigated associations between maternal plasma concentrations of these metabolites in early pregnancy and offspring neurodevelopment, and whether gestational diabetes mellitus (GDM) modified these associations. Methods: Data were obtained from 2088 pregnant women in the Shanghai Birth Cohort recruited from six hospitals between 2013 and 2016. Maternal plasma concentrations of TMAO and its precursors were measured in early pregnancy using HPLC&ndash;MS/MS. Offspring neurodevelopment was assessed at 6 and 12 months using the Ages and Stages Questionnaire, Third Edition (ASQ-3); 1705 and 1700 children completed the respective assessments. Multivariable linear regression was used to examine associations and effect modification by GDM. Results: Median maternal plasma concentrations of TMAO, choline, betaine, and carnitine were 1.94, 9.27, 20.38, and 17.16 &mu;mol/L, respectively. After confounder adjustment, higher carnitine concentrations were associated with higher gross motor scores at 6 months (&beta; per SD = 0.88, 95% CI 0.27&ndash;1.49, BH-adjusted p = 0.027), and higher choline concentrations were associated with higher personal-social scores at 12 months (&beta; per SD = 0.77, 95% CI 0.21&ndash;1.33, BH-adjusted p = 0.043). TMAO and betaine were not associated with neurodevelopmental outcomes at either age. Conclusions: Higher maternal plasma choline and ca…",
+      "authors": "Yani Wu, Ying Lu, He Bai et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4050",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4114",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4049: Caffeine and the Human Sympathoadrenal System: Effects on Epinephrine and Norepinephrine—A Systematic and Mechanistic Review",
-      "abstract": "Introduction: Caffeine is one of the most widely consumed psychoactive substances and can influence cardiovascular, metabolic, and neuroendocrine function through antagonism of adenosine receptors. However, its effects on the human sympathoadrenal system remain incompletely characterized, particularly regarding the potentially distinct responses of adrenal-medullary epinephrine and sympathoneural norepinephrine. This systematic and mechanistic review aimed to synthesize human evidence concerning the effects of caffeine on epinephrine and norepinephrine and to identify factors modifying these responses. Materials and Methods: A systematic search of PubMed/MEDLINE, Embase, Scopus, Web of Science, APA PsycINFO, SPORTDiscus, CENTRAL, and supplementary sources was conducted from database inception to 13 September 2026. Human studies assessing epinephrine and/or norepinephrine following controlled caffeine exposure were eligible. Study selection, data extraction, and risk-of-bias assessment were independently performed by two reviewers. Randomized studies were assessed using RoB 2 and non-randomized studies using ROBINS-I. Because caffeine exposure protocols, experimental challenges, sampling schedules, and biological matrices differed substantially, a pooled effect estimate was not considered meaningful; findings were synthesized narratively. Results: A total of 102 publications were included. Acute caffeine administration produced a substantially more consistent increase in epinephrine than in norepinephrine. Epinephrine elevations were evident at rest and during physiological …",
-      "authors": "James Chmiel, Kaja Karakuła-Ryczkowska, Dariusz Juchnowicz",
+      "title": "Nutrients, Vol. 18, Pages 4113: Evaluation of the Efficacy and Safety of Nypa fruticans Extract and Fucoidan on Skin Properties: A Randomized, Placebo-Controlled, Parallel-Design Clinical Study",
+      "abstract": "Background/Objectives: Functional ingredients derived from marine and plant sources have gained attention for their potential skin benefits. This study aimed to evaluate the short-term effects and tolerability of two oral supplements containing Nypa fruticans extract and fucoidan on skin parameters. Methods: In vitro, human umbilical vein endothelial cells were treated with various dose ratios of the mixture. In the randomized, placebo-controlled, parallel-design clinical trial, 61 healthy adult participants reporting subjective swelling-related discomfort were enrolled and randomized into three groups. Results: In vitro, interleukin-6 and interleukin-8 secretion were significantly suppressed at all tested ratios, including the 1:1 ratio used in the clinical formulations. Both combinations of Nypa fruticans extract and fucoidan significantly reduced skin surface volume across multiple regions compared with the placebo. Deep skin moisture levels, elasticity, and density were increased significantly in both treatment groups. Conclusions: These findings support the potential use of Nypa fruticans extract and fucoidan as oral supplements for enhancing skin health.",
+      "authors": "Yoon Gyung Kwon, You Aa Kim, Eunyoung Hong et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4049",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4113",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04113/article_deploy/html/images/nutrients-18-04113-ag-550.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4110: The Potential Role of Eicosapentaenoic Acid (EPA) in the Prevention and Treatment of Gynecological Cancers",
+      "abstract": "Eicosapentaenoic acid (EPA), a major long-chain omega-3 polyunsaturated fatty acid, is an important dietary nutrient that supports diverse physiological processes, including glucose and lipid metabolism, platelet aggregation, neurodevelopment, and regulation of inflammatory responses. EPA may also contribute to female reproductive health, with experimental and clinical studies suggesting potential associations with pregnancy outcomes and menopausal symptoms. Emerging evidence from pre-clinical models of gynecologic malignancies demonstrates that EPA exerts anti-tumor effects through multiple mechanisms, such as modulation of inflammatory signaling, regulation of oncogenic pathways, and enhancement of tumor cell sensitivity to chemotherapy and radiotherapy. However, epidemiological studies and clinical trials remain limited, with inconsistent findings that preclude definitive conclusions regarding its efficacy in cancer prevention or as an adjuvant therapeutic strategy. This review synthesizes current knowledge on EPA&rsquo;s biological functions in female health, examines mechanistic findings from experimental models of gynecologic cancers, critically evaluates the available clinical evidence, and discusses its safety profile, potential adverse effects, and future clinical applications.",
+      "authors": "Haomeng Zhang, Weimin Kong, Xiaochang Shen et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4110",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4048: Ultra-Processed Foods and Childhood Obesity: A Critical Narrative Review of Epidemiological Evidence, Biological Pathways, and Intervention Strategies",
-      "abstract": "Childhood obesity is a complex chronic disease in which the food environment represents an important and potentially modifiable determinant. Ultra-processed foods (UPFs) are defined by the NOVA food classification system according to the nature, extent, and purpose of industrial processing. Across nationally representative pediatric populations, UPFs account for a highly variable proportion of total energy intake, ranging from approximately 18% to 68% across countries and age groups, and are consistently associated with poorer overall diet quality. Pediatric evidence now includes systematic reviews, longitudinal cohort studies, and cross-sectional analyses examining the relationship between UPF exposure, adiposity, and metabolic health, although the magnitude and consistency of associations vary according to age, dietary assessment, NOVA coding, study design, and outcome definition. This critical narrative review evaluates this evidence while explicitly distinguishing direct pediatric findings from adult experimental data, preclinical observations, and biological hypotheses. A structured literature search was conducted in PubMed/MEDLINE, Embase and Scopus for English-language articles published between 1 September 2016 and 31 August 2026, supplemented by screening the reference lists of relevant systematic reviews and key pediatric studies. Beyond energy density and nutrient profile, proposed mechanisms involve altered eating behavior and satiety, gut microbiota and intestinal barrier function, and metabolic and inflammatory pathways. However, the strength of evidence diffe…",
-      "authors": "Fernanda Cristofori, Donatella Mentino, Domenico Adduce et al.",
+      "title": "Nutrients, Vol. 18, Pages 4112: Mediterranean and Plant-Based Dietary Patterns in Diabetic Retinopathy: A Narrative Review of Retinal and Glycemic Outcomes",
+      "abstract": "Whether dietary patterns influence diabetic retinopathy independently of their metabolic effects is uncertain. This narrative review examines human evidence on Mediterranean and healthful plant-based dietary patterns, distinguishing retinal outcomes from glycemic outcomes. Findings are presented according to study design and outcome, with particular attention to the limitations of the available retinal evidence. In the corrected post hoc analysis of the Spanish Prevenci&oacute;n con Dieta Mediterr&aacute;nea trial, the Mediterranean diet supplemented with extra-virgin olive oil was associated with fewer incident retinopathy events. The estimate for the mixed-nut arm had a confidence interval that included no difference. Cohort studies associated higher healthful plant-based diet scores with lower retinopathy incidence, although outcome ascertainment and residual confounding limited interpretation. Randomized trials of selected plant-based, higher-fiber, and lower-glycemic-index or -load interventions documented improvements in glycated hemoglobin that varied by intervention and comparator. Evidence of retinal protection from dietary interventions remains limited. Trials with prespecified retinal outcomes should assess incident retinopathy, graded progression, and diabetic macular edema separately.",
+      "authors": "Matteo Capobianco, Marco Zeppieri, Francesco Cappellani et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4048",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4047: Policy Approaches to Shape the Consumer Food Environment: A Narrative Review and Evidence Hierarchy",
-      "abstract": "The consumer food environment influences children&rsquo;s dietary behaviors primarily in ways that encourage the overconsumption of ultra-processed foods with poor nutrient profiles. Governmental policies that mandate changes to product formulation, food procurement and service, stocking, pricing, labeling, and marketing can improve diet quality by altering food environments. While prior reviews have synthesized the scientific literature for a single policy (e.g., taxes) or policy domain (e.g., pricing policies), few have compared research across policy domains to delineate strategies that hold promise from those that are unlikely to meaningfully improve child nutrition. This narrative review aimed to fill this research gap by: (1) identifying policies designed to promote healthful food choices through changes to the information, retail, and institutional foodservice environments (the &ldquo;consumer food environment&rdquo;); (2) synthesizing evidence of these policies&rsquo; effects on adults&rsquo; and children&rsquo;s diet quality, and related health outcomes; (3) creating an evidence hierarchy, sorting policies into four tiers according to the relative magnitude, strength, and consistency of the evidence base; and (4) identifying research gaps. We identified 21 policy domains, with 6 policies having strong and consistent real-world evidence supporting their use: sweetened beverage taxes, non-essential food taxes, food additive bans, sodium reduction targets, front-of-package food labels, and calorie labels on restaurant menus. Further, a number of promising policies wer…",
-      "authors": "Alyssa J. Moran, C. Ross Hatton, Violeta Chacón et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4047",
+      "url": "https://www.mdpi.com/2072-6643/18/23/4112",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },

@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T01:12:02Z",
+  "updated": "2026-12-08T12:42:43Z",
   "items": [
+    {
+      "title": "EU pesticide law must offer a way out of chemical pesticide dependency",
+      "abstract": "",
+      "authors": "Martina G. Vijver, Edwin Alblas, Nico van den Brink",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01482-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01482-2/MediaObjects/43016_2026_1482_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Machine learning-assisted multimodal sensing enables decentralized food quality assessment",
+      "abstract": "The growing complexity of the food system requires tools that can assess food quality across diverse environments. This study presents ‘food omni-sensing for on-site diagnostics’ (FOOD), a machine learning-assisted platform that enables decentralized food quality assessment and directly interacts with diverse real foods.",
+      "authors": "Jeonghee Yeom, Gwangmook Kim, Shadman Khan et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01479-x",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01479-x/MediaObjects/43016_2026_1479_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "Soil degradation leads to agricultural and economic costs in a major global breadbasket",
       "abstract": "The South American Pampas is a major global breadbasket, yet decades of inadequate nutrient replenishment have progressively depleted its soil nutrient reserves. This study quantifies the agricultural and economic consequences of soil degradation in the region, highlighting the importance of improved management practices for sustaining crop productivity and preserving long-term soil health.",
@@ -19,26 +39,6 @@
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01483-1",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01483-1/MediaObjects/43016_2026_1483_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Nationally determined contributions that threaten African pastoral livelihoods will be ineffective for climate change mitigation",
-      "abstract": "",
-      "authors": "Pablo Manzano, Guillermo Pardo, Agustín del Prado",
-      "published": "Nov 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01481-3",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01481-3/MediaObjects/43016_2026_1481_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Within-country income inequality alters the quantity and composition of projected global food demand",
-      "abstract": "While income distribution is a key determinant of food demand, it is not fully captured in current global food and land-use models. By embedding estimates of future intranational inequality into scenario analysis, this study quantifies the combined effects of income distribution, socioeconomic development and climate change on global food systems.",
-      "authors": "Kaia Waxenberg, Bart Arendarczyk, Vera Eory et al.",
-      "published": "Nov 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01469-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01469-z/MediaObjects/43016_2026_1469_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -122,6 +122,16 @@
       "screen": "left"
     },
     {
+      "title": "Psychometric validation of holistic pleasantness-based wine quality assessment",
+      "abstract": "",
+      "authors": "Manuel Pinto, Elisete Correia, Alice Vilela",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003599?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "How to label in vitro meat? Experimental evidence for product naming-form congruence",
       "abstract": "",
       "authors": "Yuanke Zhou, Wanjun Li, Liudmila Tarabashkina",
@@ -148,16 +158,6 @@
       "published": "Apr 2027",
       "feedName": "Food Quality & Preference",
       "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003587?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Development of a rose odor wheel and comparison of HCATA and HRATA methods for rose plant odor characterization",
-      "abstract": "",
-      "authors": "Ronan Symoneaux, Léa Martin, Jean-Claude Caissard et al.",
-      "published": "Mar 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003162?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -522,43 +522,43 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4123: Ecologically and Conventionally Grown Edible Vegetable Extracts Differentially Modulate Ex Vivo Human LDL Oxidation but Similarly Attenuate Macrophage-Mediated Inflammation",
-      "abstract": "Background/Objectives: Vegetables are important sources of antioxidant and anti-inflammatory bioactive compounds that may contribute to cardiometabolic health. However, agricultural production practices may influence their phytochemical composition and biological properties. This study aimed to compare the antioxidant and anti-inflammatory activities of extracts from ecologically grown and conventionally produced vegetables, focusing on their ability to protect against low-density lipoprotein (LDL) oxidation and modulate inflammatory responses in human macrophages. Methods: Extracts were obtained from lyophilized vegetables using standardized procedures. Antioxidant activity was evaluated by measuring copper-induced LDL oxidation through conjugated diene formation. Anti-inflammatory activity was assessed by analyzing inflammatory gene expression in lipopolysaccharide-stimulated THP-1-derived macrophages. Results: All vegetable extracts, except radish, significantly prolonged LDL oxidation lag time. Ecologically grown extracts exhibited greater antioxidant activity than conventional extracts in five of the eight vegetables. The largest increases in LDL oxidation lag time were observed for lettuce and tomato (4.1- and 3.3-fold, respectively), followed by chard and coriander (1.9-fold each) and beet (1.7-fold). All extracts reduced inflammatory gene expression, with no significant differences between ecologically grown and conventional production systems. Conclusions: Ecologically grown vegetable extracts showed greater protection against LDL oxidation than conventional extrac…",
-      "authors": "Zacnicté Olguín-Hernández, Quinatzin Yadira Zafra-Rojas, Victor Manuel Muñoz-Pérez et al.",
+      "title": "Nutrients, Vol. 18, Pages 4128: Gut Microbiota Modulation and SCFA Fermentation Pathways Potentially Involve Anti-Obesity Effects of Clostridium cochlearium CC2316 in Diet-Induced Obese Mice",
+      "abstract": "Objective:&nbsp;Clostridium cochlearium CC2316 is an anaerobic commensal bacterium capable of fermenting carbohydrates and amino acids into short-chain fatty acids (SCFAs), predominantly butyrate. This study investigated the effects of CC2316 supplementation on gut microbial ecology and predicted SCFA metabolic pathways in male C57BL/6 mice fed a high-fat diet for 16 weeks. Methods: Thirty-six 6&ndash;8-week-old male C57BL/6 mice were assigned to three groups (ad libitum): low-fat control (LF, 10% fat), high-fat diet (HF, 60% fat), and high-fat diet supplemented with CC2316 (109 CFU/mouse/day) via daily oral gavage for 16 weeks. Results: Supplementation with CC2316 significantly attenuated high-fat diet-induced body weight gain and fat mass accumulation, while significantly improving glucose tolerance and insulin sensitivity. High-throughput 16S rRNA gene sequencing demonstrated that CC2316 significantly increased microbial alpha-diversity, altered beta-diversity community structure, and decreased the Firmicutes-to-Bacteroidetes ratio from 4.91 to 3.54. Linear discriminant analysis effect size (LEfSe) revealed significant enrichment of key SCFA-producing families, including Ruminococcaceae, Lachnospiraceae, Christensenellaceae, Mogibacteriaceae, and Rikenellaceae. In silico PICRUSt2 functional predictions indicated an expanded genomic capacity for butyrate biosynthesis, marked by higher predicted abundances of genes encoding key terminal enzymes (acetate CoA-transferase, phosphate butyryltransferase, butyrate kinase, and short-chain acyl-CoA dehydrogenase) and enriched Meta…",
+      "authors": "Qing Ai, Wenjun Zhu, Paba Edirisuriya et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4123",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4128",
+      "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4118: 1,25-DihydroxyVitamin D3 (Calcitriol) Enhances FLT3-Targeted Therapy Through Suppression of the E2F1–CMG DNA Replication Axis in Preclinical Models of FLT3-Mutated Acute Myeloid Leukemia",
-      "abstract": "Background: Acute myeloid leukemia (AML) is a genetically complex hematopoietic malignancy. FLT3-mutated AML is associated with aggressive disease, frequent relapse, and limited durability of response to FLT3 tyrosine kinase inhibitors (TKIs). Although 1,25-dihydroxyvitamin D3 (calcitriol; 1,25VD3) promotes myeloid differentiation, the mechanisms underlying its antileukemic activity remain incompletely defined. Building on our previous study on CYP27B1-mediated vitamin D gene therapy in FLT3-mutated AML, we investigated how 1,25VD3 modulates DNA replication programs and the response to FLT3-targeted therapy. Methods and Results: Transcriptomic, promoter-reporter, and functional analyses showed that 1,25VD3 suppressed expression of the CDC45-MCM2-7-GINS (CMG) replicative helicase machinery and reduced expression of E2F transcription factor 1 (E2F1), a major regulator of DNA replication and cell cycle progression. Putative vitamin D receptor (VDR)-binding motifs were identified within the CDC45 promoter region, and 1,25VD3 reduced CDC45 promoter-reporter activity in human AML cells. Functionally, 1,25VD3 decreased proliferating Ki67+CD44+ cells, promoted myeloid differentiation, and enhanced the anti-leukemic activity of FLT3 inhibitors in FLT3-mutated AML cell lines and primary refractory AML samples. 1,25VD3 treatment also increased myeloid cell leukemia 1 (MCL1) expression while reducing BCL2 expression, revealing MCL1 upregulation as a potential adaptive survival response. The addition of the MCL1 inhibitor S63845 to midostaurin plus 1,25VD3 induced greater leukemic cell …",
-      "authors": "Samiksha Wasnik, Eunkyul Lee, Emma Roltgen et al.",
+      "title": "Nutrients, Vol. 18, Pages 4127: Nutritional Assessment and Body Composition in Critically Ill Patients with Severe Infections: Associations with 28-Day Mortality",
+      "abstract": "Background/Objectives: This study evaluated nutritional status and body composition in critically ill patients with severe infections and their associations with 28-day mortality. Methods: This prospective observational study included 155 adults with severe infections. Subjective Global Assessment (SGA) was applied prospectively and Global Leadership Initiative on Malnutrition (GLIM) criteria retrospectively; nutritional risk was assessed using Nutritional Risk Screening 2002 (NRS 2002). Bioelectrical impedance analysis (BIA) was performed in 78 patients. Disease severity was assessed using APACHE II and SAPS II. Mortality associations were evaluated using logistic regression and receiver operating characteristic (ROC) analysis, with areas under the curves (AUCs) compared using the DeLong test. Incremental prognostic value was explored by comparing base and extended logistic regression models. Results: Malnutrition was moderate in 70 (45.2%) patients and severe in 85 (54.8%); 33 patients (21.3%) died within 28 days. ECW/ICW, Xc/height and Xc showed the highest discrimination for mortality (AUCs 0.806, 0.805, and 0.802, respectively). SGA C remained associated with mortality after adjustment for age and APACHE II (aOR = 4.38, 95% CI 1.52&ndash;12.61; p = 0.006), as did NRS 2002 per 1-point increase (aOR = 2.47, 95% CI 1.55&ndash;3.93; p &lt; 0.001). NRS 2002 showed the highest observed AUC (0.782) but did not differ significantly from APACHE II or SAPS II. Adding NRS 2002 to the age- and APACHE II-based model increased the AUC from 0.733 to 0.808, whereas adding SGA increase…",
+      "authors": "Katarzyna Kosałka-Król, Agnieszka Bzikowska-Jura, Magdalena Milewska et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4118",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4127",
+      "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4122: Sex-Dependent Effects of Dietary Daidzein and (S)-Equol on Food Intake and Biliary Equol Conjugate Profiles in Rats",
-      "abstract": "Background/Objectives: Sex-dependent responses to dietary soy isoflavones have been reported, but their relationship to equol metabolism remains unclear. This study examined the effects of dietary daidzein and (S)-equol on food intake and body weight and characterized sex-related differences in biliary equol conjugate profiles in male and female Sprague-Dawley rats. Methods: Rats were fed a control diet or diets containing daidzein or (S)-equol (150 mg/kg diet) for 14 days. Food intake and body weight were recorded daily, and biliary equol and its conjugates were analyzed at the end of the intervention. Results: In females, body weight gain was lower in the daidzein and (S)-equol groups than in controls (37 &plusmn; 3 and 28 &plusmn; 2 vs. 55 &plusmn; 2 g/14 days), as was cumulative food intake (178 &plusmn; 5 and 165 &plusmn; 5 vs. 210 &plusmn; 4 g/14 days). No corresponding effects were observed in males. Biliary equol 4&prime;-O-glucuronide concentrations were higher in females than in males in the daidzein (1.86 &plusmn; 0.42 vs. 0.32 &plusmn; 0.04 mM) and (S)-equol groups (3.29 &plusmn; 0.41 vs. 0.56 &plusmn; 0.08 mM). This sex difference was maintained when equol 4&prime;-O-glucuronide was expressed as the amount excreted during the 30-min bile collection period, whereas the corresponding differences in total equol and equol 7-O-sulfate were not maintained after accounting for bile volume. Conclusions: Dietary daidzein and (S)-equol reduced food intake and body weight gain in female but not male rats. Equol 4&prime;-O-glucuronide showed the most consistent sex-related…",
-      "authors": "Balikagala Joanita, Takuhiro Kobayashi, Akira Yashiki et al.",
+      "title": "Nutrients, Vol. 18, Pages 4126: Associations of Exclusive Breastfeeding and Timing of Solid Food Introduction with Energy, Fiber, and Added Sugar Intake Among Chilean Schoolchildren: A Cross-Sectional Study",
+      "abstract": "Introduction: Early feeding practices may influence dietary intake during childhood, but evidence regarding energy, fiber, and added sugar consumption among Chilean schoolchildren remains limited. Objective: To examine the associations between exclusive breastfeeding (EBF), the timing of solid food introduction, and dietary energy, fiber, and added sugar intake among Chilean schoolchildren. Methods: This cross-sectional study included 110 schoolchildren aged 5&ndash;8 years from three Chilean cities. Mothers retrospectively reported breastfeeding history and the age at solid food introduction. Dietary intake was assessed using two non-consecutive 24-h recalls. Between-group differences were examined using the Mann&ndash;Whitney U test. Multivariable linear regression models with robust standard errors were adjusted for age, sex, and city of residence. Results: Overall, 50.9% of schoolchildren received EBF, while 64.2% of those with available data were introduced to solid foods at six months of age. Non-EBF was associated with higher daily energy intake (&beta; = 236.44 kcal/day; 95% CI: 66.70&ndash;406.18; p = 0.007), higher percentage of energy adequacy. (&beta; = 16.31 percentage points; 95% CI: 2.86&ndash;29.76; p = 0.018), and higher added sugar intake (&beta; = 12.77 g/day; 95% CI: 2.60&ndash;22.93; p = 0.014). However, the association with added sugar intake was attenuated after additional adjustment for total energy intake (p = 0.160). Solid food introduction before or after six months was associated with lower added sugar intake only after additional adjustment for …",
+      "authors": "Nicole Lasserre-Laso, Valentina Inostroza-Saelzer, Catalina Cid-Hernández et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4122",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4126",
+      "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4121: Adverse Food Reactions as Potential Modifiers of the Hypercoagulability–Bleeding Balance in Maternal Haemostasis",
-      "abstract": "Pregnancy is associated with a hypercoagulable state, and hemorrhage is still the most important obstetrical complication. The purpose of this narrative review is to determine possible risk factors for the impact of allergic and food-related disorders on the thrombosis-bleeding equilibrium. Four issues are covered: distinctions between immune-mediated food allergy, coeliac disease, gluten-related diseases, and lactose intolerance; disease severity, inflammation and other clinical factors that influence predisposition to thrombosis or bleeding; markers of acute allergic reaction, chronic inflammation, nutritional deficiency and abnormal hemostasis; and parameters related to obstetric risk assessment considering the lack of direct data. Original research, systematic reviews, narrative reviews and clinical study articles published in English were selected for this study. Food allergy diagnosed by physicians is seen in about 5% of Europeans, which could be a large vulnerable group, but the data do not include pregnant women and cannot be used to determine pregnancy prevalence through demography alone. European-based studies estimated pregnancy-induced anaphylaxis to occur in 1.5/100,000 pregnancies, but a study from an American hospital found the incidence to be 3.8/100,000 pregnancies, which required hospitalization for pregnancy-induced problems. Food sensibilisation, lactose intolerance, and gluten sensitivity apart from coeliac disease are distinct clinical conditions, but their specific relationship to thrombosis in pregnancy is yet to be identified. The only potential ris…",
-      "authors": "Miruna Samfireag, Cristina Potre, Ovidiu Potre et al.",
+      "title": "Nutrients, Vol. 18, Pages 4125: Adherence to the Mediterranean Diet and Health-Related Quality of Life in Adults with Overweight or Obesity: A Pilot Cross-Sectional Study in Greek Primary Care",
+      "abstract": "Background/Objectives: Evidence on the relationship between Mediterranean diet (MedDiet) adherence and multidimensional health outcomes in adults with overweight or obesity remains limited. This study examined the association between MedDiet adherence and health-related quality of life (HRQoL), psychological symptoms, fatigue, sleep, and spiritual well-being in Greek adults with overweight or obesity. Methods: In this cross-sectional pilot study, 93 adults aged 40&ndash;65 years with overweight or obesity were recruited from primary care settings in Crete, Greece. MedDiet adherence was assessed using the MedDietScore (0&ndash;55). HRQoL was evaluated using the SF-36 questionnaire. Additional outcomes included depressive symptoms (PHQ-9), anxiety symptoms (GAD-7), fatigue (FSS), sleep quality (PSQI), daytime sleepiness (ESS), and spiritual well-being (SWBS). Associations were examined using correlation analyses and multivariable linear regression models. Results: A total of 93 adults (68.8% women) were included, with a median age of 54 years and a median BMI of 30.1 kg/m2. The median MedDietScore was 32 (IQR 30&ndash;36), indicating moderate adherence to the MedDiet. Participants with higher adherence tended to be older, more highly educated, and less likely to smoke, and had lower BMI values; however, these associations were attenuated after multivariable adjustment. A substantial symptom burden was observed, with 24.7% of participants reporting clinically relevant depressive symptoms, 37.6% anxiety symptoms, 48.4% fatigue, and 63.4% poor sleep quality. Women demonstrated s…",
+      "authors": "Izolde Bouloukaki, Sevasti Peraki, Antonios Christodoulakis et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/23/4121",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4125",
+      "image": "",
       "screen": "right"
     },
     {
@@ -709,7 +709,7 @@
       "venue": "Journal of Agricultural and Food Chemistry",
       "feedName": "Lab Research",
       "citationCount": 6,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "2daf7bffd81d6b4f740d63bf18644047b1466c1f",
       "url": "https://doi.org/10.1021/acs.jafc.4c06012",
@@ -749,7 +749,7 @@
       "venue": "Journal of food science and technology",
       "feedName": "Lab Research",
       "citationCount": 12,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
       "url": "https://doi.org/10.1007/s13197-022-05534-w",
@@ -909,7 +909,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",

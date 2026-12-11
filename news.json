@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-10T21:47:46Z",
+  "updated": "2026-12-11T11:17:32Z",
   "items": [
+    {
+      "title": "High-throughput framework for real-world nanoplastics",
+      "abstract": "A framework combining enrichment, imaging and nanospectroscopy enables high-throughput characterization of individual nanoplastics in bottled water, supporting studies of the fate and potential health effects of real-world nanoplastics.",
+      "authors": "Yunhong Shi, Xiangtao Zhu, Dunzhu Li",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01461-7",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01461-7/MediaObjects/43016_2026_1461_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Multimodal nano-analysis enables single-nanoplastic detection and chemical surface-degradation characterization in commercial bottled water",
+      "abstract": "Nanoplastics are pervasive contaminants, but their characterization in real-world samples remains challenging. This study combines hyper-concentration, fluorescence-guided nano-imaging and AFM-based infrared nanospectroscopy to characterize individual nanoplastics in bottled water, revealing substantial surface degradation that may influence their toxicity.",
+      "authors": "Clementina Vitali, Michel W. F. Nielen, Hans-Gerd Janssen et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01454-6",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01454-6/MediaObjects/43016_2026_1454_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "A multidecadal analysis reveals growing competition among food and non-food uses",
       "abstract": "Inorganic nitrogen, phosphorus and potassium (NPK) fertilizers have driven major yield gains since the mid-twentieth century. This study shows that a growing share of global fertilizer use is directed towards feed and non-food uses, increasing competition for fertilizer resources worldwide.",
@@ -22,62 +42,52 @@
       "screen": "left"
     },
     {
-      "title": "Machine learning-assisted multimodal sensing enables decentralized food quality assessment",
-      "abstract": "The growing complexity of the food system requires tools that can assess food quality across diverse environments. This study presents ‘food omni-sensing for on-site diagnostics’ (FOOD), a machine learning-assisted platform that enables decentralized food quality assessment and directly interacts with diverse real foods.",
-      "authors": "Jeonghee Yeom, Gwangmook Kim, Shadman Khan et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01479-x",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01479-x/MediaObjects/43016_2026_1479_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Soil degradation leads to agricultural and economic costs in a major global breadbasket",
-      "abstract": "The South American Pampas is a major global breadbasket, yet decades of inadequate nutrient replenishment have progressively depleted its soil nutrient reserves. This study quantifies the agricultural and economic consequences of soil degradation in the region, highlighting the importance of improved management practices for sustaining crop productivity and preserving long-term soil health.",
-      "authors": "Juan P. Monzon, José F. Andrade, Hernán Sainz Rozas et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01475-1",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01475-1/MediaObjects/43016_2026_1475_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Marker selection and critical evaluation of point-of-need immunoassay formats in a REASSURED-framework for pyrrolizidine alkaloid detection",
+      "title": "A multifaceted study of biofortified rice: Effect of processing on antinutritional factors, and iron‑zinc bioaccessibility",
       "abstract": "",
-      "authors": "Ids B. Lemmink, Erik Beij, Liza Portier et al.",
+      "authors": "Pooja Mer, Chandrama Baruah, C.N. Neeraja et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626042305?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047953?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Linking non-enzymatic antioxidant activity in bovine milk to udder health indicators, metabolic markers and minerals",
+      "title": "Integrative multi-omics deciphers the flavor shift from fungal aroma to aged-stale notes and taste mellowing during long-term aging of Fu brick tea",
       "abstract": "",
-      "authors": "Valentina Andreoli, Giorgia Stocco, Stefano Biffani et al.",
+      "authors": "Yiqiao Zhao, Yuqiong Liang, Hongzheng Zi et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047771?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047485?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Effects of acid selection paired with sodium bicarbonate on protein, dough rheology, and steamed bread quality",
+      "title": "Unraveling the aroma profiles, key aroma compounds and formation pathways of Longhui Jinyinhua ( Lonicera macranthoides ) herbal tea",
       "abstract": "",
-      "authors": "Aixia Wang, Nima Mohammadi, Li-Tao Tong et al.",
+      "authors": "Yang-bo Xiao, Ying-ying Shen, Dan Yang et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626045954?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047965?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Machine Learning-Assisted Electrochemical Detection of Phosphorothioate Organophosphate Insecticide in Food Samples using a Bimetallic Spinel/Biomass-derived carbon Platform: Experimental and DFT Investigations",
+      "title": "Biochemical profiling and AI-based target prediction of bioaccessible and fiber-bound polyphenols from Sicilian Opuntia ficus-indica fruit",
       "abstract": "",
-      "authors": "Thangavelu Sakthi Priya, Tse-Wei Chen, Shen-Ming Chen",
+      "authors": "Ignazio Restivo, Alessandro Massaro, Salvatore Contino et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046753?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046078?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "From microalgal biomass to process-defined protein ingredients: Matching processing history to food function",
+      "abstract": "",
+      "authors": "Jin Liu",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007909?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -108,16 +118,6 @@
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
       "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007636?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "From lab to industry: artificial intelligence in edible coating development and the validation needed for industrial scale-up",
-      "abstract": "",
-      "authors": "Maricarmen Iñiguez-Moreno",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007612?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -162,6 +162,16 @@
       "screen": "left"
     },
     {
+      "title": "Recycled graphite as a versatile electrode material: application to the electrochemical determination of theophylline",
+      "abstract": "IntroductionThe development of electrochemical sensing platforms based on recycled materials represents a promising approach to more sustainable analytical methodologies. In this study, a carbon‐based electrode fabricated from material recovered from spent batteries was investigated for the electrochemical determination of theophylline.MethodsThe electrochemical behavior of theophylline was examined using cyclic voltammetry and differential pulse voltammetry.ResultsThe oxidation of theophylline showed an irreversible electrochemical response, and the dependence of the oxidation peak potential on pH indicated the involvement of protons in the electrode process. Scan‐rate studies indicated that the oxidation process was predominantly diffusion controlled. Under the selected experimental conditions (pH 3), differential pulse voltammetry measurements showed a linear response to theophylline over the concentration range of 1–10 µM. The limits of detection and quantification were estimated to be 0.30 and 0.90 µM, respectively.DiscussionThese results demonstrate the potential of carbon recovered from spent batteries as an electrode material for the electrochemical determination of theophylline without additional surface modification.",
+      "authors": "Anđelija V. Bogdanović, Žaklina Z. Tasić, Milan B. Radovanović et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Anal. Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frans.2026.2037557",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "A minimally invasive bark-sampling protocol for living lianas: proof of concept and β-carboline alkaloid monitoring in Banisteriopsis caapi",
       "abstract": "Destructive harvesting remains the standard for phytochemical analyses of long-lived lianas, precluding longitudinal monitoring and threatening wild populations. This is particularly relevant for B. caapi (Malpighiaceae), whose stems and bark are used in the psychoactive beverage ayahuasca. Here, we evaluate a minimally invasive bark-sampling protocol from living lianas that preserves plant vitality. Bark samples (0.44–1.60 g) were collected ∼60 cm above ground from cultivated, clonally propagated Banisteriopsis caapi specimens of defined ages (4–23 years, n = 10). Sampling depth was tactilely controlled to prevent xylem contamination. Wounds were covered with local topsoil and secured with plastic tape, following local agricultural practice. β-Carboline alkaloids (harmine, harmaline, tetrahydroharmine) were determined by GC-MS using an internal-standard-assisted semiquantitative approach based on laboratory-prepared reference standards. Harmine predominated across all specimens, peaking at 7 years (9–11 mg/g dry mass) before declining in older vines. Relative proportions of harmaline and tetrahydroharmine (3–5 mg/g) were higher than previously reported for mixed stem and bark material. All sampled plants remained visually healthy with successful wound healing and no vitality loss after 2 years. These findings demonstrate that living B. caapi lianas can be non-destructively sampled for phytochemical analysis, enabling longitudinal studies and sustainable quality control. While this proof-of-concept establishes method feasibility, larger studies accounting for circumferentia…",
       "authors": "Johanna Paez, Genesis Jima, Blanca Grefa et al.",
@@ -192,52 +202,42 @@
       "screen": "left"
     },
     {
-      "title": "From replicates to casework: a systematic methodological review of data independence and transportability in artificial intelligence models for complex forensic chemical and biological evidence",
-      "abstract": "Artificial intelligence (AI), particularly machine-learning models, is increasingly applied to complex forensic chemical, material, and biological evidence. High reported performance does not itself demonstrate generalization to new forensic material. We conducted a systematic methodological review of 446 reports and 1,005 eligible evaluation regimes, examining independence of final evaluation, physical and biological parent grouping, information leakage, external or shifted testing, and transportability. Following source-based methodological assessment and human adjudication, source-supported leakage was classified in 284/446 reports (63.7%); 36/446 (8.1%) showed strong potential concern, 85/446 (19.1%) had uncertain boundaries, and 41/446 (9.2%) had no identified leakage concern. External or shifted evaluation was reported in 278/446 reports (62.3%), although only 94/278 (33.8%) had an evaluation satisfying five strict criteria for transportability of an unchanged pipeline. At regime level, 135/521 external or shifted evaluations (25.9%) satisfied these criteria. Source-supported leakage occurred in 195/308 Biological reports (63.3%) and 87/133 Chemical/Material reports (65.4%): prevalence ratio 1.033 (95% CI 0.889–1.200). The primary comparison did not identify a significant difference across these domains. Casework claims should therefore be evaluated against the independence of the relevant forensic unit, the complete development–test boundary, the shift actually examined, any target-data adaptation, and the applicable performance denominator.",
-      "authors": "Paolo Bailo, Carlotta Virginia Di Francesco, Giulia Vignali et al.",
-      "published": "Nov 2026",
-      "feedName": "Frontiers Anal. Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frans.2026.2015605",
+      "title": "Lactic acid bacteria and their metabolites in antimicrobial food packaging",
+      "abstract": "Microbiological spoilage is a major factor limiting the quality, safety, and shelf life of food products, creating a need for preservation strategies that provide effective microbial control while maintaining product quality. Antimicrobial active packaging helps control microbial growth and delay product spoilage. This review summarizes current applications of lactic acid bacteria (LAB) and their metabolites as biological components of antimicrobial food packaging. The main groups of LAB-derived antimicrobial compounds, including bacteriocins, organic acids, reuterin, and other metabolites, are discussed, with particular attention to their mechanisms of action. The antimicrobial activity of these compounds against food spoilage microorganisms and potentially pathogenic bacteria is also considered. Different forms of LAB and LAB-derived components are reviewed, including viable and inactivated cells, cell-free supernatants, fermentates, individual metabolites, and purified compounds. Strategies for incorporating these components into packaging materials, including incorporation into the polymer matrix, surface coating, encapsulation, and immobilisation, are also discussed. The potential of LAB-mediated nanoparticle synthesis and bacteriocin–nanoparticle systems is considered as an emerging research direction. Factors affecting the stability, activity, and release of antimicrobial components are highlighted, together with technological and safety challenges such as polymer compatibility, organoleptic effects, regulatory requirements, and potential migration into food. LAB-bas…",
+      "authors": "Olena Stabnikova, Iryna Kovshar, Kostiantyn Holdak et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2043137",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "How much plant protein can a meat product take? Structural, sensory and nutritional limits of hybrid meat products",
-      "abstract": "Hybrid meat products, in which part of the meat is replaced with plant or other alternative proteins, offer a familiar way to eat less meat. How much meat can be replaced depends on the ingredient, its form and hydration, the product and the formulation, and replacement levels are reported on different bases. This mini-review synthesises experimental studies on hybrid sausages, frankfurters, burgers and meatballs to examine where structural, sensory and nutritional limits appear and why studies disagree. Most studies tested 10%–50% replacement in a single product, so the evidence describes tested levels rather than thresholds. Plant protein powders can improve water binding at low levels but dilute the gel-forming meat proteins at higher levels, whereas texturised proteins act as particles whose effects depend on size, hydration and product type. Texture often differed from the control at the lowest level tested, and sensory penalties depended strongly on the ingredient, with off-flavours from flours and visible defects from extrudates. Protein content and calculated amino acid scores could be maintained by formulation, but measured ileal digestibility, mineral bioavailability, lipid oxidation and microbial stability were rarely assessed, and favourable changes in fat and fibre partly reflected added oils. About 20%–30% replacement is a tentative practical range for well-matched ingredients and products, rather than a general recommendation. The main research gaps are inconsistent reporting of the replacement basis and hydration, and the lack of replacement series in which …",
-      "authors": "Nikola Stanišić, Bogdan Cekić, Nikola Delić et al.",
+      "title": "From fermentation vessel to bioreactor: an engineering framework for the standardization and scale-up of pozol, a traditional Mesoamerican fermented maize dough",
+      "abstract": "Pozol is a spontaneously fermented dough made from nixtamalized maize and commonly consumed after dilution with water in southeastern Mexico. Its production embodies detailed Indigenous and artisanal process knowledge. This article does not treat that knowledge as an absence of control; rather, it asks how selected process variables can be documented when production, distribution or regulatory requirements extend beyond direct producer oversight. We synthesize literature on nixtamalization, pozol microbial ecology, fermentation metabolism, food hygiene and solid-state process engineering, and propose a testable framework spanning raw-material qualification, nixtamalization, post-cooking handling, starter or spontaneous fermentation, packaging and consumer dilution. The central hypothesis is that controlling substrate preparation and using a strain-screened native consortium can reduce batch-to-batch variability in acidification and selected microbial outcomes without moving the product outside a pre-defined sensory-equivalence region relative to producer-made reference pozol. The framework distinguishes microbial composition, technological function and sensory outcome; it does not assume that a two-strain starter reproduces the native community, that pH alone controls pathogens, or that live cultures confer probiotic or other health benefits. Because pathogenic Escherichia coli can survive in pozol, any pathogen-reduction claim requires product-specific challenge validation and, where necessary, a separately validated lethality intervention. Proposed performance thresholds …",
+      "authors": "Paola Carolina Astudillo González, Grace Anne T. Rojas",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2046944",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2046493",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Ultrasound-assisted extraction of bioactive compounds from soybean microgreens for clean-label antioxidant fortification of soybean nuggets",
-      "abstract": "IntroductionThe growing demand for plant-based meat alternatives has driven interest in clean-label ingredients that can simultaneously improve nutrition, functionality, and consumer acceptance. Soybean microgreens are rich in bioactive compounds. However, their use as an extract source in meat analogues, particularly through ultrasound-assisted extraction, has not been explored.MethodsSoybean microgreen powder was analyzed for proximate and mineral composition and extracted using aqueous ethanol (50:50) under ultrasound-assisted extraction at different amplitudes (30, 40, and 50) and times (10, 15, and 20 minutes). Each extract was evaluated for yield, DPPH, FRAP, total phenolic content (TPC), and total flavonoid content (TFC), and response surface methodology was used to model these responses. The optimized extract was profiled by GC-MS, and soybean nuggets were fortified with it at 0%, 2%, 4%, and 6% (w/w of dough) for proximate, antioxidant, cooking, texture, and sensory analyses (ANOVA with Tukey’s test, p < 0.05).Results and DiscussionSoybean microgreens contained 38.44 g/100 g protein, 16.22 g/100 g fat, 2,793.65 mg/100 g potassium, and 549.80 mg/100 g calcium. Among the conditions tested, ultrasound-assisted extraction at 50% amplitude for 10 min yielded the highest antioxidant activity, total phenolic content (TPC), and total flavonoid content (TFC), along with a relatively high extraction yield (24.67%). Response surface models supported this trend, demonstrating ultrasound's efficiency as a low-intensity, green extraction approach. GC-MS library matching tentativ…",
-      "authors": "Asad Abbas, Muhammad Khurram Afzal, Tatiana Colombo Pimentel et al.",
+      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
+      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
+      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2023518",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "From tradition to toxicity: lead exposure risk from traditional spirits intended for own consumption",
-      "abstract": "Traditional fruit spirits produced for own consumption represent a deeply rooted cultural phenomenon in Central and Eastern Europe. Although they are distilled in licensed distilleries, their final composition is not routinely tested for heavy metals, and they remain a neglected source of exposure. This study evaluates lead (Pb) contamination and its associated toxicological risks in traditional Slovak spirits. A total of 82 traditional fruit spirit samples, collected directly in fruit-growers’ distilleries and via snowball sampling from all regions of Slovakia, legally distilled between 2012 and 2025, was analyzed using graphite furnace atomic absorption spectrometry (GF AAS). Detailed environmental and technological production factors were collected via questionnaires and evaluated using non-parametric statistical tests. Toxicological risk was assessed using the margin of exposure (MOE) methodology. Spirits from the Banská Bystrica Region, an area with a history of mining and smelting, had higher lead concentrations than spirits from other regions (p = 0.041), with a maximum of 328.6 μg/L; however, this group included only five samples, and the difference was not statistically significant after excluding the highest value. Fruit type, harvesting environment (proximity to public roads, orchards or domestic gardens) and production parameters showed no significant influence (p > 0.05). The MOE indicated a low risk at average contamination levels (MOE of 67.06 for one drink per day and 16.77 for four drinks per day). For the most contaminated sample, the MOE decreased to 6.37…",
-      "authors": "Mária Tatarková, Miroslava Sovičová, Romana Ulbrichtová et al.",
+      "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
+      "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
+      "authors": "Murat Yanat",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1990905",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Effects of microwave parameters on extraction yield, quality, and volatile profiles of horse oil",
-      "abstract": "In this study, horse fat was used as the raw material, and microwave-assisted extraction technology was employed to investigate the variation patterns of extraction yield, physicochemical properties, fatty acid composition, and volatile flavor compounds of horse oil under different microwave powers (340 W, 510 W, 680 W) and irradiation times (5 min, 10 min, 15 min). The extraction yield ranged from 57.31% to 80.46% under tested conditions, and the maximum yield was obtained at 680 W for 10 min. The results demonstrated that microwave power and irradiation time significantly influenced the extraction yield of horse oil; under low and medium power conditions, the extraction yield was positively correlated with irradiation time. Increasing microwave power or extending irradiation time significantly elevated the yellowness (b* value), total color difference (ΔE), acid value, and peroxide value of horse oil. Microwave treatment did not alter the fundamental functional group skeleton of the oil. Thermal property analysis, combined with fatty acid composition data, revealed that microwave conditions could modify the crystallization and melting temperatures as well as the enthalpy values of horse oil. High power treatment led to a relative increase in the proportion of high melting point saturated fractions, which was caused by oxidative loss of polyunsaturated fatty acids rather than newly synthesized saturated lipids. Fatty acid composition results indicated that C16:0, C18:1n-9, and C18:3n 6 were major components tentatively identified via mass spectral library matching. A total…",
-      "authors": "Almagul Nurgazezova, Yernaz Yermekov, Aidyn Igenbayev et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2025846",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
       "image": "",
       "screen": "left"
     },
@@ -282,6 +282,26 @@
       "screen": "left"
     },
     {
+      "title": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation",
+      "abstract": "",
+      "authors": "Lianger Dong, Yong Li",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01252-1",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01252-1/MediaObjects/41538_2026_1252_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Metagenomic gut flagellin signatures associate with sugar-sweetened beverage intake, age, and metabolic dysfunction-associated steatotic liver disease",
+      "abstract": "",
+      "authors": "Boram Seo, Eun-Ji Song, Ji-Hee Shin et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01251-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01251-2/MediaObjects/41538_2026_1251_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Ligilactobacillus salivarius Li01 ameliorates MASLD via bile acid-FXR axis and shows efficacy in combination with dietary fiber",
       "abstract": "",
       "authors": "Lvwan Xu, Qian Li, Yaqi Zhang et al.",
@@ -299,26 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01274-9",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01274-9/MediaObjects/41538_2026_1274_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Aroma compound-olfactory receptor-aroma category mapping for the common aroma signature of 27 strawberry cultivars",
-      "abstract": "",
-      "authors": "Jiayue Xu, Chen Feng, Qian Zhang et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01264-x",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01264-x/MediaObjects/41538_2026_1264_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation",
-      "abstract": "",
-      "authors": "Boya Gao, Zelin Gu, Shuyuan Shi et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01145-3",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01145-3/MediaObjects/41538_2026_1145_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,6 +362,16 @@
       "screen": "left"
     },
     {
+      "title": "Signal amplification and software sharpen results for more sustainable magnetic resonance",
+      "abstract": "In hospitals, magnetic resonance imaging (MRI) reveals the inside of the body. In the laboratory, the same physical principle helps to distinguish molecules in liquids such as blood. Many of these applications require large magnets, which are costly to operate and rely on nonrenewable resources such as liquid helium.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-amplification-software-sharpen-results-sustainable.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-sustainable-approach.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
       "abstract": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon—including unusually heavy carbon that scientists often use to track biological processes—changed over time inside the asteroids that may have brought them to Earth, a new Yale-led study finds.",
       "authors": "",
@@ -389,16 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/generative-ai-decodes.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Forever chemicals found in adhesive bandages",
-      "abstract": "Adhesive bandages were found to contain perfluoroalkyl and polyfluoroalkyl substances (PFAS), a potentially toxic class of compounds dubbed \"forever chemicals,\" according to new research from the University of Notre Dame.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-chemicals-adhesive-bandages.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/adhesive-bandages.jpg",
       "screen": "right"
     },
     {
@@ -482,43 +482,73 @@
       "screen": "right"
     },
     {
-      "title": "Sustainable diets and nutrition: an integrated narrative review of diet quality, environmental sustainability, and equity",
-      "abstract": "Global food systems contribute to diet-related non-communicable diseases, account for approximately 26% of global greenhouse gas emissions, and are associated with persistent inequities in food access. This narrative review synthesizes evidence on diet quality, environmental sustainability, and food equity from epidemiological, modeling, policy, and economic perspectives, with particular emphasis on the interactions among these dimensions. Dietary patterns emphasizing nutrient-dense plant foods, particularly the Mediterranean diet and the EAT-Lancet planetary health diet, are generally associated with favorable health and environmental outcomes, including estimated reductions in diet-related greenhouse gas emissions of approximately 20–50% compared with Western dietary patterns. However, the magnitude and feasibility of these benefits vary according to nutritional, socioeconomic, cultural, and production contexts. The benefits of sustainable diets also remain unevenly distributed, with the cost of the EAT-Lancet reference diet estimated to exceed total household per capita income for at least 1.58 billion people globally. Structural inequalities, including poverty, geographic disparities in food environments, and unequal exposure to ultra-processed foods, continue to shape diet quality and limit the feasibility of sustainable dietary transitions. Addressing these challenges requires coordinated strategies that extend beyond individual behavior change to include improvements in food environments, agricultural policy reform, and social protection measures. Overall, achieving …",
-      "authors": "Marijana Matek Sarić, Tamara Sorić, Barbara Oremuš et al.",
+      "title": "DietSID: nutrition-aware sequential food recommendation using residual-quantized LLM nutritional representations",
+      "abstract": "IntroductionDigital food platforms shape which recipes and meals consumers see, creating an opportunity to support food choices that reflect both individual preference and nutritional quality. Most recommender systems, however, are optimized for behavioral prediction and make limited use of the ingredient, preparation, and nutrient information available in food descriptions.MethodsWe propose DietSID, a nutrition-aware food recommendation framework that encodes unified textual food profiles containing ingredient, preparation, and nutrient information using a frozen large language model, organizes the resulting nutritional and collaborative representations through residual vector quantization, and aligns them with users' longitudinal food-interaction histories. DietSID was evaluated on four public benchmarks (MealRec+, HUMMUS, GreenRec, and MOPI-HFRS), with all composite health indices, suitability labels, environmental annotations, and user medical variables withheld from the model's input; raw nutrient values were retained as input.ResultsDietSID achieved the highest mean ranking accuracy on all four datasets. Its advantage over the strongest baseline was significant for hit rate at 50 (HR@50) on HUMMUS, GreenRec, and MOPI-HFRS and for normalized discounted cumulative gain at 50 (NDCG@50) on HUMMUS; no ranking metric was significant on MealRec+. On the two benchmarks that define a health metric, it also produced recommendation lists with higher nutritional quality: a Healthy Meal Index (HMI) of 56.18 vs. 49.61 for the best-performing baseline on GreenRec, and an H-Score of …",
+      "authors": "Wei Chen, Guilin Shen, Weili Wu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1944052",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1941073",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Correction: The multidimensional roles of branched-chain amino acids in type 2 diabetes mellitus: a precision medicine perspective from metabolic imprint to effect amplifier",
-      "abstract": "",
-      "authors": "Xiaomin Kang, Rui Hao, Shanshan Tang et al.",
+      "title": "Blood markers to measure the digestive efficacy of pancreatic and pancreatic-like microbially derived enzymes with special reference to protease and alpha-amylase—state of the art review",
+      "abstract": "During recent years, alternative techniques for assessing the efficacy of exogenous pancreatic enzymes have been developed in our lab, with attempts at identifying specific biomarkers. Essential fatty acids, DHA and EPA, the appearance of which in the blood is measured postprandially, have been used for several years as reliable markers for lipase action, essentially reducing the use of the uncomfortable coefficient of fat absorption (CFA) measurements. The action of amylase and proteinase, which also form part of all exogenous enzyme preparations mimicking pancreatic juice, is often overlooked. Previous studies suggest that the postprandial appearance of nutritional dipeptides- and tripeptides, as well as c-peptide/insulin, could serve as biomarkers for the gut action of protease and amylase, respectively.",
+      "authors": "Piotr Wychowański, Stefan Pierzynowski, Janine Donaldson et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2077231",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1995514",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutritional–inflammatory biomarkers for response assessment and nursing care during neoadjuvant immunotherapy in resectable non-small cell lung cancer",
-      "abstract": "Nutritional–inflammatory biomarkers offer a readily available record of host status during neoadjuvant chemoimmunotherapy for resectable non-small cell lung cancer. This Mini Review examines albumin-based indices, the prognostic nutritional index and the Controlling Nutritional Status score, linking evidence on pathological response and survival with nursing assessment before surgery. These measures integrate changes in systemic inflammation, circulating cells and nutritional status, and their interpretation depends on when blood is sampled. Individual nutritional indices have shown inconsistent associations with pathological response. Models combining blood changes with tumor characteristics have shown exploratory discrimination, although the contribution of serial sampling remains unresolved because model composition and endpoints differ. Presurgical measurements are most relevant to reassessment after treatment. Nursing-led screening brings laboratory findings into the context of food intake, weight change, nutrition-impact symptoms and physical function. Patient education, dietitian referral and communication between oncology and surgical teams can carry this assessment through to perioperative care. Nutritional and functional outcomes provide a direct basis for evaluating supportive care, alongside pathological response and survival. The current evidence places these biomarkers closest to host-risk assessment and nutritional reassessment; using them to select immunotherapy requires evidence that treatment benefit varies with biomarker status.",
-      "authors": "Jingjing Pu, Yuquan Tang, Yuanhong Lei",
+      "title": "Beyond dairy mimicry: from sensory defects to sensory design rules for next-generation plant-based yogurt alternatives",
+      "abstract": "Plant-based yogurt (PBY) alternatives have grown rapidly beyond mere dairy mimicry, yet sensory limitations still hinder broader consumer acceptance. This review critically synthesizes recent progress in sensory evaluation, physicochemical analysis, and structural and flavor engineering across PBY types, including legumes, pulses, cereals, nuts, novel proteins, upcycled ingredients, and hybrid formulations, to establish transferable principles for sensory-driven product design. Evidence shows that successful PBYs require key dairy-like qualities, including creaminess, thickness, smoothness, spoonability, and a non-watery mouthfeel. Meanwhile, aroma, color, and plant-specific flavors can create a unique product identity when used deliberately and aligned with consumer preferences. Sensory performance depends on interactions among protein networks, particle size, lipid distribution, polysaccharide hydration, fermentation bacteria and their metabolites, and changes in volatile and non-volatile compounds. Physical measures like viscosity and firmness remain useful for texture engineering but do not fully capture sensations like lubrication, oral coating, and creaminess during eating. Emerging methods such as oral tribology, temporal sensory testing, and advanced modeling, including AI-based prediction, digital sensory twins, and implicit-response sensory analysis, create more direct links between microstructure and immediate sensory perception, going beyond endpoint hedonic scores. Finally, evidence is synthesized into sensory design principles linking formulation, processing, …",
+      "authors": "Halah Aalim, Chenguang Zhou, Xiaobo Zou",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2032893",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1975952",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Brazilian warning labels down under: Australian children’s and parents’ perceptions of food healthiness and choices under the health star rating and Brazilian warning labels",
-      "abstract": "ObjectiveThis study examined how two front-of-package labeling (FOPL) systems—a grading system (Health Star Rating, HSR) and a binary system (warning label, WL)—relate to perceptions of healthiness and food choices among Australian children and their parents.MethodsA cross-sectional experimental study was conducted with 412 participants (322 children aged 5–13 years and 90 parents), who completed rating and choice tasks using mock food products displaying no FOPL, 1–3 WLs, or 0.5-, 2.5-, or 4.0-star ratings. The rating task asked how healthy the mock product was, and the choice task asked participants to choose the healthiest between two options of the same category.ResultsIn the rating task, children’s perceptions varied according to HSR level, with lower star ratings more likely to be classified as unhealthy and higher ratings less likely. In dyadic analyses, parents showed stronger associations between HSR levels and unhealthy classifications than children for the 0.5- and 2.5-star ratings, although the interaction for 0.5 stars was sensitive to sample restriction. WLs showed limited association with children’s healthiness ratings, whereas parents were more likely to classify products with multiple warnings as unhealthy. In the choice task, both children and parents in the WL group showed a consistently high likelihood, on average, of selecting the no-FOPL option as the healthiest, regardless of the number of warnings. In the HSR group, the likelihood of selecting the no-FOPL option increased as the star rating of the alternative option decreased.ConclusionThese findings…",
-      "authors": "Mariana Frazão Batista, Catherine G. Russell, Priscila Machado et al.",
+      "title": "Associations between enteral nutrition formulations and short-term growth and clinical outcomes in preterm and term infants after small-bowel enterostomy: a retrospective study of 120 cases",
+      "abstract": "ObjectiveTo investigate the associations between different types of enteral nutrition (EN) and growth, nutritional status, immunity, and clinical outcomes in infants following small-bowel enterostomy, so as to provide evidence for individualized nutrition regimen selection and optimize postoperative nutritional management.MethodsA retrospective study was conducted including 120 infants who underwent small-bowel enterostomy at the Children’s Hospital of Fudan University from April 2021 to February 2025. Demographic data (gender, gestational age, birth weight, and primary disease), nutrition-related indicators (EN feeding types and duration of postoperative parenteral nutrition), growth parameters (weight-for-age Z-scores at admission, surgery, and discharge), nutritional markers (lowest albumin, hemoglobin, citrulline, free carnitine), and clinical outcomes (hospitalization duration, costs) were collected. Participants were grouped according to EN feeding type: breast milk (BM), amino acid formula (AAF), extensively hydrolyzed formula (eHF), and polymeric formula (PF). Statistical analysis was performed using SPSS 25.0.ResultsExtensively hydrolyzed formula was the most common used EN type (45.0%, 54/120). Breast milk was more common in preterm infants (34.7%, 25/72) than in term infants (6.3%, 3/48), whereas PF were frequently used in term infants (35.4%, 17/48) than in preterm infants (6.9%, 5/72) (p < 0.001). To address potential confounding by indication, we constructed multivariable Ordinary Least Squares (OLS) linear regression models. The models were adjusted for prima…",
+      "authors": "Yuanyuan Zheng, Jingying Jiang, Weijing He et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1985703",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2016270",
       "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4177: Biochemical Evaluation of the In Vivo Anti-Inflammatory, Antithrombotic, and Antioxidant Activities of Extra Virgin Olive Oil in Apparently Healthy Individuals’ Platelets and Plasma",
+      "abstract": "Background/Objectives: Extra virgin olive oil (EVOO) contains minor bioactive constituents reported to be relevant to platelet function and antioxidant status. This pilot dietary intervention study biochemically assessed the effects of EVOO on platelet responsiveness and plasma circulating antioxidant-related markers. Methods: The intervention oil was characterized for free acidity, peroxide value, ultraviolet extinction indices, and pigments. Eighteen apparently healthy adults (11 women, 7 men; 6 smokers) consumed 30 mL/day of raw EVOO for 28 days in a single-arm, single-blinded pre&ndash;post study. At baseline and Day 28, platelet aggregation EC50 values were determined for platelet-activating factor (PAF), adenosine diphosphate (ADP), and thrombin receptor-activating peptide (TRAP). Plasma was analyzed for apparent phenolic and flavonoid content; antioxidant activity using ABTS, DPPH, FRAP, and Blue CrO5; and vitamin C. Sex-, smoking-, and lifestyle-related analyses were exploratory. Results: The measured oil quality indices met applicable EVOO limits; chlorophylls and carotenoids were 3.6 and 1.9 mg/kg, respectively. In vivo, median PAF EC50 increased from 4.74 to 7.14 nM (p = 0.003) and TRAP EC50 from 2.10 to 4.08 &mu;M (p &lt; 0.001), whereas ADP EC50 changed from 0.19 to 0.25 &mu;M without statistical significance (p = 0.072). The plasma flavonoid-related index increased from 0.34 to 0.40 mg quercetin equivalents/mL (p = 0.043), and vitamin C from 0.05 to 0.06 mM (p = 0.043). Total phenolic indices and all six antioxidant-capacity measurements showed no significant …",
+      "authors": "Eirini Palamida, Evaggelia Tsikopoulou, Theodoros Pavlos et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4177",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4176: Real-World Insights into Black Seed Oil Use: Perceived Health Benefits, Adverse Effects, and Use Practices in Online Consumer Reviews",
+      "abstract": "Background/Objectives: Black seed oil (Nigella sativa) is widely marketed for diverse health benefits, but clinical evidence is of low certainty, and adverse events are inconsistently reported. We described perceived benefits, adverse effects, taste, and use practices in consumer reviews and compared liquid and capsule products. Methods: We manually extracted 5458 Amazon reviews of eight best-selling products (six liquid, two capsule). After cleaning and screening, 2780 reviews were coded with a structured codebook; a researcher independently coded 100 reviews (&kappa; = 0.96) and verified all allergic reactions and reports of medical care. Results: A perceived benefit was described in 49.6% of reviews, including general wellbeing (16.9%) and specific benefits (40.8%), most often for skin (9.7%), energy (7.3%), non-joint pain (7.2%), joints (6.9%), and digestion (5.8%); 10.0% reported no perceived effect. Adverse effects were described in 19.6%, mostly gastrointestinal (12.2%); 0.9% described allergic reactions. Taste was negative in 32.6%. Reviews of the two capsule products described more adverse effects than liquid-product reviews (28.4% vs. 16.4%), mostly burping or aftertaste, and less negative taste (18.2% vs. 37.7%); these differences may reflect the products rather than form. Dose and duration were seldom stated. Conclusions: Consumers attribute wide-ranging benefits to black seed oil, many with limited trial evidence, while gastrointestinal complaints and unpleasant taste are common barriers. These self-selected reports cannot establish prevalence or causation but …",
+      "authors": "Ola Musa, Jusung Lee, Meizi He",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4176",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04176/article_deploy/nutrients-18-04176-ag.png",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4175: Nutritional Management of Metabolic Syndrome in Primary Care: The Gap Between Clinical Recognition and Perceived Access to Dietitian Support",
+      "abstract": "Background: Nutritional management is an essential component of metabolic syndrome (MetS) care, yet its implementation in family medicine may be limited by time, resources, and access to specialized support. This study examined nutritional counselling practices, collaboration with dietitians, and perceived barriers among family physicians in Mure&#537; County, Romania. Methods: A cross-sectional questionnaire-based study was conducted among 171 family physicians in Mure&#537; County, Romania, between January 2026 and April 2026. Data on nutritional management, perceived local dietitian availability, professional training, and perceived barriers were analyzed using descriptive statistics, group comparisons, and multivariable regression. Results: Although physicians recognized the importance of nutrition in MetS management, only 9.4% reported providing personalized dietary plans, while 68.4% relied on oral nutritional advice. Overall, 77.2% of respondents reported allocating no more than 10 min specifically to nutritional counselling. Only 29.8% currently collaborated with dietitians, despite 63.7% expressing an interest in doing so. The main physician-perceived barriers were insufficient patient motivation (64.9%), limited consultation time (46.8%), and financial constraints affecting collaboration (49.7%). In parsimonious multivariable analyses, perceived local dietitian availability was associated with current collaboration (aOR = 5.18; 95% CI 2.33&ndash;11.52), while greater confidence in nutritional counselling was associated with dietitian referral (aOR = 1.49; 95% CI 1…",
+      "authors": "Victoria Ancuta Nyulas, Cristina Filip, Florina Ruta et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4175",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
@@ -528,36 +558,6 @@
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/18/24/4174",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4173: Anthropometric Measures and Indices in Sarcopenic Obesity in Older Adults: Potential Role in Case-Finding—A Narrative Review",
-      "abstract": "Sarcopenic obesity (SO) combines excess adiposity with reduced muscle mass and function, but identifying it remains challenging, particularly when direct assessment of body composition and muscle function is not readily available. This narrative review examined the potential role of simple anthropometric measures and derived indices in identifying older adults at increased risk of SO. PubMed and Google Scholar were searched for studies on conventional anthropometric measures, waist-derived indices, peripheral circumferences, composite anthropometric ratios, and their relationships with SO or its components. The literature search was last updated in September 2026. The evidence is heterogeneous in study populations, SO definitions, cut-off values, and assessment methods. The waist-to-calf ratio, waist-to-arm ratio, and calf circumference-to-BMI ratio have shown potential for SO case-finding in individual studies, but their proposed cut-offs require independent validation, and their additional value over existing screening approaches remains uncertain. Anthropometry may support preliminary case-finding by helping identify individuals who may warrant further evaluation according to current diagnostic algorithms, but should not replace comprehensive diagnostic assessment.",
-      "authors": "Justyna Nowak, Barbara Zubelewicz-Szkodzińska",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4173",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4172: Salt in Military Food Regulations of the WHO European Region: Allocated Sodium, Comparison with Prison Food Norms and Public Access to Ration Composition",
-      "abstract": "Background/Objectives: The World Health Organization (WHO) recommends less than 2000 mg/d of sodium for adults, and its framework for public food procurement includes military bases. The aim was to assess the salt provisions of military food norms, the sodium they allocate, and public access to ration composition. Methods: Public sources were searched for the military food regulations of 49 states of the WHO European Region. For the 13 norms with a salt item, sodium in the quantities specified (allocated sodium, not intake) was compared with the WHO maximum, and salt, where data allowed, with the national reference value and the prison food norm. Results: Thirteen states, 10 of them former Soviet republics, specify 10&ndash;40 g/d of salt (fixed in nine states; a minimum, a recommended quantity or a basis for valuing the ration in one state each; the daily equivalent of a monthly maximum in Portugal); allocated sodium was 3.6&ndash;9.2 times the WHO maximum (lower-sodium scenario). The salt item exceeded the national reference value 1.7&ndash;8.0-fold (eight states). Prison food norms specify less salt in seven of 10 states (by 5&ndash;15 g/d). Ration composition was not found in public sources in 20 states, 15 of them in the European Union. Conclusions: In all 13 norms with a salt item, the quantity exceeds the WHO maximum (5 g/d of salt); in 11 of 12 states assessed for coherence, the military provision is incoherent with national sodium reduction policy. These are quantities set by the norms, not measured intake. The findings support revising the salt item and setting so…",
-      "authors": "Dinu Țurcanu, Rodica Siminiuc",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4172",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4171: Protein Nutrition and Muscle Aging: A Geroscience Perspective on Sarcopenia, Frailty and Healthy Longevity",
-      "abstract": "Background/Objectives: Age-related deterioration in skeletal muscle mass and function contributes to sarcopenia, frailty, disability, and reduced healthspan. Although protein nutrition is a modifiable determinant of muscle health, the optimal strategies for preserving functional capacity in older adults remain uncertain. This narrative review critically examines the biological and clinical evidence linking protein nutrition with muscle aging, emphasizing anabolic resistance, protein quantity and quality, resistance exercise, and the emerging concept of precision protein nutrition. Methods: Evidence from human observational and intervention studies, systematic reviews, meta-analyses, clinical guidelines, and selected mechanistic investigations was narratively synthesized to evaluate protein-related outcomes across different nutritional, metabolic, and functional contexts. Results: Age-related changes in anabolic signaling, mitochondrial function, proteostasis, inflammation, and metabolic regulation may influence skeletal muscle responses to dietary protein. Adequate protein intake, particularly alongside resistance exercise, can support selected muscle-related outcomes, but intervention effects vary across populations and study designs. Benefits for muscle mass are not consistently accompanied by improvements in physical performance or other clinically meaningful outcomes. Baseline nutritional status, physical activity, disease burden, and functional vulnerability may contribute to response heterogeneity, although validated predictors of individual treatment benefit remain l…",
-      "authors": "Noémi Mózes, Ágnes Lipécz, Péter Varga et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4171",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -769,7 +769,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",

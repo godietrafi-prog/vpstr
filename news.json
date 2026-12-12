@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:17:32Z",
+  "updated": "2026-12-12T04:56:08Z",
   "items": [
     {
       "title": "High-throughput framework for real-world nanoplastics",
@@ -202,12 +202,12 @@
       "screen": "left"
     },
     {
-      "title": "Lactic acid bacteria and their metabolites in antimicrobial food packaging",
-      "abstract": "Microbiological spoilage is a major factor limiting the quality, safety, and shelf life of food products, creating a need for preservation strategies that provide effective microbial control while maintaining product quality. Antimicrobial active packaging helps control microbial growth and delay product spoilage. This review summarizes current applications of lactic acid bacteria (LAB) and their metabolites as biological components of antimicrobial food packaging. The main groups of LAB-derived antimicrobial compounds, including bacteriocins, organic acids, reuterin, and other metabolites, are discussed, with particular attention to their mechanisms of action. The antimicrobial activity of these compounds against food spoilage microorganisms and potentially pathogenic bacteria is also considered. Different forms of LAB and LAB-derived components are reviewed, including viable and inactivated cells, cell-free supernatants, fermentates, individual metabolites, and purified compounds. Strategies for incorporating these components into packaging materials, including incorporation into the polymer matrix, surface coating, encapsulation, and immobilisation, are also discussed. The potential of LAB-mediated nanoparticle synthesis and bacteriocin–nanoparticle systems is considered as an emerging research direction. Factors affecting the stability, activity, and release of antimicrobial components are highlighted, together with technological and safety challenges such as polymer compatibility, organoleptic effects, regulatory requirements, and potential migration into food. LAB-bas…",
-      "authors": "Olena Stabnikova, Iryna Kovshar, Kostiantyn Holdak et al.",
+      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
+      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
+      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2043137",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
       "image": "",
       "screen": "left"
     },
@@ -222,22 +222,22 @@
       "screen": "left"
     },
     {
-      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
-      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
-      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
-      "image": "",
-      "screen": "left"
-    },
-    {
       "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
       "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
       "authors": "Murat Yanat",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
       "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Correction: Ultrasound-assisted extraction of bioactive compounds from soybean microgreens for clean-label antioxidant fortification of soybean nuggets",
+      "abstract": "",
+      "authors": "Asad Abbas, Muhammad Khurram Afzal, Tatiana Colombo Pimentel et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2085098",
       "image": "",
       "screen": "left"
     },
@@ -292,6 +292,16 @@
       "screen": "left"
     },
     {
+      "title": "Chicken-liver hydrolysates alleviate muscle and cognitive decline in naturally aging mice: insights from in vivo and in silico analyses",
+      "abstract": "",
+      "authors": "Christoper Caesar Yudho Sutopo, Chung-Yun Liao, Yi-Ling Lin et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01287-4",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01287-4/MediaObjects/41538_2026_1287_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Metagenomic gut flagellin signatures associate with sugar-sweetened beverage intake, age, and metabolic dysfunction-associated steatotic liver disease",
       "abstract": "",
       "authors": "Boram Seo, Eun-Ji Song, Ji-Hee Shin et al.",
@@ -312,13 +322,13 @@
       "screen": "left"
     },
     {
-      "title": "Artificial intelligence impacts on food safety and assurance: considerations for regulation and standards",
+      "title": "Artificial intelligence for remote sensing-based crop monitoring: a systematic review of deep learning applications and transferability challenges",
       "abstract": "",
-      "authors": "Simon Pearson, Peter Gregory, Claire Nicholson et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01274-9",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01274-9/MediaObjects/41538_2026_1274_Fig1_HTML.png",
+      "authors": "Alfadhl Y. Alkhaled, Mahmoud Rady, Alwaseela Abdalla et al.",
+      "published": "Jan 2027",
+      "feedName": "AI in Agriculture",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2589721726001480?dgcid=rss_sd_all",
+      "image": "",
       "screen": "left"
     },
     {
@@ -352,14 +362,14 @@
       "screen": "left"
     },
     {
-      "title": "A multi-indicator scoring-based method for optimal sensor insertion point decision of field soil sensing robot",
-      "abstract": "",
-      "authors": "Fanguo Zeng, Youchun Ding, Yang Zhang et al.",
-      "published": "Jan 2027",
-      "feedName": "AI in Agriculture",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2589721726001236?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
+      "title": "Light-based test can detect pesticides in food and water in 15 minutes",
+      "abstract": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to create an innovative testing method for neonicotinoids, common pesticides that jeopardize the health of humans and wildlife. In a single test that took less than 15 minutes, they used ultraviolet light to detect multiple types of neonicotinoids in drinking water, tea, vegetables, fruits and honey.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pesticides.jpg",
+      "screen": "right"
     },
     {
       "title": "Signal amplification and software sharpen results for more sustainable magnetic resonance",
@@ -389,16 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-better-way-to-identi.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Generative AI decodes structural fingerprints in quantum materials",
-      "abstract": "How microscopic structure governs material properties is a central question in condensed matter physics. But uncovering that structure can be challenging when measurements are limited or noisy. Researchers at Tohoku University and collaborating institutions have developed a generative artificial intelligence (AI) approach to extracting structural information about twisted bilayer graphene from limited and noisy Raman spectra.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/generative-ai-decodes.jpg",
       "screen": "right"
     },
     {
@@ -462,6 +462,16 @@
       "screen": "right"
     },
     {
+      "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+      "abstract": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin. Remarkably, these benefits occurred without additional calorie reduction or weight loss compared with a continuously fed group.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+      "image": "https://www.sciencedaily.com/images/1920/alarm-clock-intermittent-fasting.webp",
+      "screen": "right"
+    },
+    {
       "title": "A popular superfood could help fight vitamin B12 deficiency",
       "abstract": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
       "authors": "",
@@ -472,42 +482,12 @@
       "screen": "right"
     },
     {
-      "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-      "abstract": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-      "image": "https://www.sciencedaily.com/images/1920/happy-child-eating-ice-cream.webp",
-      "screen": "right"
-    },
-    {
-      "title": "DietSID: nutrition-aware sequential food recommendation using residual-quantized LLM nutritional representations",
-      "abstract": "IntroductionDigital food platforms shape which recipes and meals consumers see, creating an opportunity to support food choices that reflect both individual preference and nutritional quality. Most recommender systems, however, are optimized for behavioral prediction and make limited use of the ingredient, preparation, and nutrient information available in food descriptions.MethodsWe propose DietSID, a nutrition-aware food recommendation framework that encodes unified textual food profiles containing ingredient, preparation, and nutrient information using a frozen large language model, organizes the resulting nutritional and collaborative representations through residual vector quantization, and aligns them with users' longitudinal food-interaction histories. DietSID was evaluated on four public benchmarks (MealRec+, HUMMUS, GreenRec, and MOPI-HFRS), with all composite health indices, suitability labels, environmental annotations, and user medical variables withheld from the model's input; raw nutrient values were retained as input.ResultsDietSID achieved the highest mean ranking accuracy on all four datasets. Its advantage over the strongest baseline was significant for hit rate at 50 (HR@50) on HUMMUS, GreenRec, and MOPI-HFRS and for normalized discounted cumulative gain at 50 (NDCG@50) on HUMMUS; no ranking metric was significant on MealRec+. On the two benchmarks that define a health metric, it also produced recommendation lists with higher nutritional quality: a Healthy Meal Index (HMI) of 56.18 vs. 49.61 for the best-performing baseline on GreenRec, and an H-Score of …",
-      "authors": "Wei Chen, Guilin Shen, Weili Wu et al.",
+      "title": "Development and pilot study of an innovative nutrition governance index in Burkina Faso",
+      "abstract": "IntroductionDespite the growing adoption of multisectoral approaches, nutrition governance remains difficult to measure in a standardized manner. This lack of tools limits the assessment of performance and accountability within national systems. This study aims to develop and conduct a pilot study of a Nutrition Governance Index (NGI) tailored to the Burkinabe context.MethodsWe have developed a nutrition governance index based on a mixed-methods approach combining a systematic review, co-construction with multisectoral experts, and participatory validation. The tool comprises 10 strategic areas and 40 indicators. A pilot study was conducted in 2024 involving 95 stakeholders from eight key sectors in Burkina Faso.ResultsThe IGN reveals a high overall level of governance (30/40; 75%), characterized by strong performance in political commitment and technical capacity. However, significant gaps persist in the areas of leadership and funding, highlighting critical systemic challenges.ConclusionThe IGN is an innovative, operational, and adaptable tool which helps highlight the quality of nutrition governance. Its use offers concrete opportunities to guide public policy, strengthen accountability, and accelerate progress on nutrition in fragile contexts.",
+      "authors": "Issaka Santi, Ousmane Ouedraogo, Ella W. R. Compaore et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1941073",
-      "image": "",
-      "screen": "right"
-    },
-    {
-      "title": "Blood markers to measure the digestive efficacy of pancreatic and pancreatic-like microbially derived enzymes with special reference to protease and alpha-amylase—state of the art review",
-      "abstract": "During recent years, alternative techniques for assessing the efficacy of exogenous pancreatic enzymes have been developed in our lab, with attempts at identifying specific biomarkers. Essential fatty acids, DHA and EPA, the appearance of which in the blood is measured postprandially, have been used for several years as reliable markers for lipase action, essentially reducing the use of the uncomfortable coefficient of fat absorption (CFA) measurements. The action of amylase and proteinase, which also form part of all exogenous enzyme preparations mimicking pancreatic juice, is often overlooked. Previous studies suggest that the postprandial appearance of nutritional dipeptides- and tripeptides, as well as c-peptide/insulin, could serve as biomarkers for the gut action of protease and amylase, respectively.",
-      "authors": "Piotr Wychowański, Stefan Pierzynowski, Janine Donaldson et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1995514",
-      "image": "",
-      "screen": "right"
-    },
-    {
-      "title": "Beyond dairy mimicry: from sensory defects to sensory design rules for next-generation plant-based yogurt alternatives",
-      "abstract": "Plant-based yogurt (PBY) alternatives have grown rapidly beyond mere dairy mimicry, yet sensory limitations still hinder broader consumer acceptance. This review critically synthesizes recent progress in sensory evaluation, physicochemical analysis, and structural and flavor engineering across PBY types, including legumes, pulses, cereals, nuts, novel proteins, upcycled ingredients, and hybrid formulations, to establish transferable principles for sensory-driven product design. Evidence shows that successful PBYs require key dairy-like qualities, including creaminess, thickness, smoothness, spoonability, and a non-watery mouthfeel. Meanwhile, aroma, color, and plant-specific flavors can create a unique product identity when used deliberately and aligned with consumer preferences. Sensory performance depends on interactions among protein networks, particle size, lipid distribution, polysaccharide hydration, fermentation bacteria and their metabolites, and changes in volatile and non-volatile compounds. Physical measures like viscosity and firmness remain useful for texture engineering but do not fully capture sensations like lubrication, oral coating, and creaminess during eating. Emerging methods such as oral tribology, temporal sensory testing, and advanced modeling, including AI-based prediction, digital sensory twins, and implicit-response sensory analysis, create more direct links between microstructure and immediate sensory perception, going beyond endpoint hedonic scores. Finally, evidence is synthesized into sensory design principles linking formulation, processing, …",
-      "authors": "Halah Aalim, Chenguang Zhou, Xiaobo Zou",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1975952",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1970656",
       "image": "",
       "screen": "right"
     },
@@ -522,83 +502,103 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4177: Biochemical Evaluation of the In Vivo Anti-Inflammatory, Antithrombotic, and Antioxidant Activities of Extra Virgin Olive Oil in Apparently Healthy Individuals’ Platelets and Plasma",
-      "abstract": "Background/Objectives: Extra virgin olive oil (EVOO) contains minor bioactive constituents reported to be relevant to platelet function and antioxidant status. This pilot dietary intervention study biochemically assessed the effects of EVOO on platelet responsiveness and plasma circulating antioxidant-related markers. Methods: The intervention oil was characterized for free acidity, peroxide value, ultraviolet extinction indices, and pigments. Eighteen apparently healthy adults (11 women, 7 men; 6 smokers) consumed 30 mL/day of raw EVOO for 28 days in a single-arm, single-blinded pre&ndash;post study. At baseline and Day 28, platelet aggregation EC50 values were determined for platelet-activating factor (PAF), adenosine diphosphate (ADP), and thrombin receptor-activating peptide (TRAP). Plasma was analyzed for apparent phenolic and flavonoid content; antioxidant activity using ABTS, DPPH, FRAP, and Blue CrO5; and vitamin C. Sex-, smoking-, and lifestyle-related analyses were exploratory. Results: The measured oil quality indices met applicable EVOO limits; chlorophylls and carotenoids were 3.6 and 1.9 mg/kg, respectively. In vivo, median PAF EC50 increased from 4.74 to 7.14 nM (p = 0.003) and TRAP EC50 from 2.10 to 4.08 &mu;M (p &lt; 0.001), whereas ADP EC50 changed from 0.19 to 0.25 &mu;M without statistical significance (p = 0.072). The plasma flavonoid-related index increased from 0.34 to 0.40 mg quercetin equivalents/mL (p = 0.043), and vitamin C from 0.05 to 0.06 mM (p = 0.043). Total phenolic indices and all six antioxidant-capacity measurements showed no significant …",
-      "authors": "Eirini Palamida, Evaggelia Tsikopoulou, Theodoros Pavlos et al.",
+      "title": "Anemia and subsequent disability in older adults: coordinated analyses of two national cohorts",
+      "abstract": "BackgroundAnemia may indicate functional vulnerability in older adults but is not synonymous with iron deficiency.MethodsWe examined adults aged 65 years and older from the Health and Retirement Study (HRS) and English Longitudinal Study of Ageing (ELSA). To be eligible for the study, participants were required to have a baseline harmonized summary score of zero for five activities of daily living and five instrumental activities of daily living. Anemia was defined as having hemoglobin levels < 12 g/dL for women and < 13 g/dL for men. Survey-weighted logistic models were used to estimate the associations with functional difficulty detected at any of the three approximately biennial follow-up waves.ResultsBiomarker-eligible samples comprised 4,301 participants from the HRS and 2,492 participants from the ELSA. The fully adjusted complete-case odds ratios (ORs) were 1.36 (95% confidence interval [CI], 1.06–1.74) and 1.67 (95% CI, 1.16–2.40), respectively. The model-standardized probability differences were 5.3 (95% CI, 1.2–9.7) and 9.6 (95% CI, 2.4–16.9) percentage points, respectively; ORs should not be interpreted as risk ratios. After imputing the missing baseline covariates among participants with observed outcomes, the OR for the ELSA was 1.35 (95% CI, 0.95–1.92). Restricting its minimally adjusted analysis to complete cases increased the OR from 1.42 to 1.72, indicating sensitivity to sample selection. The observation-weighted interval ORs were 1.37 (95% CI, 1.10–1.70) for the HRS and 1.49 (95% CI, 1.10–2.03) for the ELSA. The conventional two-cohort pooled OR was 1.44 …",
+      "authors": "Zhengting Duan, Lincheng Duan, Li Qi",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1972691",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Soy- and phytoestrogen-related oral interventions and prostate-specific antigen in men with prostate cancer: a controlled-trial systematic review and meta-analysis",
+      "abstract": "IntroductionThis systematic review and meta-analysis evaluated oral soy foods, isoflavones, and related soy-containing phytoestrogen preparations in men with diagnosed prostate cancer (PROSPERO CRD420261451788).MethodsWe searched PubMed/MEDLINE, Embase, Cochrane CENTRAL, Web of Science Core Collection, and Scopus from inception to 7 October 2026 for parallel-group or crossover controlled clinical trials. Two reviewers independently extracted data, assessed risk of bias using RoB 2, and rated certainty using GRADE. The primary analysis compared end-of-intervention serum total prostate-specific antigen (PSA) between intervention groups and controls receiving placebo, low-phytoestrogen food, or dietary advice alone. Mean differences (MDs) were pooled in R using a restricted maximum likelihood random-effects model with modified Hartung–Knapp–Sidik–Jonkman confidence intervals.ResultsNineteen reports corresponding to 14 independent trials met the inclusion criteria. The primary meta-analysis of six trials (355 participants) yielded an MD of −0.449 ng/mL [95% confidence interval (CI), −1.584 to 0.686; I2 = 0%; very low certainty due to risk of bias, indirectness, and imprecision]. In sensitivity analyses, the 95% CIs included zero both when a week-2 measurement taken during treatment was added (7 trials, 423 participants; MD −0.388 ng/mL; 95% CI, −1.392 to 0.617) and when two trials at high risk of bias were excluded. Estimates for Ki-67, circulating hormones, and other PSA measures were imprecise. Data on biochemical recurrence, PSA doubling time, and safety were sparse.Discussi…",
+      "authors": "Kun Zhu, Wen Li, Zhengyang Chen et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2023489",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4182: Dietary Carotenoids for Human Health: Emerging Mechanisms, Clinical Applications, and Future Perspectives",
+      "abstract": "Carotenoids constitute a large family of naturally occurring pigments synthesized by plants, algae, fungi, bacteria, and archaea [...]",
+      "authors": "Elena Rodríguez-Rodríguez, Begoña Olmedilla-Alonso",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4177",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4182",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4176: Real-World Insights into Black Seed Oil Use: Perceived Health Benefits, Adverse Effects, and Use Practices in Online Consumer Reviews",
-      "abstract": "Background/Objectives: Black seed oil (Nigella sativa) is widely marketed for diverse health benefits, but clinical evidence is of low certainty, and adverse events are inconsistently reported. We described perceived benefits, adverse effects, taste, and use practices in consumer reviews and compared liquid and capsule products. Methods: We manually extracted 5458 Amazon reviews of eight best-selling products (six liquid, two capsule). After cleaning and screening, 2780 reviews were coded with a structured codebook; a researcher independently coded 100 reviews (&kappa; = 0.96) and verified all allergic reactions and reports of medical care. Results: A perceived benefit was described in 49.6% of reviews, including general wellbeing (16.9%) and specific benefits (40.8%), most often for skin (9.7%), energy (7.3%), non-joint pain (7.2%), joints (6.9%), and digestion (5.8%); 10.0% reported no perceived effect. Adverse effects were described in 19.6%, mostly gastrointestinal (12.2%); 0.9% described allergic reactions. Taste was negative in 32.6%. Reviews of the two capsule products described more adverse effects than liquid-product reviews (28.4% vs. 16.4%), mostly burping or aftertaste, and less negative taste (18.2% vs. 37.7%); these differences may reflect the products rather than form. Dose and duration were seldom stated. Conclusions: Consumers attribute wide-ranging benefits to black seed oil, many with limited trial evidence, while gastrointestinal complaints and unpleasant taste are common barriers. These self-selected reports cannot establish prevalence or causation but …",
-      "authors": "Ola Musa, Jusung Lee, Meizi He",
+      "title": "Nutrients, Vol. 18, Pages 4181: Dietary Patterns, Gut Microbiota and Metabolic Health in Older Adults: A Cross-Sectional Insight",
+      "abstract": "Background/Objectives: Aging involves chronic low-grade inflammation and gut microbiota alterations, where diet may play a key modulatory role. This study explores the dietary patterns, metabolic markers, and fecal microbiota composition in older adults. Methods: In this cross-sectional study, 66 older adults from Asturias, Spain, completed a validated 160-item Food Frequency Questionnaire (FFQ). Participants were clustered according to 42 energy-adjusted food subgroups. Fiber and polyphenol intakes were estimated using the Marlet and Cheung tables and the Phenol-explorer database. Fasting glucose, total cholesterol, high-density lipoprotein (HDL), low-density lipoprotein cholesterol (LDL) and triglycerides were determined and metabolic indices were calculated. Fecal microbiota were profiled by 16S rRNA V3&ndash;V4 sequencing. Results: Two dietary patterns were identified: Low Bioactives and High Fat (LBHF) (n = 32) and High Bioactives and Low Fat (HBLF) (n = 34). The HBLF group was younger and presented lower mean energy intake and body mass index (BMI), as well as lower circulating levels of Castelli&rsquo;s Risk Indices I and II (CRI-I and CRI-II) and the Logarithmic Lipid Combined Index (LogLCI). Microbiota composition was mainly associated with each dietary cluster and age. The HBLF cluster presented increased relative abundance of Lachnospiraceae, including Lachnospira and Lachnospiraceae UCG-004, whereas the LBHF group showed increased abundance of Lactobacillaceae and Lactobacillus. Conclusions: The HBLF dietary pattern presented a more favorable cardiovascular risk…",
+      "authors": "Aida Zapico, Eduard Flores Ventura, Silvia Arboleya et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4176",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04176/article_deploy/nutrients-18-04176-ag.png",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4175: Nutritional Management of Metabolic Syndrome in Primary Care: The Gap Between Clinical Recognition and Perceived Access to Dietitian Support",
-      "abstract": "Background: Nutritional management is an essential component of metabolic syndrome (MetS) care, yet its implementation in family medicine may be limited by time, resources, and access to specialized support. This study examined nutritional counselling practices, collaboration with dietitians, and perceived barriers among family physicians in Mure&#537; County, Romania. Methods: A cross-sectional questionnaire-based study was conducted among 171 family physicians in Mure&#537; County, Romania, between January 2026 and April 2026. Data on nutritional management, perceived local dietitian availability, professional training, and perceived barriers were analyzed using descriptive statistics, group comparisons, and multivariable regression. Results: Although physicians recognized the importance of nutrition in MetS management, only 9.4% reported providing personalized dietary plans, while 68.4% relied on oral nutritional advice. Overall, 77.2% of respondents reported allocating no more than 10 min specifically to nutritional counselling. Only 29.8% currently collaborated with dietitians, despite 63.7% expressing an interest in doing so. The main physician-perceived barriers were insufficient patient motivation (64.9%), limited consultation time (46.8%), and financial constraints affecting collaboration (49.7%). In parsimonious multivariable analyses, perceived local dietitian availability was associated with current collaboration (aOR = 5.18; 95% CI 2.33&ndash;11.52), while greater confidence in nutritional counselling was associated with dietitian referral (aOR = 1.49; 95% CI 1…",
-      "authors": "Victoria Ancuta Nyulas, Cristina Filip, Florina Ruta et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4175",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4181",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4174: Food Literacy Among Corporate Employees in Poland: Associations with Health Literacy, Digital Health Information Use and Perceptions, and Sociodemographic Characteristics",
-      "abstract": "Background/Objectives: Food literacy (FL) encompasses knowledge and practical competencies relevant to food-related decisions. This study examined factors associated with FL among corporate employees in Poland, focusing on general health literacy (HL), digital health information use and perceptions, food-choice motivations, and sociodemographic and health characteristics. Methods: A computer-assisted web interviewing survey was conducted among employees of corporations with offices in Krakow, Warsaw, and Cieszyn, Poland. The analysis included 424 respondents. Food literacy was assessed using the 11-item Polish adaptation of the Short Food Literacy Questionnaire, and health literacy using the 16-item European Health Literacy Survey Questionnaire. Multiple linear regression was used to identify factors associated with food literacy. Results: The regression model explained 36.9% of the variance in FL scores (R2 = 0.369; adjusted R2 = 0.326; F(27, 396) = 8.58, p &lt; 0.001). Compared with participants with sufficient HL, those with inadequate HL (B = &minus;5.59, 95% CI &minus;7.35 to &minus;3.82), problematic HL (B = &minus;3.08, 95% CI &minus;4.45 to &minus;1.71), or an undetermined HL classification (B = &minus;3.75, 95% CI &minus;5.36 to &minus;2.15) had lower FL scores. Compared with participants who occasionally visited websites run by individuals promoting healthy lifestyles, those who did not visit these websites had lower FL scores (B = &minus;2.80, 95% CI &minus;4.05 to &minus;1.54), whereas frequent visitors had higher scores (B = 2.35, 95% CI 0.60 to 4.11). Particip…",
-      "authors": "Urszula Zwierczyk, Mariusz Duplaga",
+      "title": "Nutrients, Vol. 18, Pages 4180: A Pilot, Double-Blind, Randomised Controlled Trial Exploring the Use of Perioperative Iron Therapy to Treat Anaemia in Patients Undergoing Major Vascular Surgery: Results of the AMBLE Trial",
+      "abstract": "Background/Objectives: Iron-deficiency anaemia is common prior to major surgery; however, the optimal timing of iron therapy to treat anaemia in this setting is unclear. Thus, we aimed to explore the feasibility of conducting a randomised controlled trial administering intravenous iron perioperatively to treat anaemic patients undergoing major vascular surgery. Methods: Adult patients with anaemia (haemoglobin concentration [Hb] &lt;120 g&middot;L&minus;1 for women, &lt;130 g&middot;L&minus;1 for men) undergoing major lower-limb vascular surgery for chronic limb-threatening ischaemia (CLTI) were recruited from Fiona Stanley Hospital, Perth, Australia. Patients were randomised 1:1 in a double-blind manner to receive 1000 mg of ferric carboxymaltose (FCM) or placebo (saline). The primary outcome was to identify a suitable clinical endpoint and to assess trial feasibility. Secondary endpoints were assessed at baseline and days 1, 2, 4, 8, 14, and 30 post-operation and included Hb, iron markers, clinical outcomes, quality-of-life measures, handgrip strength, and the collection of a serum sample for further exploration of markers of inflammation. Trial registration: ACTRN12622001447741. Results: Of the 26 recruited patients, 12 were allocated to FCM and 14 to placebo. Mean age was 64.7 &plusmn; 11.7 years, and 15% were female. The most feasible endpoint was Hb up to day 30 post-operation (&gt;85% data availability at all study timepoints). Conclusions: Recruiting patients undergoing major vascular surgery for CLTI to an RCT randomising patients to receive intravenous iron or pla…",
+      "authors": "Beth MacLean, Jayne Lim, Ines Clement et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4174",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4180",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Metabolic signature of Mediterranean diet adherence and risk of dementia: a prospective analysis in the UK Biobank cohort",
-      "abstract": "Purpose Adherence to the Mediterranean diet (MD) has been linked to lower dementia risk, yet the biological mechanisms remain poorly understood. We aimed to identify a plasma metabolic signature of MD adherence and evaluate its association with dementia risk and its subtypes. Methods We analyzed 92,299 UK Biobank participants with available nuclear magnetic resonance (NMR)-based metabolomics and dietary data from at least one 24-hour dietary recall. MD adherence was assessed using the Mediterranean Diet Adherence Screener (MEDAS). A metabolic signature of MEDAS was identified using a multi-step adaptive elastic-net model and externally validated in the Greek Epirus Health Study (EHS; N = 1,608). Cox proportional hazards regression models examined associations between the signature and incident all-cause dementia, Alzheimer’s disease (AD) and vascular dementia (VD), adjusting for confounders. Results Over a median follow-up of 13.3 years, 975 incident cases of all-cause dementia, 346 AD and 151 VD occurred. A 26-metabolite signature was identified ( r = 0.29, 95% CI 0.28–0.29) and externally validated in EHS ( r = 0.22, 95% CI 0.17–0.26). The signature mainly included lipid and fatty acid–related metabolites, selected amino acids, energy metabolism markers, and lower levels of glycoprotein acetyls. The metabolic signature was inversely associated with all-cause dementia (HR per SD = 0.89, 95% CI 0.83–0.96) and AD (HR = 0.88, 95% CI 0.78–0.996), whereas the estimate for VD (HR = 0.93, 95% CI 0.77–1.11) was less precise. Discussion The plasma metabolic signature of MD was asso…",
+      "title": "Nutrients, Vol. 18, Pages 4179: Edible and Medicinal Fungal Polysaccharides in Gut Microbiota-Host Crosstalk: Structural Selectivity, Microbial Utilization, and Gut-Organ Interactions",
+      "abstract": "Edible and medicinal fungal polysaccharides are structurally heterogeneous macromolecules whose glycosidic linkages, backbone and branching architectures, molecular size, solubility, and higher-order conformations collectively influence gastrointestinal fate and microbial accessibility. Current evidence indicates that their effects on the gut microbiota involve not only community-level compositional changes but also selective utilization by strain with specific carbohydrate-utilization systems, including polysaccharide utilization loci (PULs) and carbohydrate-active enzymes (CAZymes). Primary degradation releases oligosaccharides that support cross-feeding and SCFA production. Fungal-polysaccharide interventions are also associated with changes in GABA, bile acids, and tryptophan-derived and purine-related metabolites, reflecting broader microbial-host metabolic interactions rather than necessarily direct products of polysaccharide fermentation. These microbial and co-metabolic processes may influence intestinal barrier function and mucosal immunity and contribute to gut-liver, gut-metabolic/cardiovascular, gut-brain, gut-kidney, and gut-lung communication. Most evidence linking fungal-polysaccharide-microbiota interactions to host outcomes remains preclinical, and human intervention studies are limited. This review integrates current evidence along the mechanistic continuum from polysaccharide structure and gastrointestinal fate to selective microbial utilization, cross-feeding, gut-derived mediators, and host outcomes. However, whether direct polysaccharide utilizers also…",
+      "authors": "Yue Wang, Jiang-Yu He, Dong-Qi Wang et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4179",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Long-term nutritional phenotype and functional impairment in survivors of severe viral critical illness",
+      "abstract": "Purpose Long-term nutritional and functional alterations may persist after severe viral critical illness, but their relationship with persistent symptom burden remains poorly characterized. This study aimed to characterize the long-term nutritional phenotype of survivors of severe viral critical illness and examine its association with persistent symptom burden. Methods This cross-sectional study included 123 adults who survived severe SARS-CoV-2 infection and were evaluated a median of 17 months after hospital discharge. Nutritional status was assessed using anthropometry, DXA-derived body composition, 3-day dietary records, indirect calorimetry, and handgrip strength (HGS). Serum IL-6, IL-1β, and GDF-8 concentrations were also assessed. Results Participants had a mean age of 51.7 ± 13.2 years, 53.7% were men, and 75% had obesity. In unadjusted comparisons, participants reporting > 3 persistent symptoms had lower total and appendicular lean mass and higher body fat than those with ≤ 3 symptoms. They also had lower energy and protein intake. After adjustment for sex and age, differences in handgrip strength (HGS; p = 0.004), total protein intake ( p = 0.019), and body weight-adjusted protein intake ( p = 0.047) remained significant. Inflammatory biomarkers were not associated with symptom burden. In multivariable analysis, lower HGS remained independently associated with greater symptom burden (PR 0.963, 95% CI 0.931–0.995; p = 0.024). Conclusion Greater long-term symptom burden after severe viral critical illness was associated with lower HGS and protein intake after adjus…",
       "authors": "",
       "published": "Dec 2026",
       "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04162-w",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04162-w/MediaObjects/394_2026_4162_Fig1_HTML.png",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04174-6",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04174-6/MediaObjects/394_2026_4174_Fig1_HTML.png",
       "screen": "right"
     },
     {
-      "title": "Beyond total ultra-processed food intake: food group-specific contributions to diet quality across four European countries",
-      "abstract": "Purpose The present study aims to examine the associations of total ultra-processed food (UPF) consumption with diet quality and to determine which UPF subgroup(s) account for the greatest proportion of explained variance. Methods Individual-level dietary data from national surveys conducted in Finland, Italy, the Netherlands, and Romania were analysed. Diet quality was assessed using three complementary indices: the Global Diet Quality Score (GDQS), the Probability of Adequate Nutrient Intake (PANDiet), and the EAT-Lancet Index (ELI). Foods were classified according to the Nova framework, and the energy share of UPF was calculated for each participant. Associations between total UPF consumption and diet quality were assessed using adjusted multivariable linear regression models. To determine the relative contribution of each UPF subgroup to explained variance in diet quality, dominance analysis was applied to country-pooled models. Results Each 10% increase in energy from UPF was associated with a reduction of 0.63–1.00 GDQS points, ​0.42–2.6 PANDiet points, and 0.25–1.01 ELI points. UPF red and processed meat accounted for the greatest proportion of explained variance (19.5–32.5% of R 2 ), followed by sugar-sweetened beverages (SSB), juices, and sweets (7.9–28.5% of R 2 ). Sensitivity analyses yielded consistent results, supporting the robustness of the findings. Conclusion Total UPF consumption was inversely associated with diet quality across the four countries assessed, but dominance analyses showed that this association was primarily driven by red and processed meats,…",
+      "title": "Household processed food exposure, dietary behavior, and caries-related functional burden in children: a cross-sectional study in Yongkang, China",
+      "abstract": "Purpose Childhood dental caries is strongly diet-related, yet how the household processed food environment relates to children’s caries-related functional burden—and how socioeconomic status (SES) shapes this exposure—remains insufficiently understood in rapidly modernizing settings. We examined whether household processed food exposure is associated with children’s dietary behavior, clinical caries, and caries-related functional burden, and how SES relates to this and to a second contemporary exposure, children’s screen use. Methods Cross-sectional data from 1223 children (predominantly aged 7–8 years) attending pit-and-fissure sealant services in Yongkang, Zhejiang Province, China were analyzed. A serial mediation structural equation model (Mplus 8.3, maximum likelihood, 5000 bootstrap draws) specified SES as exogenous; processed food exposure and screen-related risk as first-level mediators; dietary behavior risk and total caries (DMFT) as successive mediators; and a six-item Caries-Related Functional and Emotional Impact index (CRFEI) as the outcome. Results After adjustment for child and oral-health covariates, the model fit the data well. Household processed food exposure was positively associated with dietary behavior risk (β = +0.253, p < 0.001), and the full pathway processed food → dietary behavior → DMFT → CRFEI was significant. Higher SES was associated with greater processed food exposure (β = +0.252, p < 0.001) but lower screen-related risk (β = −0.073, p < 0.05); screen risk was independently associated with CRFEI (β = +0.176, p < 0.001). Findings were robust…",
       "authors": "",
-      "published": "Nov 2026",
+      "published": "Dec 2026",
       "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04151-z",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04151-z/MediaObjects/394_2026_4151_Fig1_HTML.png",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04179-1",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04179-1/MediaObjects/394_2026_4179_Fig1_HTML.png",
       "screen": "right"
     },
     {
-      "title": "Joint association between dietary total antioxidant capacity and dietary inflammatory index with mortality risk: findings from a large prospective cohort study",
-      "abstract": "Purpose Chronic diseases are linked to oxidative stress and systemic inflammation. Dietary total antioxidant capacity (DTAC) and the dietary inflammatory index (DII ® ) measure the diet’s antioxidant and inflammatory potential. This study investigated individual and joint associations of DTAC and DII scores with all-cause and cause-specific mortality among U.S. adults. Methods Based on the data from 463,076 NIH-AARP Diet and Health Study participants (aged 50–71 years at enro​llment), energy-adjusted DTAC (E-DTAC) and DII (E-DII™) were calculated using a food frequency questionnaire. Cox proportional hazards models estimated hazard ratios (HRs) and 95% confidence intervals (CIs) for all-cause, cardiovascular disease-specific, and cancer-specific mortality across E-DTAC and E-DII quintiles and nine joint categories. Results During a 23.1-year median follow-up (237,710 deat​hs), higher E-DTAC (representing higher antioxidant capacity) and lower E-DII (representing lower inflammatory potential) were individually associated with reduced mortality risk after adjusting for sociodemographic, lifestyle, and clinical factors. In joint analyses, combining lower E-DII with higher E-DTAC exhibited lower all-cause and cancer mortality risks, without significant interaction. For CVD mortality, lower risk was mainly observed in the low E-DII category across all E-DTAC levels. These associations were consistent across most subgroups, regardless of sex, age group, obesity and smoking status, except for CVD mortality among individuals with obesity and among non-smokers. Conclusion Higher E-D…",
+      "title": "Effect of increasing lean red meat intake on iron status in physically-active females with suboptimal iron status or iron deficiency non-anaemia",
+      "abstract": "Purpose To investigate effects of increasing lean red meat intake on iron status in physically-active females with suboptimal iron status or iron deficiency non-anaemia (IDNA). Methods Female participants (age, 25.0 ± 5.8 years) who were training ≥4 times per week and had a serum ferritin concentration ([sFer]) of > 12 µg/L and < 50 µg/L were randomly-assigned to either habitual diet ( n = 7; CON), oral iron supplementation ( n = 13; SUPP, 325 mg of dried ferrous sulphate on alternate days), or an increase in lean red meat intake ( n = 13; MEAT, 120 g uncooked portions consumed on alternate days) for 12 weeks. Iron status, serum metabolites and lipid panel, body composition, dietary intake, and subjective ratings of mood states were measured before (PRE) and after (POST) the intervention period. Results Within both MEAT and SUPP, [sFer] increased from PRE to POST intervention (MEAT: 23.5 ± 8.0 to 30.1 ± 13.8 µg/L, P = 0.010, g = |0.79|; SUPP: 24.5 ± 11.1 to 60.9 ± 37.3 µg/L, P = 0.003, g = |0.95|). After adjustment for [sFer] at PRE, [sFer] was greater (ANCOVA P = 0.004, η p 2 = 0.322) in SUPP compared to CON (36.2 [9.5, 59.1] µg/L, P = 0.013, g = |1.41|) and MEAT (29.5 [8.6, 50.3] µg/L, P = 0.011, g = |1.18|). Improvements in mood-related outcomes, reflected by reductions in the subscales for tension, depression, anger, and confusion, were observed in MEAT. Serum metabolites and the lipid panel were unchanged in any group. Conclusion Increasing red meat intake resulted in a small increase in [sFer] and improved mood-related outcomes, which could be explored in longer term …",
       "authors": "",
-      "published": "Nov 2026",
+      "published": "Dec 2026",
       "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04160-y",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04160-y/MediaObjects/394_2026_4160_Fig1_HTML.png",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04176-4",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04176-4/MediaObjects/394_2026_4176_Fig1_HTML.png",
       "screen": "right"
     },
     {
-      "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
-      "abstract": "Background Bromelain, a proteolytic enzyme with anti-inflammatory and antioxidant properties, has been investigated as a potential adjunct therapy for ulcerative colitis in experimental studies. This study aimed to evaluate the effects of bromelain supplementation on inflammatory, oxidative, and clinical parameters in UC patients, with and without concomitant primary sclerosing cholangitis (PSC + and PSC − , respectively). Methods In this controlled clinical trial, Seventy patients were assigned to receive either 600 mg bromelain or the same amount of placebo for eight weeks. Serum levels of TNF- α , hs-CRP, TAC, and bilirubin fractions, as well as fecal calprotectin, IBDQ, and SCCAI scores, were measured at baseline and the end of intervention. Results Our analysis showed that bromelain supplementation resulted in a significant reduction in stool calprotectin levels in the PSC − ( P < 0.01), a significant reduction in TNF- α in the PSC − groups ( P < 0.01), a significant increase in TAC in both PSC − ( P < 0.01) and PSC + ( P < 0.01), a significant reduction in indirect bilirubin in PSC + interventions compared with controls ( P = 0.01), a significant increase in both intervention groups (PSC + and PSC − ), and a significant reduction in PSC + and PSC − patients with UC ( P < 0.01). Conclusions In conclusion, our results indicate that bromelain may act as a complementary therapeutic agent in UC, especially in patients with concurrent PSC, where it can enhance antioxidant capacity and improve clinical outcomes. Further studies are needed to find the optimal dosage in PSC + …",
+      "title": "Effects of probiotic supplementation on respiratory symptoms, emotional well-being, and gut microbiome profiles in children with mild-to-moderate upper respiratory tract infection",
+      "abstract": "Background Upper respiratory tract infections (URTIs) are among the most common childhood illnesses and a leading cause of healthcare utilization. Although probiotics have shown potential in promoting respiratory health, evidence linking clinical outcomes with gut microbiome alterations in children with established URTI remains limited. This study evaluated the effects of Lacticaseibacillus rhamnosus CRL1505 and Bifidobacterium breve M-16 V on respiratory symptoms, health-related quality of life (QoL), and the gut microbiome. Methods In this randomized, double-blind, placebo-controlled trial, 114 children aged 3 months to 6 years with pediatrician-confirmed mild-to-moderate URTI were randomly assigned to receive either a probiotic preparation containing Lacticaseibacillus rhamnosus CRL1505 and Bifidobacterium breve M-16 V ( n = 55) or placebo ( n = 59) for 14 days. The per-protocol efficacy analysis included 100 children (50 in each group). Respiratory symptom scores, pediatric QoL outcomes, and responder analyses were evaluated before and after the intervention. Fecal samples collected at baseline and post-intervention underwent shotgun metagenomic sequencing to assess microbial diversity, differential taxonomic abundance, and functional pathway profiles. Results The primary endpoint, change in total respiratory symptom score from baseline to day 14, did not demonstrate a statistically significant between-group difference after adjustment for baseline scores (adjusted mean difference = − 0.06 points, 95% CI −1.80 to 1.67; P = 0.943). The mean total respiratory symptom scor…",
       "authors": "",
-      "published": "Nov 2026",
+      "published": "Dec 2026",
       "feedName": "Eur. J. Nutrition",
-      "url": "https://link.springer.com/article/10.1007/s00394-026-04168-4",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04168-4/MediaObjects/394_2026_4168_Fig1_HTML.png",
+      "url": "https://link.springer.com/article/10.1007/s00394-026-04182-6",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04182-6/MediaObjects/394_2026_4182_Fig1_HTML.png",
       "screen": "right"
     },
     {
@@ -709,7 +709,7 @@
       "venue": "Journal of Agricultural and Food Chemistry",
       "feedName": "Lab Research",
       "citationCount": 6,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "2daf7bffd81d6b4f740d63bf18644047b1466c1f",
       "url": "https://doi.org/10.1021/acs.jafc.4c06012",
@@ -749,7 +749,7 @@
       "venue": "Journal of food science and technology",
       "feedName": "Lab Research",
       "citationCount": 12,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
       "url": "https://doi.org/10.1007/s13197-022-05534-w",
@@ -909,7 +909,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 4,
-      "recentCitations": 3,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",

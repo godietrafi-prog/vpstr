@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:23:00Z",
+  "updated": "2026-12-13T09:32:57Z",
   "items": [
     {
       "title": "High-throughput framework for real-world nanoplastics",
@@ -202,22 +202,12 @@
       "screen": "left"
     },
     {
-      "title": "Correction: Ultrasound-assisted extraction of bioactive compounds from soybean microgreens for clean-label antioxidant fortification of soybean nuggets",
-      "abstract": "",
-      "authors": "Asad Abbas, Muhammad Khurram Afzal, Tatiana Colombo Pimentel et al.",
+      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
+      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
+      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2085098",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Lactic acid bacteria and their metabolites in antimicrobial food packaging",
-      "abstract": "Microbiological spoilage is a major factor limiting the quality, safety, and shelf life of food products, creating a need for preservation strategies that provide effective microbial control while maintaining product quality. Antimicrobial active packaging helps control microbial growth and delay product spoilage. This review summarizes current applications of lactic acid bacteria (LAB) and their metabolites as biological components of antimicrobial food packaging. The main groups of LAB-derived antimicrobial compounds, including bacteriocins, organic acids, reuterin, and other metabolites, are discussed, with particular attention to their mechanisms of action. The antimicrobial activity of these compounds against food spoilage microorganisms and potentially pathogenic bacteria is also considered. Different forms of LAB and LAB-derived components are reviewed, including viable and inactivated cells, cell-free supernatants, fermentates, individual metabolites, and purified compounds. Strategies for incorporating these components into packaging materials, including incorporation into the polymer matrix, surface coating, encapsulation, and immobilisation, are also discussed. The potential of LAB-mediated nanoparticle synthesis and bacteriocin–nanoparticle systems is considered as an emerging research direction. Factors affecting the stability, activity, and release of antimicrobial components are highlighted, together with technological and safety challenges such as polymer compatibility, organoleptic effects, regulatory requirements, and potential migration into food. LAB-bas…",
-      "authors": "Olena Stabnikova, Iryna Kovshar, Kostiantyn Holdak et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2043137",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
       "image": "",
       "screen": "left"
     },
@@ -232,12 +222,22 @@
       "screen": "left"
     },
     {
-      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
-      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
-      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
+      "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
+      "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
+      "authors": "Murat Yanat",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Correction: Ultrasound-assisted extraction of bioactive compounds from soybean microgreens for clean-label antioxidant fortification of soybean nuggets",
+      "abstract": "",
+      "authors": "Asad Abbas, Muhammad Khurram Afzal, Tatiana Colombo Pimentel et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2085098",
       "image": "",
       "screen": "left"
     },
@@ -282,6 +282,16 @@
       "screen": "left"
     },
     {
+      "title": "Mechanized production drives microbial metabolism toward enhanced flavor and reduced biogenic amine accumulation in Hongqu",
+      "abstract": "",
+      "authors": "Hao Wang, Zihua Liang, Weiling Guo et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01312-6",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01312-6/MediaObjects/41538_2026_1312_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Understanding safe chicken meat handling practices: the roles of objective knowledge, subjective knowledge, and attitudes",
       "abstract": "",
       "authors": "Trang Thi Thu Nguyen, Lenka Malek, Patrick J. O’Connor et al.",
@@ -309,16 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01266-9",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01266-9/MediaObjects/41538_2026_1266_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation",
-      "abstract": "",
-      "authors": "Lianger Dong, Yong Li",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01252-1",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01252-1/MediaObjects/41538_2026_1252_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "Creatine may help build muscle and strength even without exercise",
+      "abstract": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "image": "https://www.sciencedaily.com/images/1920/man-scooping-creatine-powder-sport-supplement.webp",
+      "screen": "right"
+    },
+    {
       "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
       "abstract": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
       "authors": "",
@@ -469,16 +479,6 @@
       "feedName": "ScienceDaily Nutrition",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
       "image": "https://www.sciencedaily.com/images/1920/weight-loss-drug-retatrutide-vial-and-syringe.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
-      "abstract": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin. Remarkably, these benefits occurred without additional calorie reduction or weight loss compared with a continuously fed group.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
-      "image": "https://www.sciencedaily.com/images/1920/alarm-clock-intermittent-fasting.webp",
       "screen": "right"
     },
     {
@@ -522,6 +522,26 @@
       "screen": "right"
     },
     {
+      "title": "Nutrients, Vol. 18, Pages 4194: Immersive Virtual Reality Interventions for Anorexia Nervosa and Other Restrictive Eating Disorders: A Scoping Review",
+      "abstract": "Background/Objectives: Immersive virtual reality (VR) has been investigated therapeutically in eating disorders, but its applications in restrictive presentations have not been mapped systematically. This scoping review describes immersive VR interventions for anorexia nervosa (AN) and other restrictive eating disorders, focusing on intervention characteristics, patient experience, and outcomes. Methods: The protocol was registered retrospectively. PubMed, PsycINFO, and Web of Science were searched on 22 June and 27 November 2026, supplemented by citation searching, prior author knowledge and two trial registries. Data were synthesized narratively by therapeutic approach, grouping reports of the same study. Results: Thirteen reports of nine studies were included. All involved predominantly female patients with AN. Interventions included body exposure, attentional-bias modification, embodiment, food-related activities, externalization, and relaxation. A few controlled studies, mostly from one program, reported some favorable short-term findings for fear of weight gain, selected body-image measures, and food-related anxiety. Smaller studies provided preliminary feasibility and patient-experience findings. Effects on BMI, eating behavior, nutritional rehabilitation, and longer-term outcomes remained uncertain. Conclusions: Immersive VR may support targeted aspects of AN treatment, but methodological variation, short follow-up, and overlapping samples limit conclusions. No eligible studies were identified for ARFID, atypical AN, or other restrictive eating disorders, a major ev…",
+      "authors": "Wafa Abdulrahman Alharbi, Barbara Stencel, Hubertus Himmerich et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4194",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4192: Ultrasound-Measured Temporal Muscle Thickness and Nutrition Alert Form-Defined Malnutrition in Patients Scheduled for Cancer Surgery: An Exploratory Cross-Sectional Study",
+      "abstract": "Objectives: Bedside tools to detect malnutrition before cancer surgery are limited. We explored how well ultrasound-measured temporal muscle thickness agrees with malnutrition status defined by the Nutrition Alert Form (NAF), a routine composite nutritional assessment, and compared it with limb muscle, body mass index (BMI) and bioelectrical impedance analysis (BIA). Methods: In this cross-sectional study, 61 adults scheduled for elective cancer surgery underwent ultrasounds of the temporal, abductor pollicis brevis, first dorsal interosseous and quadriceps muscles, and BIA to derive the appendicular lean mass index (ALMI). NAF classified patients into NAF A (normal or mild malnutrition), NAF B (moderate) or NAF C (severe). Associations between muscle measures and NAF category were assessed with Spearman correlation, and with partial Spearman correlation adjusted for sex, age, BMI, and cancer sites. The target condition was NAF-defined moderate-to-severe malnutrition (NAF B/C). Diagnostic performance was assessed with receiver operating characteristic (ROC) curves. The areas under the curve (AUCs) of the other measures were compared with that of temporal muscle thickness using DeLong&rsquo;s test. Exploratory optimal cut-offs were chosen with the Youden index. Results: Forty-two patients (69%) had NAF-defined moderate-to-severe malnutrition (NAF B/C). Temporal muscle thickness fell from 0.58 cm (NAF A) to 0.41 cm (NAF C) and correlated most strongly with NAF category (&rho; = &minus;0.71; partial &rho; = &minus;0.58 after adjustment for sex, age, BMI, and cancer sites, p &l…",
+      "authors": "Pattavut Chuntupama, Nuttapong Taprasop, Narisorn Lakananurak et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4192",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
       "title": "Nutrients, Vol. 18, Pages 4191: Feasibility and Preliminary Measurement Properties of a Romanian EPIC-Norfolk-Based Food Frequency Questionnaire in Allergy Patients",
       "abstract": "Background/Objectives: Food frequency questionnaires (FFQs) must be adapted to local diets, and patients with allergic diseases may avoid foods. Before a formal validation study, we assessed the feasibility and item performance of a Romanian FFQ adapted from EPIC-Norfolk in allergy outpatients. Methods: In this cross-sectional feasibility study, 89 outpatients aged 6&ndash;75 years (median 21, IQR 12&ndash;37; 38 aged 6&ndash;17 years) with participant-reported allergic conditions completed the questionnaire once, without a reference method. The 130 printed FFQ lines were entered as 131 variables because one line was split in two. We assessed completeness, floor effects, a reduced item set, the structure of food-group frequencies standardised within age group and ten predefined FFQ hypotheses, under five missing-data rules. Results: Seventy-five participants (84.3%) answered at least half of the FFQ; incompleteness increased with age (OR 1.46 per decade). Twenty variables were reported as never or less than monthly by at least 80% of respondents, 11 of them British-specific. Removing 18 low-information variables left participant ranking unchanged (weighted &kappa; = 1.00). Principal component analysis retained one general component that followed total reported frequency (&rho; = 0.89), not age; no dietary pattern was identified. Three of ten FFQ hypotheses were confirmed under every missing-data rule, below the predefined 75% criterion. Conclusions: The questionnaire was feasible, and item analysis showed which lines to replace; the construct-validity criterion was not met.…",
       "authors": "Bogdana Ghimpău, Gabriela Ramona Cioacă, Lavinia Cristina Moleriu et al.",
@@ -538,26 +558,6 @@
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/18/24/4190",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4189: Is the Ergogenic Effect of Caffeine on Vertical Jump Height Replicable? A Preregistered Randomized Crossover Replication in Collegiate Athletes",
-      "abstract": "Background/Objectives: To test whether a large ergogenic effect of caffeine (5 mg/kg) on vertical jump height, reported in 25 collegiate athletes, replicates. Methods: In this preregistered Sports Science Replication Centre study, 45 NCAA Division II athletes completed a randomized, single-blind, placebo-controlled crossover trial (dataset also analyzed in an earlier report); 40 (18 women, 22 men) were analyzed after excluding five rowers under the ballistic-sport eligibility criterion. The preregistered primary outcome was squat jump (SJ) height (paired t-test); countermovement jump (CMJ) height and all comparisons with the original effect were exploratory. Results: Caffeine did not significantly change SJ (0.17 cm, 95% CI [&minus;0.88, 1.21]; dz = 0.05) or CMJ height (0.68 cm, 95% CI [&minus;0.37, 1.73]; dz = 0.21). Neither preregistered success criterion was met for SJ or, in exploratory analysis, for CMJ. The SJ effect was smaller than the original (z = 2.53, p = 0.011); the CMJ difference was not statistically significant (z = 1.95, p = 0.051), and the original 1.5 cm gain lay within the 95% CI. Conclusions: The large SJ effect was not replicated, although effects up to about 1 cm cannot be excluded. The CMJ result is inconclusive. Caffeine advice should not rest on single small trials.",
-      "authors": "Zacharias Papadakis, Jennifer Murphy",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4189",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4188: When Hunger Is Not the Problem: Food Noise as an Emerging Neurocognitive Construct—A Narrative Review",
-      "abstract": "Background/Objectives: Food noise describes persistent food-related thinking that may be unwanted, distressing or disruptive. We examine its conceptual basis, mechanisms, measurement, clinical differentiation and treatment evidence. Methods: A targeted narrative review of PubMed literature available through 26 November 2026 prioritized dedicated food-noise studies, relevant controlled trials, evidence syntheses and clinical guidance. Results: Food-related cognition may originate from homeostatic signals, learned reward responses or affective and attentional processes. Neuroimaging of food cues provides indirect mechanistic evidence, not a specific neural signature. Dedicated questionnaires are reliable, but their added clinical value over established measures is unproven. Persistent thoughts may reflect energy deprivation or eating and obsessive-compulsive disorders. Pharmacotherapy studies suggest lower food-noise scores, but direct treatment evidence is predominantly observational; psychological interventions have mainly been studied for related outcomes. Conclusions: Food noise is a descriptive construct rather than a diagnosis. We propose a staged research program to test whether thought frequency and cognitive burden can be modified independently and whether dedicated measurement improves clinical decisions.",
-      "authors": "Laura Monica Georgescu, Andreea-Diana Igna, Bianca Anamaria Toderaș Herlaș et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4188",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },

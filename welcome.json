@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "events": [
+    {
+      "id": "prodalim-2026-12-13",
+      "title": "Welcome Prodalim",
+      "src": "media/Welcome_Prodalim_20261213.jpg",
+      "date": "2026-12-13",
+      "start": "08:40",
+      "end": "11:00",
+      "everyMinutes": 5,
+      "durationSeconds": 20
+    }
+  ]
+}

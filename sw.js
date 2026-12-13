@@ -1,13 +1,15 @@
 /* Poster viewer offline resilience.
  * Core files are installed eagerly; same-origin media is cached as it is shown.
  */
-var CACHE_NAME = 'poster-viewer-v1';
+var CACHE_NAME = 'poster-viewer-v2';
 var CORE = [
     './vleft.html',
     './vright.html',
     './slides.json',
     './news.json',
     './birthdays.csv',
+    './welcome.json',
+    './media/Welcome_Prodalim_20261213.jpg',
     './birthday-audio.js',
     './promo-audio.js'
 ];

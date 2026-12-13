@@ -7,9 +7,9 @@
       "src": "media/Welcome_Prodalim_20261213_v2.jpg",
       "date": "2026-12-13",
       "start": "10:00",
-      "end": "12:30",
-      "everyMinutes": 150,
-      "durationSeconds": 9000
+      "end": "11:30",
+      "everyMinutes": 90,
+      "durationSeconds": 5400
     }
   ]
 }

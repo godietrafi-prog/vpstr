@@ -1,7 +1,7 @@
 /* Poster viewer offline resilience.
  * Core files are installed eagerly; same-origin media is cached as it is shown.
  */
-var CACHE_NAME = 'poster-viewer-v2';
+var CACHE_NAME = 'poster-viewer-v3';
 var CORE = [
     './vleft.html',
     './vright.html',

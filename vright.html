@@ -1485,24 +1485,62 @@
         }
     }
 
-    // Welcome is separate from the playlist: slots follow local wall-clock time.
+    // ================================================================
+    // ISRAEL WALL-CLOCK — immune to kiosk OS timezone / DST drift
+    // Syncs UTC from same-origin HTTP Date header (GitHub Pages NTP)
+    // and applies official Israeli DST law (UTC+2 winter / UTC+3 summer).
+    // ================================================================
+    var serverUtcOffsetMs = 0;
+
+    function israelOffsetMinutes(utcMs) {
+        var y = new Date(utcMs).getUTCFullYear();
+        // DST starts: Friday before last Sunday of March, 02:00 IST (00:00 UTC)
+        var lastSunMar = 31 - new Date(Date.UTC(y, 2, 31)).getUTCDay();
+        var dstStart = Date.UTC(y, 2, lastSunMar - 2, 0, 0, 0);
+        // DST ends: last Sunday of October, 02:00 IDT (Saturday 23:00 UTC)
+        var lastSunOct = 31 - new Date(Date.UTC(y, 9, 31)).getUTCDay();
+        var dstEnd = Date.UTC(y, 9, lastSunOct, -1, 0, 0);
+        return (utcMs >= dstStart && utcMs < dstEnd) ? 180 : 120;
+    }
+
+    function syncServerClockFromResponse(req) {
+        try {
+            var hdr = req && req.getResponseHeader && req.getResponseHeader('Date');
+            if (!hdr) return;
+            var serverMs = Date.parse(hdr);
+            if (!isFinite(serverMs)) return;
+            var delta = serverMs - Date.now();
+            if (Math.abs(delta - serverUtcOffsetMs) > 2000) {
+                serverUtcOffsetMs = delta;
+                if (typeof updateClock === 'function') updateClock();
+            }
+        } catch (e) {}
+    }
+
+    // Returns a Date whose getUTC* getters equal exact Israel wall-clock time.
+    function israelNow() {
+        var utcMs = Date.now() + serverUtcOffsetMs;
+        return new Date(utcMs + israelOffsetMinutes(utcMs) * 60000);
+    }
+
+    // Welcome is separate from the playlist: slots follow Israel wall-clock time.
     var welcomeConfig = null, welcomeTimer = null, welcomeActive = false;
     var welcomeElement = null, welcomeImage = null, welcomePreviewUntil = 0;
     var welcomePreviewShown = false, slideGeneration = 0;
 
     function welcomeSlot(event, now) {
         if (!event || typeof event.src !== 'string' || !event.src.trim()) return null;
-        var date = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') +
-            '-' + String(now.getDate()).padStart(2, '0');
+        var date = now.getUTCFullYear() + '-' + String(now.getUTCMonth() + 1).padStart(2, '0') +
+            '-' + String(now.getUTCDate()).padStart(2, '0');
         if (event.date !== date || !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.start) ||
             !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.end)) return null;
         var interval = Number(event.everyMinutes) * 60000;
         var duration = Number(event.durationSeconds) * 1000;
         if (!isFinite(interval) || interval <= 0 || !isFinite(duration) || duration <= 0) return null;
-        var start = new Date(now.getFullYear(), now.getMonth(), now.getDate(),
-            Number(event.start.slice(0, 2)), Number(event.start.slice(3))).getTime();
-        var end = new Date(now.getFullYear(), now.getMonth(), now.getDate(),
-            Number(event.end.slice(0, 2)), Number(event.end.slice(3))).getTime();
+        var start = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(),
+            Number(event.start.slice(0, 2)), Number(event.start.slice(3)));
+        var end = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(),
+            Number(event.end.slice(0, 2)), Number(event.end.slice(3)));
         var ms = now.getTime();
         if (end <= start || ms >= end) return null;
         var slot = start + Math.max(0, Math.floor((ms - start) / interval)) * interval;
@@ -1564,7 +1602,7 @@
 
     function scheduleWelcome() {
         clearTimeout(welcomeTimer);
-        var now = new Date(), ms = now.getTime(), selected = null;
+        var now = israelNow(), ms = now.getTime(), selected = null;
         var events = welcomeConfig && welcomeConfig.enabled === true && Array.isArray(welcomeConfig.events)
             ? welcomeConfig.events : [];
         if (welcomePreviewUntil > ms && events.length) {
@@ -1583,7 +1621,7 @@
             if (selected) prepareWelcome(selected.event); // preload before the boundary
         }
         if (selected) welcomeTimer = setTimeout(scheduleWelcome,
-            Math.max(1, (selected.active ? selected.until : selected.start) - Date.now()));
+            Math.max(1, (selected.active ? selected.until : selected.start) - israelNow().getTime()));
     }
 
     function fetchWelcome() {
@@ -1591,6 +1629,7 @@
         req.open('GET', 'welcome.json?t=' + Date.now());
         req.timeout = 10000;
         req.onload = function() {
+            syncServerClockFromResponse(req);
             welcomeConfig = null;
             if (req.status === 200) {
                 try { welcomeConfig = JSON.parse(req.responseText); } catch (e) {}
@@ -1601,7 +1640,7 @@
                 isFinite(Number(first.durationSeconds)) && Number(first.durationSeconds) > 0 &&
                 /[?&]welcomePreview=1(?:&|$)/.test(location.search)) {
                 welcomePreviewShown = true;
-                welcomePreviewUntil = Date.now() + Number(first.durationSeconds) * 1000;
+                welcomePreviewUntil = israelNow().getTime() + Number(first.durationSeconds) * 1000;
             }
             scheduleWelcome();
         };
@@ -1934,19 +1973,21 @@
     xhr.send();
 
     // ================================================================
-    // CLOCK — fixed bottom-right, 24h HH:MM
+    // CLOCK — fixed bottom-right, 24h HH:MM (Israel wall-clock)
     // ================================================================
     var clockHH = document.getElementById('clock-hh');
     var clockMM = document.getElementById('clock-mm');
+    var clockTimer = null;
 
     function updateClock() {
-        var now = new Date();
-        var h = String(now.getHours()).padStart(2, '0');
-        var m = String(now.getMinutes()).padStart(2, '0');
+        clearTimeout(clockTimer);
+        var now = israelNow();
+        var h = String(now.getUTCHours()).padStart(2, '0');
+        var m = String(now.getUTCMinutes()).padStart(2, '0');
         if (clockHH.textContent !== h) clockHH.textContent = h;
         if (clockMM.textContent !== m) clockMM.textContent = m;
-        var msToNext = (60 - now.getSeconds()) * 1000 - now.getMilliseconds() + 50;
-        setTimeout(updateClock, msToNext);
+        var msToNext = (60 - now.getUTCSeconds()) * 1000 - now.getUTCMilliseconds() + 50;
+        clockTimer = setTimeout(updateClock, msToNext);
     }
     updateClock();
 

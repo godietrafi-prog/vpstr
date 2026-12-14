@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-14T01:37:05Z",
+  "updated": "2026-12-14T16:43:45Z",
   "items": [
+    {
+      "title": "A third of sub-Saharan Africa’s smallholders cultivate less than half a hectare of land",
+      "abstract": "In sub-Saharan Africa, data on farm size distributions are sparse. This study compiles nearly 180,000 georeferenced records from household surveys across 16 African countries and presents machine learning-based predictions of farm size distributions for 10-km-resolution grid cells across the region.",
+      "authors": "Deo-Gratias J. M. Hougni, Jordan Chamberlin, Robert J. Hijmans et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01474-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01474-2/MediaObjects/43016_2026_1474_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Nighttime heat drives nonlinear milk yield losses and economic costs across US dairy systems",
+      "abstract": "A causality-aware machine learning analysis of nationwide dairy records identifies nighttime heat as the dominant constraint on milk yield and reveals spatially uneven economic losses from heat and cold stress.",
+      "authors": "Eunkyoung Choi, Frances V. Davenport, Ziyi Lin et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01472-4",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01472-4/MediaObjects/43016_2026_1472_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "High-throughput framework for real-world nanoplastics",
       "abstract": "A framework combining enrichment, imaging and nanospectroscopy enables high-throughput characterization of individual nanoplastics in bottled water, supporting studies of the fate and potential health effects of real-world nanoplastics.",
@@ -19,26 +39,6 @@
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01454-6",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01454-6/MediaObjects/43016_2026_1454_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "A multidecadal analysis reveals growing competition among food and non-food uses",
-      "abstract": "Inorganic nitrogen, phosphorus and potassium (NPK) fertilizers have driven major yield gains since the mid-twentieth century. This study shows that a growing share of global fertilizer use is directed towards feed and non-food uses, increasing competition for fertilizer resources worldwide.",
-      "authors": "Fernando Coello, Jordi Sardans, Josep Peñuelas",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01470-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01470-6/MediaObjects/43016_2026_1470_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "EU pesticide law must offer a way out of chemical pesticide dependency",
-      "abstract": "",
-      "authors": "Martina G. Vijver, Edwin Alblas, Nico van den Brink",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01482-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01482-2/MediaObjects/43016_2026_1482_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -82,6 +82,26 @@
       "screen": "left"
     },
     {
+      "title": "Microenvironment engineering of postharvest biocontrol agents: From passive delivery to colonization niche design",
+      "abstract": "",
+      "authors": "Hanci Zhao, Yi Hu, Rui Gong et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007831?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Food- and beverage-based solvents for green extraction: bridging tradition, innovation, and circular food systems",
+      "abstract": "",
+      "authors": "Maurício Masaru de-Souza-Ribeiro, Filipe H.B. Sosa, Andrea del Pilar Sánchez-Camargo et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007843?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Linking structure and function in encapsulation systems during in vitro digestion",
       "abstract": "",
       "authors": "Thiécla Katiane Osvaldt Rosales, Marluci Palazzolli da Silva Padilha, Carmen S. Favaro-Trindade et al.",
@@ -98,26 +118,6 @@
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
       "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007971?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Medium-and long-chain triacylglycerols: Integrating nutritional metabolism, molecular design, and crystallization for plastic fat applications",
-      "abstract": "",
-      "authors": "Junwei Wang, Di Zeng, Xun Yang et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S092422442600765X?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Laccase-mediated reactions in food matrices: Reaction pathways, product fate, failure modes, and an evidence-informed framework",
-      "abstract": "",
-      "authors": "Yiyan Ma, Jiaxin Gong, Jie Tang et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007466?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -202,32 +202,22 @@
       "screen": "left"
     },
     {
-      "title": "Edible films and coatings for dairy food preservation: applications, effectiveness, and practical challenges",
-      "abstract": "Edible films and coatings have been extensively investigated for dairy preservation, yet their practical effectiveness remains difficult to establish because of differences in formulation composition, dairy-product characteristics, experimental conditions, and preservation endpoints. This narrative review critically examines the relationships among coating materials, active ingredients, physicochemical functionality, preservation performance, and industrial applicability, with particular emphasis on cheese. Evidence from dairy-specific studies indicates that selected formulations can limit microbial growth, moisture loss, and oxidative deterioration under defined storage conditions. For example, an alginate–calcium coating containing cinnamon essential oil increased the reported acceptable storage period of refrigerated paneer from approximately 5–6–13 days. However, such improvements are formulation- and product-specific, and laboratory antimicrobial activity cannot be directly equated with demonstrated shelf-life extension. Differences in coating adhesion, moisture sensitivity, structural integrity, and active-compound release help explain variations in preservation outcomes. Emerging processing technologies offer opportunities to improve biopolymer functionality and active-compound incorporation, although their combined preservation benefits in dairy products remain insufficiently validated. Important limitations include formulation instability, inconsistent experimental reporting, sensory incompatibility, incomplete safety assessment, and limited industrial-scale eviden…",
-      "authors": "Fouad M. F. Elshaghabee, Ahmed A. Abd El-Maksoud, Naiyera M. Z. Hasseb et al.",
+      "title": "Coriandrum sativum L. emulsion for bacterial prevention and shelf-life extension of vaccum-packed chicken meat",
+      "abstract": "The growing interest in natural alternatives to synthetic preservatives has encouraged research into bioactive compounds from spices for food preservation. This study investigated the potential of Coriandrum sativum L. seed extracts as natural antimicrobial agents for chicken meat stored under vacuum packaging. Coriander seeds were subjected to proximate analysis, followed by ultrasound-assisted extraction using solvents of different polarities (ethanol, acetone, dichloromethane, and hexane). The extracts were evaluated for extraction yield, total polyphenol and protein contents, and chemical composition by gas chromatography–mass spectrometry (GC–MS). Toxicity was assessed using an Artemia salina bioassay, while antibacterial activity was determined by the disk diffusion method. Dichloromethane produced the highest extraction yield, whereas ethanol and acetone yielded the highest polyphenol and protein contents, respectively. Linalool, camphor, geraniol, and several fatty acids were identified in the extracts. Emulsions prepared from the ethanol, acetone, and dichloromethane extracts showed no detectable toxicity at concentrations up to 1,000 ppm, while the hexane extract emulsion exhibited low toxicity (LC50 = 968 ppm). In vitro assays showed that ethanol, acetone, and dichloromethane extracts inhibited Escherichia coli, with acetone producing the largest inhibition zone. In contrast, only the hexane extracts inhibited Listeria monocytogenes. Based on these findings, the acetone extract was incorporated into a stable emulsion and applied to vacuum-packaged chicken meat st…",
+      "authors": "Nubia Amaya-Olivas, León Hernández-Ochoa, Natalia Pérez-Carrillo et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2003695",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2021663",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "From fermentation vessel to bioreactor: an engineering framework for the standardization and scale-up of pozol, a traditional Mesoamerican fermented maize dough",
-      "abstract": "Pozol is a spontaneously fermented dough made from nixtamalized maize and commonly consumed after dilution with water in southeastern Mexico. Its production embodies detailed Indigenous and artisanal process knowledge. This article does not treat that knowledge as an absence of control; rather, it asks how selected process variables can be documented when production, distribution or regulatory requirements extend beyond direct producer oversight. We synthesize literature on nixtamalization, pozol microbial ecology, fermentation metabolism, food hygiene and solid-state process engineering, and propose a testable framework spanning raw-material qualification, nixtamalization, post-cooking handling, starter or spontaneous fermentation, packaging and consumer dilution. The central hypothesis is that controlling substrate preparation and using a strain-screened native consortium can reduce batch-to-batch variability in acidification and selected microbial outcomes without moving the product outside a pre-defined sensory-equivalence region relative to producer-made reference pozol. The framework distinguishes microbial composition, technological function and sensory outcome; it does not assume that a two-strain starter reproduces the native community, that pH alone controls pathogens, or that live cultures confer probiotic or other health benefits. Because pathogenic Escherichia coli can survive in pozol, any pathogen-reduction claim requires product-specific challenge validation and, where necessary, a separately validated lethality intervention. Proposed performance thresholds …",
-      "authors": "Paola Carolina Astudillo González, Grace Anne T. Rojas",
+      "title": "Hierarchical and anisotropic structure engineering and sensory quality attributes of high-moisture meat analogues: a comprehensive review",
+      "abstract": "High-moisture meat analogues have emerged as promising alternatives to conventional meat. However, reproducing the hierarchical, anisotropic structure and associated quality attributes of animal meat remains a major scientific and technological challenge. Considering these challenges, the current review provides a comprehensive assessment of the relationships among molecular interactions, hierarchical structure formation, and sensory quality engineering of high-moisture meat analogues. At the molecular level, protein-protein, protein-water, protein-starch, and protein-lipid interactions govern protein organization and network development. These molecular transformations progressively develop micro-, meso-, and macro-scale architectures, with flow-induced alignment and cooling contributing to the formation and stabilization of anisotropic fibrous structures. Although High-moisture extrusion is the principal structuring route for high-moisture meat analogues, other emerging technologies such as shear-cell processing, spinning, directional freezing, electrospinning, and 3D printing are also considered. The review further examines the impact of formulation components, including proteins, starches, lipids, hydrocolloids, fibres, and enzymes, together with processing variables such as moisture, temperature, shear, screw speed, and die geometry. These components and processing variables modulate structural development and consequently influence key sensory quality attributes such as texture, juiciness, flavour, and appearance. In the future, this study supports rational formulatio…",
+      "authors": "Sandip Sanjay Gite, Bharath Nagaraju, Moumita Karmakar et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2046493",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
-      "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
-      "authors": "Murat Yanat",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1985229",
       "image": "",
       "screen": "left"
     },
@@ -238,6 +228,16 @@
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
       "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2085098",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
+      "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
+      "authors": "Murat Yanat",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
       "image": "",
       "screen": "left"
     },
@@ -282,43 +282,43 @@
       "screen": "left"
     },
     {
-      "title": "An electrically-induced SERS method for in situ detecting chloramphenicol residues in tuna tissue on a flexible conductive RGO/ZnO/Au/Ag film",
+      "title": "Near-identical SCC mec type Vc in different MRSA sequence types from epidemiologically linked imported pork",
       "abstract": "",
-      "authors": "Xishun Peng, Zhongchen Bai, Qi Zhao et al.",
+      "authors": "Hyeonwoo Cho, Beomsoon Jang, Yeona Kim et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01273-w",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01273-w/MediaObjects/41538_2026_1273_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01313-5",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01313-5/MediaObjects/41538_2026_1313_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Taurine in diet–gut microbiome interactions: intestinal availability, metabolic fates and host responses",
+      "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
       "abstract": "",
-      "authors": "Jianmin Zhou, Yu Fu, Haijun Zhang et al.",
+      "authors": "Dong-Ho Seo, Chang-Hyeon Park, Yoon-Ji Jeong et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01277-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01277-6/MediaObjects/41538_2026_1277_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01255-y",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01255-y/MediaObjects/41538_2026_1255_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Modulating the aroma profile of light-fermented sour tea via co-fermentation with floral and fruity botanicals",
+      "title": "The food ontology gap: representing foods as multidimensional exposures in diet and disease research",
       "abstract": "",
-      "authors": "Minyu Cai, Jiahao Tang, Shenhang Yu et al.",
+      "authors": "Jimmy Chun Yu Louie",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01262-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01262-z/MediaObjects/41538_2026_1262_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01299-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01299-0/MediaObjects/41538_2026_1299_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Mechanized production drives microbial metabolism toward enhanced flavor and reduced biogenic amine accumulation in Hongqu",
+      "title": "Plant-derived peptides modulate energy metabolism, cell wall remodeling, and antioxidant defense in Saccharomyces pastorianus under ethanol stress",
       "abstract": "",
-      "authors": "Hao Wang, Zihua Liang, Weiling Guo et al.",
+      "authors": "Xiaofan Jin, Mingwei Shao, Jun Ding et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01312-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01312-6/MediaObjects/41538_2026_1312_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01247-y",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01247-y/MediaObjects/41538_2026_1247_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -442,6 +442,26 @@
       "screen": "right"
     },
     {
+      "title": "5 things Stanford scientists say you’re getting wrong about protein",
+      "abstract": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+      "image": "https://www.sciencedaily.com/images/1920/high-protein-food-with-sign.webp",
+      "screen": "right"
+    },
+    {
+      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+      "abstract": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+      "image": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
+      "screen": "right"
+    },
+    {
       "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
       "abstract": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
       "authors": "",
@@ -462,102 +482,82 @@
       "screen": "right"
     },
     {
-      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
-      "abstract": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-      "image": "https://www.sciencedaily.com/images/1920/anti-tumor-compound-cancer-cell-destruction.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "abstract": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-      "image": "https://www.sciencedaily.com/images/1920/young-sleepless-woman-in-bed-hiding-under-blanket.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Development and pilot study of an innovative nutrition governance index in Burkina Faso",
-      "abstract": "IntroductionDespite the growing adoption of multisectoral approaches, nutrition governance remains difficult to measure in a standardized manner. This lack of tools limits the assessment of performance and accountability within national systems. This study aims to develop and conduct a pilot study of a Nutrition Governance Index (NGI) tailored to the Burkinabe context.MethodsWe have developed a nutrition governance index based on a mixed-methods approach combining a systematic review, co-construction with multisectoral experts, and participatory validation. The tool comprises 10 strategic areas and 40 indicators. A pilot study was conducted in 2024 involving 95 stakeholders from eight key sectors in Burkina Faso.ResultsThe IGN reveals a high overall level of governance (30/40; 75%), characterized by strong performance in political commitment and technical capacity. However, significant gaps persist in the areas of leadership and funding, highlighting critical systemic challenges.ConclusionThe IGN is an innovative, operational, and adaptable tool which helps highlight the quality of nutrition governance. Its use offers concrete opportunities to guide public policy, strengthen accountability, and accelerate progress on nutrition in fragile contexts.",
-      "authors": "Issaka Santi, Ousmane Ouedraogo, Ella W. R. Compaore et al.",
+      "title": "β-Glucan-enriched composite bread from four Moroccan barley cultivars: nutritional, rheological, and sensory evaluation",
+      "abstract": "Food-based formulations aim to enhance bread’s nutritional value while preserving its technological quality. Barley is rich in β-glucan and other bioactive compounds but its lack of gluten-forming proteins limits its use in bread. This study evaluated the effects of incorporating four Moroccan barley varieties (Adrar, Amalou, Chifaa, Rabat 071) into bread wheat flour at substitution levels of 10%, 20%, 30%, and 50%. The objective of the study was to assess rheological, sensory, technological, and nutritional properties. Barley flour significantly increased β-glucan content, from 0.78% to 0.86%–1.63%, and protein content differed among cultivars. Barley addition reduced dough stability and loaf volume, slightly affected water absorption, and did not affect dough development time. Sensory evaluation indicated that substitution up to 30% was well accepted, with the hulless variety Chifaa remaining acceptable even at 50%. These findings demonstrate that barley–wheat composite flours, particularly with the hulless cultivar Chifaa, can provide nutritionally enriched bread with acceptable technological and sensory properties, supporting the development of functional cereal-based foods in Morocco.",
+      "authors": "Fadwa Elouadi, Ahmed Amri, Adil El Baouchi et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1970656",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2026933",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Associations between enteral nutrition formulations and short-term growth and clinical outcomes in preterm and term infants after small-bowel enterostomy: a retrospective study of 120 cases",
-      "abstract": "ObjectiveTo investigate the associations between different types of enteral nutrition (EN) and growth, nutritional status, immunity, and clinical outcomes in infants following small-bowel enterostomy, so as to provide evidence for individualized nutrition regimen selection and optimize postoperative nutritional management.MethodsA retrospective study was conducted including 120 infants who underwent small-bowel enterostomy at the Children’s Hospital of Fudan University from April 2021 to February 2025. Demographic data (gender, gestational age, birth weight, and primary disease), nutrition-related indicators (EN feeding types and duration of postoperative parenteral nutrition), growth parameters (weight-for-age Z-scores at admission, surgery, and discharge), nutritional markers (lowest albumin, hemoglobin, citrulline, free carnitine), and clinical outcomes (hospitalization duration, costs) were collected. Participants were grouped according to EN feeding type: breast milk (BM), amino acid formula (AAF), extensively hydrolyzed formula (eHF), and polymeric formula (PF). Statistical analysis was performed using SPSS 25.0.ResultsExtensively hydrolyzed formula was the most common used EN type (45.0%, 54/120). Breast milk was more common in preterm infants (34.7%, 25/72) than in term infants (6.3%, 3/48), whereas PF were frequently used in term infants (35.4%, 17/48) than in preterm infants (6.9%, 5/72) (p < 0.001). To address potential confounding by indication, we constructed multivariable Ordinary Least Squares (OLS) linear regression models. The models were adjusted for prima…",
-      "authors": "Yuanyuan Zheng, Jingying Jiang, Weijing He et al.",
+      "title": "Microwave-assisted food processing: from electromagnetic interaction mechanisms to quality preservation and intelligent process",
+      "abstract": "Microwave-assisted food processing has garnered considerable interest as a sustainable and efficient means of enhancing process performance without compromising product quality. Distinct from traditional heating techniques that depend on external heat conduction, microwave irradiation achieves rapid, volumetric temperature elevation via dipolar polarization and ionic conduction, which provides particular benefits for controlling moisture transport, reaction kinetics, and structural reorganization within food systems. This review systematically summarizes the fundamental electromagnetic interaction mechanisms between microwaves and food systems, with emphasis on dielectric properties, energy conversion behaviors, and the roles of thermal and potential non-thermal effects. The major factors influencing microwave processing performance, including electromagnetic field distribution, equipment configuration, and food characteristics, are discussed to elucidate strategies for improving heating uniformity and process efficiency. Recent advances in microwave applications for drying, preservation, bioactive compound extraction, and food biopolymer modification are critically reviewed, highlighting their impacts on nutritional retention, antioxidant activity, physicochemical properties, sensory quality, and storage stability. Furthermore, emerging microwave-assisted hybrid technologies integrated with ultrasound, vacuum systems, artificial intelligence, and green solvent approaches are discussed for overcoming limitations in scalability and process control. Finally, future perspectiv…",
+      "authors": "Liuyang Qiu, Xindong Wang, Xinxin Wu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2016270",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2054887",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Anemia and subsequent disability in older adults: coordinated analyses of two national cohorts",
-      "abstract": "BackgroundAnemia may indicate functional vulnerability in older adults but is not synonymous with iron deficiency.MethodsWe examined adults aged 65 years and older from the Health and Retirement Study (HRS) and English Longitudinal Study of Ageing (ELSA). To be eligible for the study, participants were required to have a baseline harmonized summary score of zero for five activities of daily living and five instrumental activities of daily living. Anemia was defined as having hemoglobin levels < 12 g/dL for women and < 13 g/dL for men. Survey-weighted logistic models were used to estimate the associations with functional difficulty detected at any of the three approximately biennial follow-up waves.ResultsBiomarker-eligible samples comprised 4,301 participants from the HRS and 2,492 participants from the ELSA. The fully adjusted complete-case odds ratios (ORs) were 1.36 (95% confidence interval [CI], 1.06–1.74) and 1.67 (95% CI, 1.16–2.40), respectively. The model-standardized probability differences were 5.3 (95% CI, 1.2–9.7) and 9.6 (95% CI, 2.4–16.9) percentage points, respectively; ORs should not be interpreted as risk ratios. After imputing the missing baseline covariates among participants with observed outcomes, the OR for the ELSA was 1.35 (95% CI, 0.95–1.92). Restricting its minimally adjusted analysis to complete cases increased the OR from 1.42 to 1.72, indicating sensitivity to sample selection. The observation-weighted interval ORs were 1.37 (95% CI, 1.10–1.70) for the HRS and 1.49 (95% CI, 1.10–2.03) for the ELSA. The conventional two-cohort pooled OR was 1.44 …",
-      "authors": "Zhengting Duan, Lincheng Duan, Li Qi",
+      "title": "Association between the Chinese healthy eating index and the presence of diabetic kidney disease: a multi-center case-control study",
+      "abstract": "BackgroundThe Chinese Healthy Eating Index (CHEI) provides a culturally specific measure of overall dietary quality; however, its association with diabetic kidney disease (DKD) among adults with type 2 diabetes mellitus (T2DM) remains unclear. This study investigated the association between CHEI and DKD.MethodsThis multicenter case-control study included 900 adults with T2DM, comprising 450 participants with DKD and 450 without DKD. The primary exposure was dietary quality, assessed using the CHEI based on food frequency questionnaire data. The outcome was DKD status, defined according to prespecified clinical and laboratory criteria. Multivariable logistic regression was used to estimate odds ratios (ORs) and 95% confidence intervals (CIs) across CHEI levels. Restricted cubic spline analysis was performed to assess non-linearity, and stratified analyses examined potential effect modification.ResultsParticipants with DKD had significantly lower CHEI scores than controls (P = 0.003). In the fully adjusted model, each reported 10-SD increase in CHEI was associated with 18% lower odds of DKD (OR 0.82, 95% CI 0.73–0.96; P = 0.005). Compared with the lowest CHEI tertile, the highest tertile was associated with lower odds of DKD (OR 0.66, 95% CI 0.46–0.92; P = 0.013; P-trend = 0.033). No significant non-linear association was observed (P-non-linearity = 0.693).ConclusionHigher CHEI was inversely associated with DKD among adults with T2DM, supporting the potential relevance of overall dietary quality to diabetic kidney health.",
+      "authors": "Zhou Lina, Pan Lulu, Li Yongxia et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1972691",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1992657",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Soy- and phytoestrogen-related oral interventions and prostate-specific antigen in men with prostate cancer: a controlled-trial systematic review and meta-analysis",
-      "abstract": "IntroductionThis systematic review and meta-analysis evaluated oral soy foods, isoflavones, and related soy-containing phytoestrogen preparations in men with diagnosed prostate cancer (PROSPERO CRD420261451788).MethodsWe searched PubMed/MEDLINE, Embase, Cochrane CENTRAL, Web of Science Core Collection, and Scopus from inception to 7 October 2026 for parallel-group or crossover controlled clinical trials. Two reviewers independently extracted data, assessed risk of bias using RoB 2, and rated certainty using GRADE. The primary analysis compared end-of-intervention serum total prostate-specific antigen (PSA) between intervention groups and controls receiving placebo, low-phytoestrogen food, or dietary advice alone. Mean differences (MDs) were pooled in R using a restricted maximum likelihood random-effects model with modified Hartung–Knapp–Sidik–Jonkman confidence intervals.ResultsNineteen reports corresponding to 14 independent trials met the inclusion criteria. The primary meta-analysis of six trials (355 participants) yielded an MD of −0.449 ng/mL [95% confidence interval (CI), −1.584 to 0.686; I2 = 0%; very low certainty due to risk of bias, indirectness, and imprecision]. In sensitivity analyses, the 95% CIs included zero both when a week-2 measurement taken during treatment was added (7 trials, 423 participants; MD −0.388 ng/mL; 95% CI, −1.392 to 0.617) and when two trials at high risk of bias were excluded. Estimates for Ki-67, circulating hormones, and other PSA measures were imprecise. Data on biochemical recurrence, PSA doubling time, and safety were sparse.Discussi…",
-      "authors": "Kun Zhu, Wen Li, Zhengyang Chen et al.",
+      "title": "Phosphate-to-albumin ratio before CRRT was associated with the 28- and 90-day mortality of critically ill patients with acute kidney injury and treated with continuous renal replacement therapy",
+      "abstract": "BackgroundAcute kidney injury (AKI) is highly prevalent in the intensive care unit (ICU), with critically ill patients requiring continuous renal replacement therapy (CRRT) facing particularly high mortality. The phosphate-to-albumin ratio (PAR) is a simple composite index integrating metabolic dysregulation, inflammation, and nutritional status, yet its prognostic value in this specific high-risk population remains unclear.MethodsThis retrospective cohort study utilized data from a publicly available Korean multicenter critical care database, including 1,058 AKI patients treated with CRRT. The primary exposure was baseline PAR, stratified into quartiles (Q1 – Q4). Primary outcomes were 28-day and 90-day all-cause mortality post-CRRT initiation. Associations were assessed using multivariable Cox regression, logistic regression, Kaplan–Meier analysis, restricted cubic spline (RCS) models, subgroup, and sensitivity analyses.ResultsOverall, 28-day and 90-day mortality rates were 62 and 72.21%, respectively. With ascending PAR quartiles, mortality increased progressively (Q4 vs. Q1: 76.23% vs. 52.83% at 28 days; 85.28% vs. 63.02% at 90 days). In fully adjusted models, each 1-unit increase in PAR was associated with a 22% (28-day) and 23% (90-day) increased mortality risk. RCS analysis confirmed a significant linear positive association. Findings remained robust across subgroup and sensitivity analyses.ConclusionHigher baseline PAR is independently associated with increased short- and intermediate-term mortality in AKI patients receiving CRRT, showing a dose–response relationshi…",
+      "authors": "Duo Yang, Yiting Zhang, Huibao Lyu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2023489",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1888527",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4193: Docosahexaenoic Acid Supplementation in Cystic Fibrosis: A Systematic Review of Nutritional, Inflammatory, and Clinical Outcomes",
-      "abstract": "Background/Objectives: Altered polyunsaturated fatty-acid metabolism, including reduced docosahexaenoic acid (DHA) availability and an increased arachidonic acid/DHA ratio, has been described in cystic fibrosis (CF). Although DHA supplementation has been evaluated in randomized trials, its independent effects on nutritional and clinical outcomes remain uncertain. This systematic review aimed to assess the effects of DHA supplementation on nutritional status, inflammatory biomarkers, pulmonary and clinical outcomes, fatty-acid profiles, and safety in people with CF. Methods: This systematic review followed PRISMA 2020 statements and was registered in PROSPERO (CRD420261424719). MEDLINE (PubMed), Embase (Ovid), and CENTRAL were searched for randomized controlled trials published from 1 July 2012 to 23 July 2026 evaluating oral DHA as an independently assessable intervention. Risk of bias was assessed using Cochrane RoB 2, and certainty of evidence using GRADE. Owing to clinical and methodological heterogeneity, findings were synthesized narratively. Results: Five randomized trials involving 184 participants, reported in six publications, met the eligibility criteria. DHA supplementation consistently increased circulating or membrane DHA concentrations and generally reduced AA/DHA or related n-6/n-3 ratios. However, effect estimates for BMI, inflammatory biomarkers and pulmonary outcomes were imprecise and inconsistent in direction across trials, and no consistent benefit could be established. The largest favorable findings were reported in two trials judged to be at high over…",
-      "authors": "Alexis Otero González, Sara María Fernández-González, Ana Moreno-Álvarez et al.",
+      "title": "Nutrients, Vol. 18, Pages 4208: The Effects of Micronutrient Supplementation in Combination with Lifestyle Coaching on Nutritional Status and Well-Being of Healthy Adult University Students: A 6-Month Intervention Study in Ghana (NEXUS)",
+      "abstract": "Background/Objectives: Micronutrient deficiencies remain a public health concern in sub-Saharan Africa. The Nutrition Explore InnoNext UHAS Study (NEXUS) evaluated the effects of 6-month micronutrient supplementation, with or without nutrition training and healthy lifestyle coaching, on nutritional biomarkers and well-being of healthy adult Ghanaian university students. Methods: In this 6-month randomised, blinded, placebo-controlled trial, 151 students (18&ndash;25 years) were allocated to three groups: supplementation plus nutrition training and healthy lifestyle coaching (Suppl Plus), supplementation alone (Suppl), or placebo. The primary outcome was total serum 25-hydroxyvitamin D (25(OH)D). Secondary outcomes included vitamin B12, ferritin, haemoglobin, anthropometrics, mental health, and multidimensional well-being. Biomarker data were analysed by repeated-measures analysis of covariance (ANCOVA). Results: Overall, 150 participants completed the study (99.34%), 50 in each group. Baseline and endpoint nutritional status were generally adequate across groups. Both supplementation groups showed significant increases in vitamin B12 (p &lt; 0.001) and ferritin (Suppl Plus: p = 0.009; Suppl: p = 0.003) versus Placebo. Haemoglobin increased significantly in Suppl Plus versus Placebo (p = 0.009) but not in Suppl (p = 0.483). No significant effect on vitamin D was observed (Suppl Plus: p = 0.136; Suppl: p = 0.944). Anthropometrics, mental health, and well-being remained largely unchanged. Coaching added no measurable additional benefit. Conclusions: In this generally nutrition…",
+      "authors": "Francis B. Zotor, Francis Agyei, Paul Amuna et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4193",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04193/article_deploy/html/images/nutrients-18-04193-ag-550.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4196: Neuroprotective Effects of 5-Methyltetrahydrofolate in Scopolamine-Injured HT22 Hippocampal Neurons: Association with Antioxidant, Anti-Apoptotic, and Energy Metabolic Responses",
-      "abstract": "Background: Neuronal oxidative damage, apoptosis, and mitochondrial dysfunction are key factors in neurological disorders, and neuroprotective nutritional supplements with antioxidant and anti-apoptotic properties are of great importance. This study investigated the neuroprotective role of 5-MTHF and its underlying molecular mechanisms. Methods: The neuroprotective effects of 5-MTHF were evaluated in scopolamine-induced HT22 cells by measuring oxidative stress markers, mitochondrial function, apoptosis-related pathway components, and cholinergic system indicators. Results: 5-MTHF enhanced SOD activity, reduced MDA levels, and modulated the Keap1/Nrf2 axis, consistent with suppression of ROS production, while upregulating unsaturated lipids and mitigating oxidative stress. Furthermore, 5-MTHF modulated the Bax/cleaved caspase-3 apoptosis pathway to improve mitochondrial membrane potential, suppress apoptotic markers, partially restore mitochondrial aerobic respiration and glycolytic capacity, and increase ChAT expression and ACh levels, accompanied by reduced AChE activity, thereby enhancing BDNF and NGF signals. Conclusions: These findings suggest that 5-MTHF exhibits antioxidant and anti-apoptotic properties, improves mitochondrial dysfunction, and modulates cholinergic system function, supporting its potential as a neuroprotective nutritional supplement.",
-      "authors": "Xiaomeng Xu, Enhui Ma, Renrui Zheng et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4196",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4208",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4197: Plant-Based Dietary Indices and Risk of Metabolic Dysfunction-Associated Steatotic Liver Disease and Liver Cancer: A Comprehensive Systematic Review and Meta-Analysis of Observational Studies",
-      "abstract": "Background/objectives: Plant-based diets are increasingly recommended for cardiometabolic health, yet their associations with metabolic dysfunction-associated steatotic liver disease (MASLD) and liver cancer remain unclear. We examined associations of the plant-based diet index (PDI), healthful PDI (hPDI), and unhealthful PDI (uPDI) with MASLD and liver cancer in observational studies. Methods: We searched Web of Science, Scopus, and PubMed. We used Paule-Mandel random-effects models with Hartung-Knapp adjustment, or common-effects models when only two studies were available. Certainty was assessed using NutriGrade. Results: Seventeen studies were included in the systematic review and 12 in the meta-analyses. In cross-sectional studies, higher adherence to the PDI (OR = 0.83; 95% CI: 0.73&ndash;0.95) and hPDI (OR = 0.75; 95% CI: 0.69&ndash;0.81) was associated with lower odds of MASLD, whereas the uPDI was associated with higher odds (OR = 1.32; 95% CI: 1.17&ndash;1.48). In cohort studies, higher adherence to the PDI (HR = 0.82; 95% CI: 0.73&ndash;0.92) and hPDI (HR = 0.70; 95% CI: 0.62&ndash;0.79) was associated with lower MASLD risk, while the uPDI was associated with higher risk (HR = 1.24; 95% CI: 1.10&ndash;1.40). The certainty of evidence was low for PDI and moderate for uPDI and hPDI. For liver cancer, higher adherence to the hPDI was associated with a 27% risk reduction (HR = 0.73; 95% CI: 0.57&ndash;0.94), while associations with the PDI (HR = 0.79; 95% CI: 0.63&ndash;1.00) and uPDI (HR = 1.22; 95% CI: 0.95&ndash;1.56) were not statistically significant. The certai…",
-      "authors": "Mariana del Carmen Fernández-Fígares Jiménez, Miguel López-Moreno, Mariana F. Fernández et al.",
+      "title": "Nutrients, Vol. 18, Pages 4207: Gut Microbiota and Parkinson’s Disease: A Systematic Review of Observational Evidence and Microbiota-Targeted Interventions",
+      "abstract": "Background/Objectives: Parkinson&rsquo;s Disease (PD) is associated with consistent alterations in gut microbiota composition and function. However, disentangling disease-driven dysbiosis from the confounding effects of dopaminergic medication remains a major unresolved challenge in the field. This systematic review evaluated evidence for gut microbiota alterations in PD and the efficacy of microbiota-targeted interventions (prebiotics, probiotics, dietary modifications and fecal microbiota transplantation) (FMT) with a focus on medication-driven confounding, donor-dependency in FMT response and the pharmacokinetic interaction between gut bacteria and Levodopa. Methods: A comprehensive search of PubMed, Directory of Open Access Journals and Scopus was conducted independently by two reviewers using predefined search terms from January 2015 to April 2026, yielding thirty-three eligible studies. Results: Across observational studies, PD was consistently associated with depletion of short-chain fatty acid-associated taxa and an increase in taxa linked to inflammation and barrier dysfunction. One association study demonstrates that dopaminergic medications, specifically Entacapone, independently shift microbiota composition, complicating causal interpretation of cross-sectional findings. FMT interventional studies demonstrated they are well-tolerated in PD patients and are effective in restoring the gut microbiota in patients while improving gastrointestinal symptoms and quality of life in PD patients. Conclusion: We argue that resolving medication confounding and donor dependen…",
+      "authors": "Zoi Dimitriou, Christiana C. Christodoulou, Eleni Zamba-Papanicolaou",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4197",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4207",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4195: The Gut–Immune–Podocyte Axis in Childhood Idiopathic Nephrotic Syndrome: Gut Microbiota, Nutritional Factors and Immune Mechanisms—A Systematic Review",
-      "abstract": "Background and objective: Childhood idiopathic nephrotic syndrome (INS), including minimal change disease (MCD), has been associated with atopy, immune dysregulation and changes in the gut microbiota. This review evaluates these observations and the evidence on nutritional and microbiota-targeted interventions within the proposed gut&ndash;immune&ndash;podocyte axis. Methods: PubMed (6 October 2026), Scopus (export dated 27 November 2026), and Web of Science Core Collection (30 November 2026) yielded 909 records from pediatric searches. After removal of 245 duplicates, 664 records remained for screening. Eligible pediatric studies addressed dietary exposures, gut microbiota, immunity, or podocyte-related outcomes and clinical outcomes in idiopathic or primary nephrotic syndrome. Relevant adult and experimental evidence was considered separately. A retrospective, design-specific, item-level preliminary critical appraisal was prepared using JBI tools, SYRCLE and an MR-specific framework; findings were synthesized qualitatively. Results: Associations were reported between INS and atopy, IgE, type 2 immunity, regulatory T cells, and microbiological and metabolic profiles. Findings were heterogeneous and included negative observations. Interpretation was limited by treatment effects, participant selection and inadequate control of confounding. Small dietary and probiotic studies suggested a possible response in selected patients but did not establish overall efficacy or a mediating role of the microbiota. Historical observations of food elimination and challenge, together with a…",
-      "authors": "Dominika Katarzyna Szumny, Przemysław Łukasz Kowalczewski",
+      "title": "Nutrients, Vol. 18, Pages 4206: The First 1000 Days in Inborn Errors of Metabolism Presenting with Hypoglycemia: A Narrative Review",
+      "abstract": "Background: The first 1000 days of life constitute a critical window for metabolic adaptation, programming, and for brain development. Inherited metabolic disorders (IMDs) associated with hypoglycemia may compromise the availability of glucose and alternative fuels during this highly vulnerable period, with potential consequences extending beyond acute metabolic decompensation. Objective: To review the diagnostic and therapeutic challenges of hypoglycemia-related IMDs during the first 1000 days, focusing on nutritional management, metabolic stability, growth, and neurodevelopment. Results: Congenital hyperinsulinism, hepatic glycogen storage diseases, fatty-acid oxidation disorders, defects of gluconeogenesis, and disorders of ketone-body metabolism disrupt distinct pathways of energy homeostasis but share a common clinical challenge: maintaining adequate metabolic fuel availability while supporting normal development. Hypoglycemia should therefore be interpreted within its physiological context, with ketones, non-esterified fatty acids, lactate, and acid&ndash;base status providing key diagnostic information. Early diagnosis, prevention of prolonged fasting, and rapid suppression of catabolism during illness are central to management. However, nutritional strategies and, when available, pharmacological therapies cannot be standardized across disorders or ages. Feeding frequency, dietary composition, supplementation, and fasting tolerance should be progressively individualized according to disease-specific metabolic vulnerability and clinical evolution. Growth, feeding deve…",
+      "authors": "Francesco Tagliaferri, Alessandro Rossi, Maria Caprella et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4195",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4206",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4205: Microencapsulated Sacha Inchi (Plukenetia volubilis L.) Seed Oil as a Functional Ingredient: Oxidative Stability and Hypolipidemic Effects in Diet-Induced Obese Rats",
+      "abstract": "Background/Objectives: Sacha inchi (Plukenetia volubilis L.) seed oil is rich in polyunsaturated fatty acids but prone to oxidation. We evaluated the stability of the microencapsulated oil and its metabolic and hepatic effects in diet-induced obese rats. Methods: The oil was microencapsulated by spray drying with maltodextrin/whey protein concentrate (1:1). Male Holtzman rats (n = 8/group) were fed a high-fat diet for 60 days and then, for 60 days, fed the same diet containing the oil-free encapsulating matrix (Cont) or microcapsules at 15% (MO15), 20% (MO20), or 25% (MO25) (w/w) dietary inclusion. Serum biomarkers, histomorphometry, and hepatic lipid metabolism genes and proteins were analyzed. Results: Microencapsulation preserved the fatty acid profile (47.8% &alpha;-linolenic acid; &omega;-6/&omega;-3 ratio, 0.67), with 75.5% encapsulation efficiency and a projected shelf life of 1.05 years at 25 &deg;C. All doses reduced triglycerides and VLDL cholesterol. MO25 decreased aspartate aminotransferase and increased HDL cholesterol, whereas MO20 and MO25 increased glucose. MO20 increased hepatic lipogenic gene expression without changes at the protein level. In MO25, FAS, SCD1, PPAR-&gamma;, INSIG1, HMGCR, and CPT1A protein levels decreased, whereas ACOX1 increased. Adipocyte size and inflammatory markers were unchanged. Conclusions: Microencapsulated sacha inchi seed oil exerts serum hypolipidemic effects and, at the highest dose, reduces the hepatic expression of lipogenic enzymes without modifying adiposity.",
+      "authors": "Eduardo Vladimir  Guevara Guevara, Sheyla Stefany  Gutiérrez Asencios, Ivonne Melanie  Gutierrez Zorrilla et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4205",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -669,7 +669,7 @@
       "venue": "Science of the Total Environment",
       "feedName": "Lab Research",
       "citationCount": 10,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
@@ -869,7 +869,7 @@
       "venue": "Journal of the American Chemical Society",
       "feedName": "Lab Research",
       "citationCount": 29,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "e8f95caa1e8ece0c16f246b34ead0788c6d4b146",
       "url": "https://doi.org/10.1021/jacs.4c00625",
@@ -989,7 +989,7 @@
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",

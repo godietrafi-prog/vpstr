@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16T07:02:17Z",
+  "updated": "2026-12-16T18:35:57Z",
   "items": [
+    {
+      "title": "Systematic review and methods map for understanding complex food systems",
+      "abstract": "This systematic review synthesizes 125 peer-reviewed studies that apply methods to multidomain analyses of complex food systems. The results reveal different approaches used for understanding system interactions, including their scope and key characteristics, as well as methodological knowledge gaps.",
+      "authors": "Roosmarijn Verstraeten, Jody Harris, Alison Donnelly et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01463-5",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01463-5/MediaObjects/43016_2026_1463_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "Net-zero food systems in China are possible with moderate dietary shifts",
       "abstract": "Food system decarbonization is often assumed to require major dietary change. However, a full supply chain analysis of China’s food system suggests that moderate dietary shifts, alongside supply-side mitigation measures and land-based carbon removal, can achieve net-zero emissions.",
@@ -32,52 +42,72 @@
       "screen": "left"
     },
     {
-      "title": "High-throughput framework for real-world nanoplastics",
-      "abstract": "A framework combining enrichment, imaging and nanospectroscopy enables high-throughput characterization of individual nanoplastics in bottled water, supporting studies of the fate and potential health effects of real-world nanoplastics.",
-      "authors": "Yunhong Shi, Xiangtao Zhu, Dunzhu Li",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01461-7",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01461-7/MediaObjects/43016_2026_1461_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Visible-light-responsive TiO 2 @Fe-curcumin heterojunctions as photodynamic antibacterial fillers for active meat packaging films",
+      "title": "Exogenous 3-hydroxy-4-methoxycinnamic acid inhibits browning in fresh-cut pear flesh",
       "abstract": "",
-      "authors": "Jiarui Li, Chengli Hou, Jintao Jia et al.",
+      "authors": "Yong Ding, Xiangzhan Zhang, Yanan Wang et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048685?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626034540?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Molecular interactions governing the structure–function relationships of gluten-free instant noodles: Insights from novel bamboo rice flour formulations",
+      "title": "Preserving Rhizopus oryzae lipase reusability with synthetic versus natural antioxidants in enzymatic interesterification synthesis of DHA-enriched medium- and long-chain triacylglycerol (MLCT)",
       "abstract": "",
-      "authors": "Rupali Koundal, Akshyendra Nath Tripathi, Ishita Nag et al.",
+      "authors": "Evelyn Ling Lee, Lee-Fong Siow, Eng-Seng Chan et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048624?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048533?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Radio frequency explosion treatment improved the freeze-thaw stability of yam starch gel",
+      "title": "Promotion–inhibition regulation of egg white protein gelation by daylily polyphenols rich in glycosylated flavonoids",
       "abstract": "",
-      "authors": "Pengfei Ye, Yuxi Zheng, Yuxi Li et al.",
+      "authors": "Wei Wang, Jine Wu, Chao Chang",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048648?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048715?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Investigation of soluble and immobilized enzymatic caseinate hydrolysates: focus on peptidomic profile and bio-functional analysis",
+      "title": "Structure-guided interfacial engineering of curcumin-loaded hemp oil bodies by polysaccharides: Molecular determinants of stability, gastrointestinal fate, and bioaccessibility",
       "abstract": "",
-      "authors": "Melissa Fanzaga, Gilda Aiello, Maria Silvia Musco et al.",
+      "authors": "Qingling Wang, Congcong Ye, Yu Ming et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046704?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047692?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Food gels in oral processing: Structural evolution, dynamic perception, and multimodal characterisation",
+      "abstract": "",
+      "authors": "Xinyi Lu, Jianshe Chen, Jing Xu et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008010?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "How novel food technologies will define food ingredients and food products in 2036: A commentary from the future foods workshop",
+      "abstract": "",
+      "authors": "Lutz Grossmann",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008022?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Precision design of yeast-derived savory flavor systems",
+      "abstract": "",
+      "authors": "B. Almeida, É. Pisco, M. Oliveira et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008009?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -92,32 +122,22 @@
       "screen": "left"
     },
     {
-      "title": "Microenvironment engineering of postharvest biocontrol agents: From passive delivery to colonization niche design",
+      "title": "Diet-food ratings in anonymous online reviews differ across user experience patterns: a text-based latent class analysis",
       "abstract": "",
-      "authors": "Hanci Zhao, Yi Hu, Rui Gong et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007831?dgcid=rss_sd_all",
+      "authors": "Yuki Nishida, Takahiro Arai, Yosuke Yamada",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003745?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Food- and beverage-based solvents for green extraction: bridging tradition, innovation, and circular food systems",
+      "title": "Behavioural responses to sustainability information in QR-based digital menus: A longitudinal field study",
       "abstract": "",
-      "authors": "Maurício Masaru de-Souza-Ribeiro, Filipe H.B. Sosa, Andrea del Pilar Sánchez-Camargo et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007843?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Linking structure and function in encapsulation systems during in vitro digestion",
-      "abstract": "",
-      "authors": "Thiécla Katiane Osvaldt Rosales, Marluci Palazzolli da Silva Padilha, Carmen S. Favaro-Trindade et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007892?dgcid=rss_sd_all",
+      "authors": "Lourdes Bujalance-López, Pilar Talón-Ballestero, Valeria Faralla et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003733?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -138,26 +158,6 @@
       "published": "Apr 2027",
       "feedName": "Food Quality & Preference",
       "url": "https://www.sciencedirect.com/science/article/pii/S095032932600371X?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Product attributes and psychographic differences in consumer choice of plant-based yogurt: Evidence from a discrete choice experiment",
-      "abstract": "",
-      "authors": "Nai-Hua Chen",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003605?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "The impact of nutrition claims on purchase intention for hedonic foods",
-      "abstract": "",
-      "authors": "Deng Chen, Yan Wang",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003691?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -202,6 +202,16 @@
       "screen": "left"
     },
     {
+      "title": "β-Carotene content of sorghum (Sorghum bicolor var. Gampela) cookies enriched with moringa (Moringa oleifera Lam.) and spirulina (Spirulina platensis) during storage",
+      "abstract": "Vitamin A deficiency is a public health problem in Burkina Faso. However, information on the stability of provitamin A carotenoids in locally developed cereal products is limited. The aim of this study was to evaluate the β-carotene contents of three formulations of cookie made with Sorghum bicolor var. Gampela and enriched with 10% moringa leaf powder or 4% spirulina and monitor its evolution during storage. Cookies were packaged in Low Density Poly-Ethylene plastic packaging 90 µm thick and in aluminum film plastic packaging 60 µm thick and stored for 3 months at approximately 28 °C, protected from light. β-Carotene was quantified by High-Performance Liquid Chromatography. Moringa-enriched cookies had the highest β-carotene contents (2,471.22 to 2,945.14 µg/100 g), followed by spirulina-enriched cookies (1,003.07 to 1,196.77 µg/100 g) and control cookies (346.41–428.51 µg/100 g). No statistically significant differences in β-carotene content were detected during the storage times in either packaging type (p > 0.05). These results show that moringa and spirulina enrichment increased β-carotene content of sorghum cookies. The estimated amounts of control cookies required to provide the daily vitamin A requirements were 936.61 g/day for a 3-year-old child and 1,053.69 g/day for a 5-year-old child with marginal vitamin A status. For the spirulina and moringa-enriched cookies, the required amounts were 338.38 and 136.09 g/day, respectively, for a 3-year-old child, and 380.68 and 153.10 g/day, respectively, for a 5-year-old child. The results highlight the high β-carotene conte…",
+      "authors": "Mahamadé Goubgou, Alphonsine Ramdé-Tiendrebeogo, Dénise Kaboré et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2019660",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Mass transfer characteristics of jamun (Syzygium cumini) slices during convective drying at low air velocity: a dincer–dost analytical approach",
       "abstract": "Convective drying of Jamun (Syzygium cumini) slices has been described with empirical thin-layer models and a simplified Fickian diffusivity, yet it has not been quantified whether internal or external resistance limits moisture removal at the low air velocities typical of laboratory tray dryers. Dincer–Dost analytical model has been applied to drying data for single-layer Jamun slices (100 g; initial moisture 83.68% wet basis) dried in a hot-air tray dryer at 50, 60, 70 °C and 80 °C and 0.5 m/s, with mass recorded every 10 min until equilibrium. Dimensionless moisture ratios were fitted by nonlinear regression to obtain the drying coefficient and lag factor, from which the Biot number, effective moisture diffusivity and external mass-transfer coefficient were calculated; Arrhenius plots gave the activation energies. The model reproduced the data satisfactorily (R2 = 0.92–0.98). Lag factors of 1.10–1.17 corresponded to Biot numbers of 0.82–2.27, showing that internal diffusion and external convection both limit moisture transfer at 0.5 m/s. Between 50°C and 80°C, effective diffusivity rose from 9.7 × 10−11 to 4.4 × 10−10 m2/s and the mass-transfer coefficient from 1.4 × 10−7 to 3.8 × 10−7 m/s, with activation energies of 45.96 and 32.03 kJ/mol, respectively. The Biot-number range overlaps with that previously reported for 1–1.5 m/s, so internal and external resistances are comparable over the air velocities examined; the lower velocity mainly produced a less regular response to temperature, with the Biot number peaking at 70°C. Together with the earlier 1–1.5 m/s results, t…",
       "authors": "Simit Prajapati, Mitesh Shah, Shivamurti Srivastava et al.",
@@ -218,16 +228,6 @@
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
       "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2020412",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Hierarchical and anisotropic structure engineering and sensory quality attributes of high-moisture meat analogues: a comprehensive review",
-      "abstract": "High-moisture meat analogues have emerged as promising alternatives to conventional meat. However, reproducing the hierarchical, anisotropic structure and associated quality attributes of animal meat remains a major scientific and technological challenge. Considering these challenges, the current review provides a comprehensive assessment of the relationships among molecular interactions, hierarchical structure formation, and sensory quality engineering of high-moisture meat analogues. At the molecular level, protein-protein, protein-water, protein-starch, and protein-lipid interactions govern protein organization and network development. These molecular transformations progressively develop micro-, meso-, and macro-scale architectures, with flow-induced alignment and cooling contributing to the formation and stabilization of anisotropic fibrous structures. Although High-moisture extrusion is the principal structuring route for high-moisture meat analogues, other emerging technologies such as shear-cell processing, spinning, directional freezing, electrospinning, and 3D printing are also considered. The review further examines the impact of formulation components, including proteins, starches, lipids, hydrocolloids, fibres, and enzymes, together with processing variables such as moisture, temperature, shear, screw speed, and die geometry. These components and processing variables modulate structural development and consequently influence key sensory quality attributes such as texture, juiciness, flavour, and appearance. In the future, this study supports rational formulatio…",
-      "authors": "Sandip Sanjay Gite, Bharath Nagaraju, Moumita Karmakar et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1985229",
       "image": "",
       "screen": "left"
     },
@@ -292,6 +292,26 @@
       "screen": "left"
     },
     {
+      "title": "Physicochemical and flavoromics profiles of different hot-boned beef cuts for Cantonese-style hotpot",
+      "abstract": "",
+      "authors": "Haojie Yu, Xiaoran Wang, Bo Zou et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01307-3",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01307-3/MediaObjects/41538_2026_1307_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
+      "abstract": "",
+      "authors": "Xiangwei Li, Haoran Zhang, Yaqian Xu et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01289-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01289-2/MediaObjects/41538_2026_1289_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Neuroprotection by cinnamon extends beyond its volatile constituents",
       "abstract": "",
       "authors": "Gyo-Ha Hwang, Jae-Ho Min, In-Seo Lee et al.",
@@ -299,26 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01364-8",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01364-8/MediaObjects/41538_2026_1364_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Green tea polyphenol EGCG alleviates intestinal infection by inhibiting glucuronidase mediated glucuronic acid metabolism",
-      "abstract": "",
-      "authors": "Yuheng Guo, Lin Luo, Mengyue Cheng et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01291-8",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01291-8/MediaObjects/41538_2026_1291_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Overall oxidizability assessment of vegetable oils only based on the kinetics of change in peroxide value",
-      "abstract": "",
-      "authors": "Zahra Hoseinipoya, Negin Rahimzadeh, Reza Farhoosh",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01253-0",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01253-0/MediaObjects/41538_2026_1253_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,6 +362,26 @@
       "screen": "left"
     },
     {
+      "title": "Navigating the path to autonomy: What it really takes to build an air-free laboratory for autonomous discovery",
+      "abstract": "The promise of autonomous discovery sounds simple enough: Robots run experiments, algorithms help choose what to test next, and scientists can drive discovery faster than they could by hand alone. But when researchers at the U.S. Department of Energy's (DOE) Argonne National Laboratory set out to build an air-free autonomous laboratory for battery chemistry, they found that making autonomy work in practice required far more than installing robots and training models.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-path-autonomy-air-free-laboratory.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/navigating-the-path-to.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "No more mixing by hand: Standard solution puts 14 amino acids in one bottle",
+      "abstract": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a new standard solution containing a mixture of 14 amino acids, key markers of nutrition and metabolism, in phosphate-buffered saline (PBS) and has begun supplying it in earnest. The results were published in Journal of Chromatography A.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-standard-solution-amino-acids-bottle.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/no-more-mixing-by-hand.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Genetic 'spot the difference' approach reveals the sugars that shape health and disease",
       "abstract": "Scientists have developed a new way to identify and image complex sugars in cells and tissues, using genetically altered cells to reveal the molecular signals associated with specific sugar structures. The approach offers a powerful new way to investigate glycosaminoglycans (GAGs): long sugar chains that help cells communicate with their surroundings and play essential roles in development, tissue function and disease.",
       "authors": "",
@@ -379,26 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-abrasion-atmosphere-disperses-particles-assumed.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/tire-abrasion-the-atmo.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Mapping hidden lipids in tuberculosis bacteria",
-      "abstract": "A new approach to analyzing fat molecules on the surface of the tuberculosis bacterium has revealed far more unexplored molecules than scientists previously recognized, even after more than 100 years of research. The study, published in Nature Microbiology, was led by Yashodhan Nair, MBChB, MSc, and D. Branch Moody, MD, of the Division of Rheumatology, Inflammation and Immunity at Mass General Brigham. It was motivated by Nair's experiences working in the tuberculosis wards of South Africa. In this interview, Nair describes his work.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-hidden-lipids-tuberculosis-bacteria.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/mapping-hidden-lipids.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Light-based test can detect pesticides in food and water in 15 minutes",
-      "abstract": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to create an innovative testing method for neonicotinoids, common pesticides that jeopardize the health of humans and wildlife. In a single test that took less than 15 minutes, they used ultraviolet light to detect multiple types of neonicotinoids in drinking water, tea, vegetables, fruits and honey.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/pesticides.jpg",
       "screen": "right"
     },
     {
@@ -452,6 +452,16 @@
       "screen": "right"
     },
     {
+      "title": "The secret to a longer life may involve less protein, not fewer calories",
+      "abstract": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+      "image": "https://www.sciencedaily.com/images/1920/woman-holding-birthday-cake-for-100-year-old.webp",
+      "screen": "right"
+    },
+    {
       "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
       "abstract": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
       "authors": "",
@@ -472,92 +482,82 @@
       "screen": "right"
     },
     {
-      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-      "abstract": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-      "image": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Reward alignment and participation incentives in digital decision support for agri-food supply chains",
-      "abstract": "IntroductionCooperation can raise the returns available to an agri-food supply chain while leaving individual participants with incentives to withhold their contribution. Digital decision support adds a consequential design choice: how much weight should its recommendations place on collective performance relative to private returns?MethodsWe examine this question using a private-incentive benchmark, a Bayesian model of partner reliability and relational continuation, a separate model of quality investment and partner allocation, and repeated cooperation experiments with independent Q-learning. The analysis distinguishes the rewards supplied to learning agents from the economic payoffs received by farmers and processors.ResultsAt an intermediate reward weight, the farmer cooperates in 99.9% of evaluation periods while the processors defect. System payoff rises from approximately 4 to 10, yet the farmer’s payoff falls from approximately 2 to zero. The two strongest alignment regimes produce full joint cooperation in all 50 baseline runs per regime, and every participant earns more than under all defection. Current private gains from unilateral defection nevertheless remain, making implementation depend on contractual incentives or credible consequences for the future relationship. Greater attention to future rewards supports cooperation in some reward regimes but leaves the asymmetric intermediate regime intact. In the quality model, technological capability raises quality for a given revenue share, while partner concentration depends on the farmer’s relative net returns and…",
-      "authors": "Yuan Li, Bingna Yan, Niwei Ma et al.",
+      "title": "Effects of the nutraceutical Gelty max on redox status and mitochondrial bioenergetics in alveolar macrophages under oxidative stress",
+      "abstract": "IntroductionChronic respiratory diseases, particularly chronic obstructive pulmonary disease (COPD), are associated with persistent oxidative stress and alterations in cellular and mitochondrial homeostasis. Alveolar macrophages play a central role in pulmonary homeostasis and may be particularly vulnerable to redox imbalance. Nutraceuticals containing bioactive compounds may represent potential modulators of redox and metabolic responses to oxidative stress. This study evaluated the effects of the coffee mucilage-derived nutraceutical Gelty max on oxidative stress, cell viability, and mitochondrial bioenergetics in alveolar macrophages exposed to glucose oxidase (GOX)-induced oxidative stress.Materials and methodsMurine alveolar macrophages (MH-S) were exposed to GOX to establish an in vitro model of oxidative stress. A concentration of 4 mU/mL GOX was selected based on its ability to increase H2O2 production while maintaining the predefined viability criterion. Gelty max was evaluated for cellular tolerance, and a concentration of 0.5% was selected for subsequent experiments. Co-treatment and preventive treatment models were evaluated. Outcomes included MTT assay, H2O2 production measured using Amplex Red, apoptosis and necrosis assessed by flow cytometry, mitochondrial respiration measured using Seahorse XF, and energetic phenotype based on oxygen consumption rate (OCR) and extracellular acidification rate (ECAR).ResultsGOX markedly increased H2O2 production compared with control cells (p < 0.001). Although the MTT signal was maintained under GOX exposure, flow cytometry…",
+      "authors": "Ferney Maldonado-Reatiga, Jose L. Padilla-Agudelo, Sandra M. Sanabria et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2010143",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2013067",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "The Veggie Meter as a screening device for individuals at risk for vitamin A deficiency, age-related macular degeneration, and diabetic retinopathy in Nepal",
-      "abstract": "BackgroundAge-related macular degeneration (AMD), diabetic retinopathy (DR), and nutritional deficiencies such as vitamin A deficiency (VAD), are important causes of visual impairment in Nepal. Dietary carotenoids play a vital role in maintaining ocular health, but assessing carotenoid status remains challenging in resource-limited settings. The Veggie Meter offers a rapid, non-invasive approach to measuring skin carotenoid levels, although its applicability in Nepal remains unexplored. Therefore, we investigated the potential of the Veggie Meter as a rapid nutritional screening tool for VAD, AMD, and DR.MethodologyWe conducted a cross-sectional study at a tertiary eye hospital and a general hospital in Nepal. Study groups included pregnant women (at high risk for vitamin A deficiency), adults ≥60 years with and without AMD, and individuals with and without DR. A sample of 160 participants per group was targeted. Skin carotenoids were measured using the Veggie Meter (Longevity Link Corp., Salt Lake City, UT), and plasma retinol and carotenoids were quantified with HPLC. A skin carotenoid score < 150 was classified as nutritionally compromised, while VAD was defined according to WHO criteria.ResultsA total of 800 participants were enrolled (i.e., 160 per group). Low skin carotenoid scores ( < 150 score) were observed in 10.5% of participants, while 12.4% had borderline scores (150–200 scores). The prevalence of low skin carotenoid levels was 11.9% in both DR and non-DR groups, 8.1% in AMD, 17.5% in non-AMD controls, and 3.1% in pregnant women. Vitamin A deficiency (plasma re…",
-      "authors": "Raba Thapa, Ganesh Dangal, Emmanuel K. Addo et al.",
+      "title": "Correction: Multi-omics profiling of microbial ecology and non-volatile compounds across fermentation stages of spontaneous litchi (Litchi chinensis Sonn.) fermented vinegar-like beverage",
+      "abstract": "",
+      "authors": "Ting Wang, Honglian Liang, Yanglin Wu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2002408",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2052780",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Improved health-related quality of life, tolerance, and acceptability in adult bolus tube feeding using a ready-to-use squeezable pouch: a single arm study",
-      "abstract": "Background/objectivesUse of bolus tube (BT) enteral feeding is increasing, yet current methods can be messy, time consuming and burdensome. There is a need for simpler ways to provide BT feeds. This multi-centre, single arm, intervention study evaluated a new multi-nutrient BT feed, in a unique, small volume, squeezable pouch.MethodsFollowing a 7-day baseline period, adult BT-feeding patients [n = 25; mean age 60 (SD 13) years; mean body mass index 24.5 kg/m2 (SD 3.8); head and neck cancer 76%, cerebrovascular accident 8%, oesophageal disorder 8%, immune condition 4% and severe burns 4%] received ≥250 mL/day (≥1 pouch/day) of the new BT feed and pouch (1.6 kcal/mL, 8 g protein/100 mL; Nutrison Bolus Energy HP, Nutricia Ltd., United Kingdom) for 28 days. Health-related quality of life [HRQoL; Functional Assessment of Cancer Therapy-Enteral Feeding (FACT-EF)], feeding time, compliance, acceptability and gastrointestinal (GI) tolerance were evaluated.ResultsCompared to baseline BT feeding methods (80% syringe; 16% gravity; 4% pump), after switching to the BT feed and pouch, HRQoL scores increased by 13% from baseline (p < 0.001), corresponding to a moderate to large within-group effect size (Cohen’s d = 0.898), with improvements driven by changes in independence, activity and hygiene. Exploratory analysis showed greater improvements in those with low baseline HRQoL scores, although this may reflect regression to the mean. The time required to BT feed decreased by 14 min (SD26, p = 0.02), and acceptability of the BT feeding pouch was higher [fewer spillages, ease of transport, …",
-      "authors": "Isabel Evans, Corbin Griffen, Nicky Wyer et al.",
+      "title": "Structural characterization and the inference of precursor substances of blackened jujube peel melanoidins with different molecular weights",
+      "abstract": "IntroductionThis study investigated the molecular structures, properties (thermal properties and wetting properties), and potential reaction precursors of melanoidins.MethodsMelanoidins were extracted and purified from black jujube peel, a food-processing by-product, and separated by dialysis into three different molecular-weight fractions.ResultsThe results showed that the melanoidins with different molecular weights had similar functional group structures. The properties (thermal properties and wetting properties) and inferred precursor substances of the three types of melanoidins were different. X-ray diffraction (XRD) analysis revealed their predominantly amorphous nature. However, MW-H exhibited a larger particle size of 1015.7 ± 26.8006 nm and a more complex structure, and the formation of high-molecular-weight melanoidins (MW-H) might be attributed to extensive Maillard reactions occurring between glucose and a complex mixture of amino acids derived from proteins, resulting in highly condensed and heterogeneous macromolecular structures.DiscussionHowever, these precursor-related assignments were indirect inferences based on pyrolysis–gas chromatography–mass spectrometry (Py-GC-MS) pyrolysis-derived fragments. It should also be noted that dialysis provides nominal molecular-weight fractions rather than strict absolute molecular-weight fractionation. Overall, this study described methods for the extraction, separation, purification, and fractionation of melanoidins, revealed the chemical composition, structural characteristics and properties (thermal properties and wet…",
+      "authors": "Lei Deng, Xin Sun, Yuxiao Wang et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2014070",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2041139",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Increased energy intake without increased appetite when eating with a friend: a secondary analysis of a standardized three-day crossover feeding experiment",
-      "abstract": "BackgroundEating with familiar others increases energy intake, and the increase is not compensated for at subsequent meals.ObjectiveTo compare energy intake, appetite, food liking, mood and meal duration between eating with a friend and eating alone, and, exploratorily, self-reported physical activity.MethodsWe re-analyzed a UK Data Service dataset in which 26 women in 13 friend dyads ate all meals with a friend or alone during two counterbalanced 3-day phases separated by a 14-day washout; identical foods were served in both conditions (468 meals). Linear mixed-effects models with a participant-level random intercept were the primary analysis; dyad-level models were sensitivity analyses. Sixteen indicators were also decomposed into 288 similarity networks and analyzed by consensus analysis and quadratic assignment procedure (QAP) tests, with false-discovery-rate correction and encoding checks.ResultsEnergy intake was higher with a friend than alone (+54 kcal per meal, 95% CI 21 to 88; +162 kcal/day, 62 to 263, +7.2%; p = 0.003, dz. = 0.65), and largest at dinner (+88 kcal, 37 to 140), though the interaction was not significant. Mealtime positive mood (+24.8 mm, 20.2 to 29.5) and meal duration (+566 s, 448 to 683) were higher with a friend, whereas pre-meal appetite did not differ (p = 0.78) and food liking differed only marginally (+2.0 mm, p = 0.10). Post-meal appetite was lower after social meals (−2.0 mm, −3.8 to −0.3). Light, moderate and vigorous activity did not differ (all p ≥ 0.27). Of 1,080 QAP tests, 100 reached p < 0.05 against 54 expected, none survived false-d…",
-      "authors": "Qiaohui (Ranrui) Wu, Linjian Wu, Yihan Zhang et al.",
+      "title": "Human milk composition across ethnicities: a systematic review",
+      "abstract": "IntroductionHuman milk is the best nutrient source for infants. However, its composition is complex, and varies according to maternal and infant factors. Clarifying this variability is contributing to understanding its health benefits and guiding personalized breastfeeding and dietary advice. Ethnicity is of special interest as it captures shared genetic, environmental, dietary, and cultural factors that together shape human milk composition. This review summarizes the available evidence on how maternal ethnicity influences human milk composition.MethodsPubMed and Scopus were systematically searched, resulting in 13,644 initial articles published between 1970 and 2022. Two reviewers independently screened articles for eligibility and performed a risk of bias assessment based on 10 pre-defined criteria. Articles were eligible if they included: apparently healthy mothers and healthy term infants; outcome estimates with statistical testing; and for multi-country comparisons, used the same milk sampling protocol at all study sites.ResultsThirty-three articles were included on 5,247 participants, all studies had a cross-sectional design. Fatty acids were studied most (55% of all comparisons), followed by human milk oligosaccharides (HMOs, 15%), with fatty acids showing the highest proportion of significant ethnic differences (58% of all reported comparisons). Compared to other ethnicities, milk of Chinese mothers was higher in Alpha-linolenic acid, Arachidonic acid, and Linoleic acid but lower in myristic acid, while milk of Japanese mothers was higher in Docosahexaenoic acid an…",
+      "authors": "Inga Petersohn, Cindy van Heumen, Lieke L. E. Kennes et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1762321",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1840726",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4224: Does Antidepressant Treatment Shape the Circulating Short-Chain Fatty Acid Response to Probiotics? Secondary Results of PRO-DEMET RCT",
-      "abstract": "Probiotics may influence depression partly through short-chain fatty acids (SCFAs), but whether they alter circulating SCFAs in patients with depression, and whether this depends on antidepressant treatment, is unknown. In this secondary analysis of the PRO-DEMET randomised placebo-controlled trial, adults with depression received Lactobacillus helveticus R0052 and Bifidobacterium longum R0175 or placebo for 60 days. Circulating total SCFAs (bSCFAs; n = 94) and serum propionic acid (PA; n = 96) were measured at baseline and day 60 and related to antidepressant use and changes in psychometric scores. Over 60 days, bSCFAs increased in both groups (median +33.0% with probiotic, +19.4% with placebo) without a between-group difference, and PA decreased slightly in both groups. In the probiotic group, antidepressant users had lower baseline bSCFAs and a larger rise than non-users (median +49.4% vs. +14.2%, p = 0.011), particularly with antidepressants other than selective serotonin reuptake inhibitors; however, the treatment-by-antidepressant interaction was borderline (p = 0.048&ndash;0.062) and disappeared after adjustment for baseline levels. In this arm, larger increases in bSCFAs were accompanied by greater reductions in self-reported depressive symptoms. Whether antidepressant treatment modifies the circulating SCFA response to the probiotic therefore remains a hypothesis-generating question that requires testing in trials stratified by antidepressant use and class.",
-      "authors": "Mateusz Kapela, Joanna Grzelczyk, Karolina Czarnecka-Chrebelska et al.",
+      "title": "Nutrients, Vol. 18, Pages 4241: First-Trimester Urinary Iodine-to-Creatinine Ratio and Maternal Thyroid Status in Relation to Infant Developmental Screening at 2 Months",
+      "abstract": "Background/Objectives: We examined the association between first-trimester urinary iodine-to-creatinine ratio (UIC/Cr) and infant developmental screening outcomes, with ancillary analyses of pregnancy outcomes. Methods: This retrospective analysis included 1693 mother&ndash;infant pairs from the Beijing Birth Cohort. Primary logistic regression models were adjusted for maternal age, prepregnancy body mass index, gravidity, parity, education, and gestational age at delivery; pregnancy-outcome models included the first four covariates. The 2-month Ages and Stages Questionnaires, Third Edition (ASQ-3), was used for early developmental screening, not diagnosis. Abnormal screening results combined monitoring-zone and below-cutoff scores. Holm correction was applied separately to families of overall tests and individual contrasts. Sensitivity analyses included Firth regression, continuous log2(UIC/Cr), models omitting gestational age at delivery, and outcomes restricted to below-cutoff scores. Results: Overall quintile tests were nonsignificant for all five ASQ-3 domains (nominal p &ge; 0.070; Holm-adjusted p &ge; 0.352). For gross motor screening, the overall nominal p value was 0.120 and the Holm-adjusted p value was 0.479. Neither Q2 nor Q5 differed significantly from Q4 after correction (Holm-adjusted p = 0.498 and 0.489). Firth and continuous-exposure models did not support a robust gross motor association. Only one infant had a below-cutoff gross motor score, precluding reliable multivariable estimation. In ancillary analyses, Q1 had nominally higher odds of prelabor ruptur…",
+      "authors": "Xincong Shi, Weiyan Dong, Xianxian Yuan et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4224",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04224/article_deploy/html/images/nutrients-18-04224-ag-550.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4225: Food Knowledge, Mediterranean Diet Adherence and Food Consumption by Degree of Processing in Children, Adolescents and Adults: Evidence from the ICARO Study",
-      "abstract": "Background: Food knowledge (FK) is a key factor of diet quality, influencing adherence to dietary patterns and potentially the consumption of ultra-processed foods (UPFs). This study evaluated the association between FK, Mediterranean diet (MD) adherence, UPFs consumption, and self-perceived adherence in children, adolescents, and adults in Southern Italy. Methods: Data were drawn from the web-based ICARO Study (2023&ndash;2025). FK and self-perceived MD adherence were assessed via the validated I-FKQ questionnaire (score range: 0&ndash;30). Dietary intake and MD adherence were evaluated using age-appropriate FFQs (NFFQ/NFFQ-Kids) and the KIDMED (children/adolescents) or MEDAS (adults) scores. Participants were stratified by age group and age-specific median FK score. Results: Mean FK scores were 23.6 &plusmn; 4.8, 17.3 &plusmn; 4.5, 23.0 &plusmn; 4.3 for children, adolescents, and adults, respectively. Higher FK was associated with lower consumption of UPFs in children (22.8 vs. 31.6%EI, p = 0.01), and adolescents (20.7 vs. 29.7%EI, p &lt; 0.001), and with higher MPFs in adolescents (35.9 vs. 30.4%EI, p = 0.01). In adults, MEDAS scores were higher in the lower-FK group (5.42 vs. 4.27, p = 0.03). Raw exact agreement between self-perceived and objectively assessed MD adherence was 57.1% in children (Cohen&rsquo;s &kappa; = 0.14), 56.0% in adolescents (&kappa; = 0.20), and 21.1% in adults (&kappa; = 0.01). In adolescents, higher FK was associated with higher adherence to MD recommendations (nuts, ultra-processed fish and olive oil). Conclusions: Knowledge alone may not be suf…",
-      "authors": "Marika Dello Russo, Annarita Formisano, Pasquale Marena et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4225",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4241",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4223: Socioeconomic Inequalities in Mediterranean Diet Adherence Among Adolescents (Aged 11–15 Years) in Disadvantaged Areas of Central Catalonia: A Cross-Sectional Study of the ePro-Schools Project",
-      "abstract": "Background/Objectives: Adolescence is a key period for consolidating healthy dietary habits. To analyse Mediterranean Diet (MD) adherence and its association with socioeconomic factors and health behaviours among Catalonian adolescents in disadvantaged areas, a cross-sectional study was conducted using baseline ePro-Schools project data. Methods: The sample included 325 students (11&ndash;15 years) from vulnerable territories. Data were collected via self-administered questionnaires in secondary education centres. The dependent variable was the MD adherence score according to an adapted 13-item MD Adherence Screener (MEDAS) questionnaire, which has not undergone formal construct validation in adolescents. Independent variables included socioeconomic factors and health behaviours. Multivariable linear regression analysis was conducted on complete cases (n = 300), including interaction terms to assess sex differences. Results: Overall, 89.2% of the participants scored below the selected cutoff threshold of 9 points on the adapted 13-item MEDAS. Lower diet quality was significantly associated with inadequate water intake (&beta; = &minus;0.43; p = 0.03) across the entire sample, while rural residence showed a possible positive association with MEDAS scores (&beta; = 0.36; p = 0.08). Interaction terms revealed significant sex asymmetries with unknown parental education (&beta; = 1.10; p = 0.03): while boys unaware of their parents&rsquo; educational level obtained the lowest adherence scores (6.07), girls achieved the highest scores (7.10). Conclusions: Although the adapted 13-…",
-      "authors": "Eugeni Mas-Clavel, Ester Colillas-Malet, Marina Moreno-Martínez et al.",
+      "title": "Nutrients, Vol. 18, Pages 4240: Maternal Erythrocyte Fatty Acid Profiles in Pregnancy and Emotional and Behavioral Problems in Children at Age 5 Years",
+      "abstract": "Background/Objectives: Maternal fatty acid status may influence offspring neurodevelopment, but prospective biomarker evidence remains limited. We examined associations between maternal erythrocyte fatty acid profiles during pregnancy and offspring emotional and behavioral problems at age five. Methods: This prospective analysis included 420 mother&ndash;child pairs from the Yuexiu Birth Cohort. Maternal erythrocyte fatty acids were measured in pregnancy. Parents completed the Chinese version of the Strengths and Difficulties Questionnaire (SDQ) through structured interviews when their children were aged 5 years. Borderline and abnormal categories were combined and compared with the normal category. Multivariable generalized linear models evaluated individual fatty acids, ratios, and patterns identified by principal component analysis. Results: Compared with low groups, high stearic acid and arachidic acid groups had greater risk of hyperactivity/inattention (ORs [95% CIs]: 2.22 [1.09&ndash;4.53] and 3.21 [1.54&ndash;6.72], respectively). High docosapentaenoic acid (DPA) was associated with lower risk of hyperactivity/inattention (0.54 [0.30&ndash;0.96]), and high &alpha;-linolenic acid (ALA) with lower risk of low prosocial behavior (0.40 [0.20&ndash;0.76]). Selected n-6 polyunsaturated fatty acids (PUFAs) were positively associated with problems across several domains. A high n-6/n-3 ratio was associated with emotional symptoms, whereas a high linoleic acid/&alpha;-linolenic acid ratio was associated with hyperactivity/inattention and low prosocial behavior. A pattern cha…",
+      "authors": "Huixian Xie, Weixiao Liu, Weiyin Zhuang et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4223",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4240",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04240/article_deploy/nutrients-18-04240-ag.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4239: A Multilayer-Validated Retrieval-Augmented Large Language Model Framework for Personalized Meal Recommendations in Type 2 Diabetes",
+      "abstract": "Background/Objectives: Personalized nutrition in adults with type 2 diabetes mellitus (T2DM) must consider glucose dynamics and comorbidities. Large language models (LLMs) may recommend meals without clinical grounding or explicit safety controls. This study developed and evaluated a retrieval-augmented LLM framework integrating glucose forecasting, clinical evidence retrieval, deterministic safety checks, and postprandial simulation. Methods: The Type 2 Diabetes Meal Recommendation Integrated Framework (T2D-MealRecIF) used demographics, clinical characteristics, current glucose, 30-, 60-, and 90-min forecasts, meal type, and activity to generate meals. Condition-aware retrieval selected clinical and nutritional guidance using comorbidities and predicted glucose trends. A deterministic Safety Layer screened candidates against glucose-aware carbohydrate limits, condition-specific rules, and food allergies. When all candidates failed, meals were regenerated under unchanged rules. Postprandial simulation compared approved meals. In 36 ShanghaiT2DM cases, GPT-5.6 Sol and Llama 4 Maverick were evaluated with and without T2D-MealRecIF (144 recommendations). Two blinded clinical nutrition experts independently rated clinical safety; glycemic, comorbidity, and nutritional appropriateness; clinical rationale quality; and practical and cultural feasibility on a five-point scale. Results: T2D-MealRecIF improved expert-rated glycemic appropriateness (+0.778; 95% CI [+0.556, +1.021]) and comorbidity appropriateness (+0.611; 95% CI [+0.389, +0.833]). Pooled effects (padj &lt; 0.001) and …",
+      "authors": "Rawan Alredaini, Maysoon Abulkhair, Hind Almisbahi et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4239",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4222: Intratumoral Bacteria and Microbial Metabolites in Hepatocellular Carcinoma",
-      "abstract": "Background: In hepatocellular carcinoma (HCC), dietary substrates may alter exposure to metabolites produced by intestinal or intratumoral bacteria. Underlying cirrhosis, alcohol exposure, and nutritional status can modify these relationships. Scope: This narrative review examines links between diet, microbial metabolism, and HCC, classifying evidence as observational detection or association, mechanistic perturbation in models, or human intervention. Evidence: Culture and spatial assays support the presence of bacterial material and, in selected specimens, viable bacteria. Taxonomic profiles and clinical associations vary across cohorts. Animal experiments link dietary fructose, fermentable fiber, bile acid metabolism, and tryptophan-derived metabolites to liver or tumor responses under defined conditions. Selected bacterial metabolites modulate treatment response in models, whereas the available human intervention studies supply preliminary or uninterpretable efficacy estimates. Conclusions: Paired measurements of intake and circulating and intratumoral metabolites, alongside assessment of cirrhosis severity and nutritional status, are needed to test diet&ndash;metabolite pathways. Guideline-based nutritional care remains the clinical foundation. Pharmacologic nicotinic acid carries a risk of liver injury and should not be inferred to mimic bacterial production.",
-      "authors": "Jun Wu, Zhenxiao Wang, Qiao Li et al.",
+      "title": "Nutrients, Vol. 18, Pages 4238: PRE-BASQUE: Novel Sex-Specific Body Fat Percentage Predictive Equations and Derived Cut-Offs for Clinical Adiposity Stratification in Basque Adults",
+      "abstract": "Background/Objectives: Body mass index (BMI) has limitations in adiposity assessment, while the clinical application of body fat percentage (%BF) is limited by measurement constraints and the variable performance of existing predictive equations across populations. This study aimed to develop and validate sex-specific %BF predictive equations and derive age- and sex-specific %BF cut-offs in a Basque adult clinical cohort. Methods: This retrospective cross-sectional study included 636 adults assessed using bioelectrical impedance analysis (BIA; InBody 230). Participants were temporally allocated to development (n = 426) and validation (n = 210) groups. Five previously published equations were evaluated and two novel sex-specific models incorporating age and BMI, with or without waist-to-hip ratio, were developed. Predictive performance was assessed using correlation, paired-samples t-tests, Bland&ndash;Altman analysis, standard error of the estimate (SEE), obesity classification accuracy and linearly weighted Cohen&rsquo;s kappa. Age- and sex-specific %BF cut-offs were derived from World Health Organization (WHO) BMI categories. Results: Both PRE-BASQUE equations achieved lower SEE values and higher weighted kappa coefficients than all five previously published equations in the validation group in both sexes, indicating closer agreement with BIA-derived %BF. Neither model showed statistically significant mean bias, and individual-level precision was comparable or improved, particularly for %BFe2 in women. Weighted kappa coefficients indicated substantial to almost perfect ag…",
+      "authors": "Imanol Santoyo-Acosta, Melania Rosique, Jose María Aznar Oviedo et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4222",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4238",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -669,7 +669,7 @@
       "venue": "Science of the Total Environment",
       "feedName": "Lab Research",
       "citationCount": 10,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",

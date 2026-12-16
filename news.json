@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T13:46:15Z",
+  "updated": "2026-12-16T07:02:17Z",
   "items": [
+    {
+      "title": "Net-zero food systems in China are possible with moderate dietary shifts",
+      "abstract": "Food system decarbonization is often assumed to require major dietary change. However, a full supply chain analysis of China’s food system suggests that moderate dietary shifts, alongside supply-side mitigation measures and land-based carbon removal, can achieve net-zero emissions.",
+      "authors": "Lei Feng, Yi Gong, Haofeng Xu et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01478-y",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01478-y/MediaObjects/43016_2026_1478_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "A third of sub-Saharan Africa’s smallholders cultivate less than half a hectare of land",
       "abstract": "In sub-Saharan Africa, data on farm size distributions are sparse. This study compiles nearly 180,000 georeferenced records from household surveys across 16 African countries and presents machine learning-based predictions of farm size distributions for 10-km-resolution grid cells across the region.",
@@ -32,52 +42,42 @@
       "screen": "left"
     },
     {
-      "title": "Multimodal nano-analysis enables single-nanoplastic detection and chemical surface-degradation characterization in commercial bottled water",
-      "abstract": "Nanoplastics are pervasive contaminants, but their characterization in real-world samples remains challenging. This study combines hyper-concentration, fluorescence-guided nano-imaging and AFM-based infrared nanospectroscopy to characterize individual nanoplastics in bottled water, revealing substantial surface degradation that may influence their toxicity.",
-      "authors": "Clementina Vitali, Michel W. F. Nielen, Hans-Gerd Janssen et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01454-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01454-6/MediaObjects/43016_2026_1454_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Structural and in vitro fecal fermentation characteristics of debranched lentil starch-ligand complexes",
+      "title": "Visible-light-responsive TiO 2 @Fe-curcumin heterojunctions as photodynamic antibacterial fillers for active meat packaging films",
       "abstract": "",
-      "authors": "Yan Li, Xinzhong Hu, Zhen Ma",
+      "authors": "Jiarui Li, Chengli Hou, Jintao Jia et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047862?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048685?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Effect of transglutaminase-catalyzed glycosylation with konjac glucomannan on the conformational structure, digestibility and immunostimulatory potential of ovalbumin",
+      "title": "Molecular interactions governing the structure–function relationships of gluten-free instant noodles: Insights from novel bamboo rice flour formulations",
       "abstract": "",
-      "authors": "Ishfaq Ahmed, Kangli Liu, Khurshid Ahmad et al.",
+      "authors": "Rupali Koundal, Akshyendra Nath Tripathi, Ishita Nag et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048181?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048624?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Cu,Fe-doped carbon dots modified K-C 3 N 4 nanozyme in neutral conditions for colorimetric/chemiluminescence detection of tetracycline antibiotics",
+      "title": "Radio frequency explosion treatment improved the freeze-thaw stability of yam starch gel",
       "abstract": "",
-      "authors": "Jitao Li, Linqian Hou, Qiulan Li et al.",
+      "authors": "Pengfei Ye, Yuxi Zheng, Yuxi Li et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048508?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048648?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Integrating multi-stage chemical screening with sensory evaluation to pinpoint critical flavor markers for quality-oriented alignment in intelligent Feng-flavor Baijiu manufacturing",
+      "title": "Investigation of soluble and immobilized enzymatic caseinate hydrolysates: focus on peptidomic profile and bio-functional analysis",
       "abstract": "",
-      "authors": "Xin Yuan, Keyi Ling, Yiyu Chen et al.",
+      "authors": "Melissa Fanzaga, Gilda Aiello, Maria Silvia Musco et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S030881462604433X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626046704?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -122,6 +122,26 @@
       "screen": "left"
     },
     {
+      "title": "Intensity-dependent bitterness suppression in sucrose–NaCl–quinine mixtures: Static perception, temporal dynamics, and consumer liking",
+      "abstract": "",
+      "authors": "Aili Wang, Ping Yang, Xinyi Li et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003708?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Beyond aesthetics: The impact of informational and emotional communication on consumer acceptance of suboptimal food in real-world retail",
+      "abstract": "",
+      "authors": "Benedikt Jahnke, Ronja Hueppe, David Kilian",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S095032932600371X?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Product attributes and psychographic differences in consumer choice of plant-based yogurt: Evidence from a discrete choice experiment",
       "abstract": "",
       "authors": "Nai-Hua Chen",
@@ -138,26 +158,6 @@
       "published": "Apr 2027",
       "feedName": "Food Quality & Preference",
       "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003691?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Directed sorting by untrained assessors as a rapid screening method for smoke impact in wine: validation against descriptive analysis and chemical markers",
-      "abstract": "",
-      "authors": "Arran C. Rumbaugh, Annegret Cantu, Francesco Maioli et al.",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S095032932600368X?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Consumer perceptions of plant-based alternatives to yoghurt, cheese, eggs, and salmon. The effect of nutrition and ingredient information",
-      "abstract": "",
-      "authors": "Sara R. Jaeger, Glenn B.H. Andersen, Gaston Ares",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003381?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -202,12 +202,22 @@
       "screen": "left"
     },
     {
-      "title": "Coriandrum sativum L. emulsion for bacterial prevention and shelf-life extension of vaccum-packed chicken meat",
-      "abstract": "The growing interest in natural alternatives to synthetic preservatives has encouraged research into bioactive compounds from spices for food preservation. This study investigated the potential of Coriandrum sativum L. seed extracts as natural antimicrobial agents for chicken meat stored under vacuum packaging. Coriander seeds were subjected to proximate analysis, followed by ultrasound-assisted extraction using solvents of different polarities (ethanol, acetone, dichloromethane, and hexane). The extracts were evaluated for extraction yield, total polyphenol and protein contents, and chemical composition by gas chromatography–mass spectrometry (GC–MS). Toxicity was assessed using an Artemia salina bioassay, while antibacterial activity was determined by the disk diffusion method. Dichloromethane produced the highest extraction yield, whereas ethanol and acetone yielded the highest polyphenol and protein contents, respectively. Linalool, camphor, geraniol, and several fatty acids were identified in the extracts. Emulsions prepared from the ethanol, acetone, and dichloromethane extracts showed no detectable toxicity at concentrations up to 1,000 ppm, while the hexane extract emulsion exhibited low toxicity (LC50 = 968 ppm). In vitro assays showed that ethanol, acetone, and dichloromethane extracts inhibited Escherichia coli, with acetone producing the largest inhibition zone. In contrast, only the hexane extracts inhibited Listeria monocytogenes. Based on these findings, the acetone extract was incorporated into a stable emulsion and applied to vacuum-packaged chicken meat st…",
-      "authors": "Nubia Amaya-Olivas, León Hernández-Ochoa, Natalia Pérez-Carrillo et al.",
+      "title": "Mass transfer characteristics of jamun (Syzygium cumini) slices during convective drying at low air velocity: a dincer–dost analytical approach",
+      "abstract": "Convective drying of Jamun (Syzygium cumini) slices has been described with empirical thin-layer models and a simplified Fickian diffusivity, yet it has not been quantified whether internal or external resistance limits moisture removal at the low air velocities typical of laboratory tray dryers. Dincer–Dost analytical model has been applied to drying data for single-layer Jamun slices (100 g; initial moisture 83.68% wet basis) dried in a hot-air tray dryer at 50, 60, 70 °C and 80 °C and 0.5 m/s, with mass recorded every 10 min until equilibrium. Dimensionless moisture ratios were fitted by nonlinear regression to obtain the drying coefficient and lag factor, from which the Biot number, effective moisture diffusivity and external mass-transfer coefficient were calculated; Arrhenius plots gave the activation energies. The model reproduced the data satisfactorily (R2 = 0.92–0.98). Lag factors of 1.10–1.17 corresponded to Biot numbers of 0.82–2.27, showing that internal diffusion and external convection both limit moisture transfer at 0.5 m/s. Between 50°C and 80°C, effective diffusivity rose from 9.7 × 10−11 to 4.4 × 10−10 m2/s and the mass-transfer coefficient from 1.4 × 10−7 to 3.8 × 10−7 m/s, with activation energies of 45.96 and 32.03 kJ/mol, respectively. The Biot-number range overlaps with that previously reported for 1–1.5 m/s, so internal and external resistances are comparable over the air velocities examined; the lower velocity mainly produced a less regular response to temperature, with the Biot number peaking at 70°C. Together with the earlier 1–1.5 m/s results, t…",
+      "authors": "Simit Prajapati, Mitesh Shah, Shivamurti Srivastava et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2021663",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041519",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "An optimized lemongrass and oregano blend against oxidative degradation induced by bactericidal UVC-LED in refrigerated trout fillets",
+      "abstract": "IntroductionThis study investigated the potential of an oil-in-water nanoemulsion containing an optimized essential oil blend (EOB; 66% lemongrass and 34% oregano), applied at concentrations of 0.01, 0.2, and 2%, to mitigate oxidative degradation in trout (Oncorhynchus mykiss) fillets exposed to an antibactericidal UVC-LED dose (4,000 mJ/cm2) and refrigerated for 9 days.MethodsAn oil-in-water nanoemulsion containing the optimized essential oil blend (66% lemongrass and 34% oregano) was prepared using ultrasound processing and characterized in terms of droplet size distribution, zeta-potential, and morphology. Rainbow trout fillets were divided into six treatments, including untreated and UVC-LED controls, BHT (0.01%), and nanoencapsulated EOB at 0.01, 0.2, and 2%. Samples were coated with the respective formulations, vacuum-packed, exposed to UVC-LED radiation (275 nm; 4,000 mJ/cm2), and stored at 4 ± 1 °C for 9 days. Lipid oxidation (TBARS), protein oxidation (carbonyl content), instrumental color, and texture profile were evaluated throughout storage. Treatment effects were assessed using one-way ANOVA followed by Tukey's post hoc test.ResultsNanoencapsulated EOB at 0.01% and 0.2% did not affect lipid and/or protein oxidation compared with the UVC-LED control (p > 0.05), whereas 2% EOB reduced lipid and protein oxidation by approximately 70% and 17%, respectively, achieving effectiveness comparable to BHT (p < 0.05). The 0.01% EOB treatment showed the highest lightness, while 0.2%, 2%, and BHT treatments maintained values similar to the UVC-LED control. For chromatic coor…",
+      "authors": "Luiz Torres Neto, Maria Lúcia Guerra Monteiro, Amanda Cristina Corrêa Cardoso et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2020412",
       "image": "",
       "screen": "left"
     },
@@ -222,22 +232,12 @@
       "screen": "left"
     },
     {
-      "title": "Correction: Ultrasound-assisted extraction of bioactive compounds from soybean microgreens for clean-label antioxidant fortification of soybean nuggets",
-      "abstract": "",
-      "authors": "Asad Abbas, Muhammad Khurram Afzal, Tatiana Colombo Pimentel et al.",
+      "title": "Coriandrum sativum L. emulsion for bacterial prevention and shelf-life extension of vaccum-packed chicken meat",
+      "abstract": "The growing interest in natural alternatives to synthetic preservatives has encouraged research into bioactive compounds from spices for food preservation. This study investigated the potential of Coriandrum sativum L. seed extracts as natural antimicrobial agents for chicken meat stored under vacuum packaging. Coriander seeds were subjected to proximate analysis, followed by ultrasound-assisted extraction using solvents of different polarities (ethanol, acetone, dichloromethane, and hexane). The extracts were evaluated for extraction yield, total polyphenol and protein contents, and chemical composition by gas chromatography–mass spectrometry (GC–MS). Toxicity was assessed using an Artemia salina bioassay, while antibacterial activity was determined by the disk diffusion method. Dichloromethane produced the highest extraction yield, whereas ethanol and acetone yielded the highest polyphenol and protein contents, respectively. Linalool, camphor, geraniol, and several fatty acids were identified in the extracts. Emulsions prepared from the ethanol, acetone, and dichloromethane extracts showed no detectable toxicity at concentrations up to 1,000 ppm, while the hexane extract emulsion exhibited low toxicity (LC50 = 968 ppm). In vitro assays showed that ethanol, acetone, and dichloromethane extracts inhibited Escherichia coli, with acetone producing the largest inhibition zone. In contrast, only the hexane extracts inhibited Listeria monocytogenes. Based on these findings, the acetone extract was incorporated into a stable emulsion and applied to vacuum-packaged chicken meat st…",
+      "authors": "Nubia Amaya-Olivas, León Hernández-Ochoa, Natalia Pérez-Carrillo et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2085098",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Zero-waste food packaging is not zero-impact packaging: rethinking sustainability from shelf life to end of life",
-      "abstract": "Zero-waste food packaging has become a shorthand for sustainable packaging, and the ambition is well founded. Yet the target is measured at the wrong boundary. A package that leaves no waste after use may still carry a larger environmental burden than a heavier package that prevents food from spoiling, if the lighter option increases food loss. This perspective argues that biodegradability, compostability, edibility and reusability describe material or system properties and do not guarantee low impact. The environmental value of these options depends on food protection, shelf-life performance, realistic end-of-life pathways and the life-cycle burden of the whole food-packaging system. Drawing on life-cycle assessment, shelf-life modelling, composting and reuse studies, this work argues that the appropriate criterion is minimum total system impact rather than minimum packaging waste. It outlines how fit-for-purpose assessment could replace package-centric zero-waste targets and sets out a staged roadmap for the coming decade.",
-      "authors": "Murat Yanat",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041605",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2021663",
       "image": "",
       "screen": "left"
     },
@@ -282,43 +282,43 @@
       "screen": "left"
     },
     {
-      "title": "Domestic cooking generates distinct phytochemical fingerprints in olive oils while preserving the compositional advantage of extra virgin olive oil",
+      "title": "Infant-derived Bifidobacterium pseudocatenulatum restores intestinal maturation and oral antigen tolerance in suckling IUGR rat offspring",
       "abstract": "",
-      "authors": "Clara Abarca-Rivas, Francesc M. Campins-Machado, Marina Corrado et al.",
+      "authors": "Zhao Zhang, Yanchen Liu, Fanhua Kong et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01267-8",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01267-8/MediaObjects/41538_2026_1267_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01285-6",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01285-6/MediaObjects/41538_2026_1285_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Mechanisms and thermodynamics of 5 HMF removal from apple juice using hierarchical porous carbon derived from apricot kernel shell",
+      "title": "Neuroprotection by cinnamon extends beyond its volatile constituents",
       "abstract": "",
-      "authors": "Erdal Kusvuran, Bulent Zorlugenc, Feyza Kiroglu Zorlugenc et al.",
+      "authors": "Gyo-Ha Hwang, Jae-Ho Min, In-Seo Lee et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01254-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01254-z/MediaObjects/41538_2026_1254_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01364-8",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01364-8/MediaObjects/41538_2026_1364_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Near-identical SCC mec type Vc in different MRSA sequence types from epidemiologically linked imported pork",
+      "title": "Green tea polyphenol EGCG alleviates intestinal infection by inhibiting glucuronidase mediated glucuronic acid metabolism",
       "abstract": "",
-      "authors": "Hyeonwoo Cho, Beomsoon Jang, Yeona Kim et al.",
+      "authors": "Yuheng Guo, Lin Luo, Mengyue Cheng et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01313-5",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01313-5/MediaObjects/41538_2026_1313_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01291-8",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01291-8/MediaObjects/41538_2026_1291_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+      "title": "Overall oxidizability assessment of vegetable oils only based on the kinetics of change in peroxide value",
       "abstract": "",
-      "authors": "Dong-Ho Seo, Chang-Hyeon Park, Yoon-Ji Jeong et al.",
+      "authors": "Zahra Hoseinipoya, Negin Rahimzadeh, Reza Farhoosh",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01255-y",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01255-y/MediaObjects/41538_2026_1255_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01253-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01253-0/MediaObjects/41538_2026_1253_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,6 +362,36 @@
       "screen": "left"
     },
     {
+      "title": "Genetic 'spot the difference' approach reveals the sugars that shape health and disease",
+      "abstract": "Scientists have developed a new way to identify and image complex sugars in cells and tissues, using genetically altered cells to reveal the molecular signals associated with specific sugar structures. The approach offers a powerful new way to investigate glycosaminoglycans (GAGs): long sugar chains that help cells communicate with their surroundings and play essential roles in development, tissue function and disease.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-genetic-difference-approach-reveals-sugars.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/genetic-spot-the-diffe.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Tire abrasion: The atmosphere disperses more tire particles than assumed",
+      "abstract": "Driving a car is impossible without tire wear. When vehicles accelerate, brake or change lanes, tiny particles are released from the tires. This results in an estimated 10,000 tons of tire material being generated on Swiss roads each year. It is less clear where these particles end up, however. A study by Empa and Eawag, in collaboration with the company Particle Vision, now shows that the atmosphere plays a significantly larger role in the distribution of tire wear than previously assumed.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-abrasion-atmosphere-disperses-particles-assumed.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/tire-abrasion-the-atmo.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Mapping hidden lipids in tuberculosis bacteria",
+      "abstract": "A new approach to analyzing fat molecules on the surface of the tuberculosis bacterium has revealed far more unexplored molecules than scientists previously recognized, even after more than 100 years of research. The study, published in Nature Microbiology, was led by Yashodhan Nair, MBChB, MSc, and D. Branch Moody, MD, of the Division of Rheumatology, Inflammation and Immunity at Mass General Brigham. It was motivated by Nair's experiences working in the tuberculosis wards of South Africa. In this interview, Nair describes his work.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-hidden-lipids-tuberculosis-bacteria.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/mapping-hidden-lipids.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Light-based test can detect pesticides in food and water in 15 minutes",
       "abstract": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to create an innovative testing method for neonicotinoids, common pesticides that jeopardize the health of humans and wildlife. In a single test that took less than 15 minutes, they used ultraviolet light to detect multiple types of neonicotinoids in drinking water, tea, vegetables, fruits and honey.",
       "authors": "",
@@ -369,36 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/pesticides.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Signal amplification and software sharpen results for more sustainable magnetic resonance",
-      "abstract": "In hospitals, magnetic resonance imaging (MRI) reveals the inside of the body. In the laboratory, the same physical principle helps to distinguish molecules in liquids such as blood. Many of these applications require large magnets, which are costly to operate and rely on nonrenewable resources such as liquid helium.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-amplification-software-sharpen-results-sustainable.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-sustainable-approach.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
-      "abstract": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon—including unusually heavy carbon that scientists often use to track biological processes—changed over time inside the asteroids that may have brought them to Earth, a new Yale-led study finds.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/asteroids-thought-to-h.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "AI predicts how molecules break apart to identify unknown compounds",
-      "abstract": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers or environmental pollutants with greater accuracy than current methods.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/a-better-way-to-identi.jpg",
       "screen": "right"
     },
     {
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "abstract": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "image": "https://www.sciencedaily.com/images/1920/raw-meat-and-fish-salmon-beef-pork-chicken.webp",
+      "screen": "right"
+    },
+    {
       "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
       "abstract": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
       "authors": "",
@@ -472,92 +482,82 @@
       "screen": "right"
     },
     {
-      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-      "abstract": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-      "image": "https://www.sciencedaily.com/images/1920/mounjaro-ozempic-wegovy-pens.webp",
-      "screen": "right"
-    },
-    {
-      "title": "The effect of intermittent fasting on circulating levels of leptin and ghrelin in overweight/obese individuals: a systematic review",
-      "abstract": "BackgroundIntermittent fasting (IF) is increasingly used for weight management and metabolic health, but its effects on appetite-regulating hormones remain unclear. This systematic review evaluated randomized controlled trials examining the effects of IF on circulating leptin and ghrelin concentrations in adults with overweight or obesity.MethodsWeb of Science, PubMed and Scopus were searched in accordance with PRISMA 2020 guidelines.ResultsEight studies were included, all evaluating leptin, whereas only four evaluated ghrelin. Most studies reported reductions in leptin following IF, which generally mirrored continuous energy restriction and may largely reflect negative energy balance, weight loss, and reduced adiposity. In contrast, evidence for ghrelin remains markedly limited (n = 4) and highly variable, with studies reporting decreases, no significant changes, or compensatory increases depending on protocol and energy balance. Differences in fasting protocols, meal timing, intervention duration, and hormone assessment may partly explain this variability.ConclusionOverall, IF consistently reduces circulating leptin in parallel with weight loss but offers no distinct advantage over continuous energy restriction in regulating leptin or ghrelin. Evidence for ghrelin remains strictly limited and inconclusive. Further adequately powered randomized trials using standardized sampling conditions are required.Systematic Review Registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420251072065, identifier (CRD420251072065).",
-      "authors": "Martina Magyarová, Adam Wagner, Michaela Wagner et al.",
+      "title": "Reward alignment and participation incentives in digital decision support for agri-food supply chains",
+      "abstract": "IntroductionCooperation can raise the returns available to an agri-food supply chain while leaving individual participants with incentives to withhold their contribution. Digital decision support adds a consequential design choice: how much weight should its recommendations place on collective performance relative to private returns?MethodsWe examine this question using a private-incentive benchmark, a Bayesian model of partner reliability and relational continuation, a separate model of quality investment and partner allocation, and repeated cooperation experiments with independent Q-learning. The analysis distinguishes the rewards supplied to learning agents from the economic payoffs received by farmers and processors.ResultsAt an intermediate reward weight, the farmer cooperates in 99.9% of evaluation periods while the processors defect. System payoff rises from approximately 4 to 10, yet the farmer’s payoff falls from approximately 2 to zero. The two strongest alignment regimes produce full joint cooperation in all 50 baseline runs per regime, and every participant earns more than under all defection. Current private gains from unilateral defection nevertheless remain, making implementation depend on contractual incentives or credible consequences for the future relationship. Greater attention to future rewards supports cooperation in some reward regimes but leaves the asymmetric intermediate regime intact. In the quality model, technological capability raises quality for a given revenue share, while partner concentration depends on the farmer’s relative net returns and…",
+      "authors": "Yuan Li, Bingna Yan, Niwei Ma et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1988745",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2010143",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Maternal dietary inflammatory index and risk of preeclampsia: a nested case–control study",
-      "abstract": "BackgroundTo examine associations of the dietary inflammatory index (DII) before and during pregnancy with preeclampsia (PE) and its clinical subtypes, and to assess overall and persistent dietary inflammatory exposure during pregnancy.MethodsA nested case–control study was conducted within the Lanzhou Birth Cohort Study. All 280 eligible PE cases were included, and 560 controls were selected through 1:2 propensity score matching based on maternal age, pre-pregnancy BMI, and parity. Dietary intake was assessed using a semi-quantitative food frequency questionnaire during preconception, early, mid-, and late pregnancy. Period-specific DII was analyzed in quartiles and per 1-standard deviation (SD) increase using conditional logistic regression. Pregnancy-average DII and the number of periods with DII in the highest quartile were also evaluated. Sensitivity analyses additionally adjusted for gestational weight gain.ResultsHigher DII was consistently associated with increased risk of severe PE across all four periods. Compared with Q1, the adjusted odds ratios (ORs) for severe PE in Q4 were 2.07 (95% CI: 1.06–4.04) during preconception, 2.90 (1.36–6.20) in early pregnancy, 2.12 (1.06–4.22) in mid-pregnancy, and 2.22 (1.14–4.32) in late pregnancy. For pregnancy-average DII, the OR for severe PE comparing Q4 with Q1 was 2.34 (1.16–4.72; P for trend = 0.012), and the OR per 1-SD increase was 1.34 (1.05–1.70). Significant trends were observed for the number of high-DII exposure periods in relation to total and severe PE (P for trend = 0.031 and 0.013, respectively), although the O…",
-      "authors": "Chenyan Yang, Hongchuan Fu, Qinqin Tian et al.",
+      "title": "The Veggie Meter as a screening device for individuals at risk for vitamin A deficiency, age-related macular degeneration, and diabetic retinopathy in Nepal",
+      "abstract": "BackgroundAge-related macular degeneration (AMD), diabetic retinopathy (DR), and nutritional deficiencies such as vitamin A deficiency (VAD), are important causes of visual impairment in Nepal. Dietary carotenoids play a vital role in maintaining ocular health, but assessing carotenoid status remains challenging in resource-limited settings. The Veggie Meter offers a rapid, non-invasive approach to measuring skin carotenoid levels, although its applicability in Nepal remains unexplored. Therefore, we investigated the potential of the Veggie Meter as a rapid nutritional screening tool for VAD, AMD, and DR.MethodologyWe conducted a cross-sectional study at a tertiary eye hospital and a general hospital in Nepal. Study groups included pregnant women (at high risk for vitamin A deficiency), adults ≥60 years with and without AMD, and individuals with and without DR. A sample of 160 participants per group was targeted. Skin carotenoids were measured using the Veggie Meter (Longevity Link Corp., Salt Lake City, UT), and plasma retinol and carotenoids were quantified with HPLC. A skin carotenoid score < 150 was classified as nutritionally compromised, while VAD was defined according to WHO criteria.ResultsA total of 800 participants were enrolled (i.e., 160 per group). Low skin carotenoid scores ( < 150 score) were observed in 10.5% of participants, while 12.4% had borderline scores (150–200 scores). The prevalence of low skin carotenoid levels was 11.9% in both DR and non-DR groups, 8.1% in AMD, 17.5% in non-AMD controls, and 3.1% in pregnant women. Vitamin A deficiency (plasma re…",
+      "authors": "Raba Thapa, Ganesh Dangal, Emmanuel K. Addo et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2008137",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2002408",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Associations of food intake with MASLD according to hepatitis B virus infection: a community-based cross-sectional study",
-      "abstract": "BackgroundMetabolic dysfunction-associated steatotic liver disease (MASLD) is increasingly prevalent among individuals with chronic hepatitis B (CHB). However, whether hepatitis B virus (HBV) infection modifies the association between dietary intake and MASLD remains unclear.ObjectiveThis study aimed to determine whether dietary associations with MASLD differed by HBV status in a community-based adult population.MethodsThis cross-sectional study included 1,606 adults from Shenzhen, China, recruited in proportion to community age and sex distributions in Longgang District. Dietary intake was assessed using a food frequency questionnaire. MASLD was defined as hepatic steatosis (controlled attenuation parameter ≥248 dB/m) with at least one cardiometabolic risk factor. HBV status was ascertained from hepatitis B surface antigen results and self-reported hepatitis B history. We used multivariable logistic regression and adjusted for multiple testing across 22 dietary interactions. Dietary mixture associations were evaluated using weighted quantile sum regression, quantile g-computation (Qgcomp), and Bayesian kernel machine regression according to HBV infection status.ResultsAmong the 1,606 participants in the analytical sample, 584 (36.4%) had MASLD. Only legumes and soy products met the adjusted interaction threshold (adjusted P = 0.0330). The ORs per SD of intake were 0.84 (95% CI 0.71–0.97) in the comparison group and 1.49 (0.85–2.61) in the HBV group. No interaction met the adjusted threshold when CAP-defined steatosis was used as the outcome or when MASLD was analyzed in th…",
-      "authors": "Yizhou He, Yuhui Chen, Xiaotong Liu et al.",
+      "title": "Improved health-related quality of life, tolerance, and acceptability in adult bolus tube feeding using a ready-to-use squeezable pouch: a single arm study",
+      "abstract": "Background/objectivesUse of bolus tube (BT) enteral feeding is increasing, yet current methods can be messy, time consuming and burdensome. There is a need for simpler ways to provide BT feeds. This multi-centre, single arm, intervention study evaluated a new multi-nutrient BT feed, in a unique, small volume, squeezable pouch.MethodsFollowing a 7-day baseline period, adult BT-feeding patients [n = 25; mean age 60 (SD 13) years; mean body mass index 24.5 kg/m2 (SD 3.8); head and neck cancer 76%, cerebrovascular accident 8%, oesophageal disorder 8%, immune condition 4% and severe burns 4%] received ≥250 mL/day (≥1 pouch/day) of the new BT feed and pouch (1.6 kcal/mL, 8 g protein/100 mL; Nutrison Bolus Energy HP, Nutricia Ltd., United Kingdom) for 28 days. Health-related quality of life [HRQoL; Functional Assessment of Cancer Therapy-Enteral Feeding (FACT-EF)], feeding time, compliance, acceptability and gastrointestinal (GI) tolerance were evaluated.ResultsCompared to baseline BT feeding methods (80% syringe; 16% gravity; 4% pump), after switching to the BT feed and pouch, HRQoL scores increased by 13% from baseline (p < 0.001), corresponding to a moderate to large within-group effect size (Cohen’s d = 0.898), with improvements driven by changes in independence, activity and hygiene. Exploratory analysis showed greater improvements in those with low baseline HRQoL scores, although this may reflect regression to the mean. The time required to BT feed decreased by 14 min (SD26, p = 0.02), and acceptability of the BT feeding pouch was higher [fewer spillages, ease of transport, …",
+      "authors": "Isabel Evans, Corbin Griffen, Nicky Wyer et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2018260",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2014070",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Associations of circulating n-3 polyunsaturated fatty acid levels and ceramide profiles with cardiac dysfunction after myocardial infarction: a clinical and experimental study",
-      "abstract": "BackgroundCeramide accumulation is associated with adverse outcomes after myocardial infarction, but its relationship with circulating n-3 polyunsaturated fatty acid (n-3 PUFA) levels remains unclear. We investigated whether altered ceramide metabolism is associated with circulating n-3 PUFA levels and cardiac dysfunction after myocardial infarction.MethodsSerum fatty acid composition, ceramide profiles, and cardiac function were assessed in 100 patients with acute myocardial infarction (AMI) and 100 control participants. In parallel, myocardial infarction was induced in C57BL/6J mice supplemented with fish oil or krill oil.ResultsPatients with AMI exhibited lower circulating n-3 PUFA levels and higher concentrations of multiple ceramide species than control participants. Circulating n-3 PUFA levels were inversely associated with serum ceramides, whereas higher ceramide concentrations were associated with myocardial injury and impaired cardiac function. In mice, supplementation with fish oil or krill oil reduced infarct size, improved left ventricular systolic function, and attenuated ceramide accumulation in both serum and myocardial tissue. These changes were accompanied by increased adiponectin and adiponectin receptor 2 expression, reduced expression of proteins involved in ceramide synthesis, and increased expression of acid ceramidase 1.ConclusionThese findings identify associations among circulating n-3 PUFA levels, ceramide profiles, and cardiac function after myocardial infarction. In the experimental model, marine-derived n-3 PUFA supplementation was accompanied b…",
-      "authors": "Yuchen Liu, Wenqian Sun, Jia Liu et al.",
+      "title": "Increased energy intake without increased appetite when eating with a friend: a secondary analysis of a standardized three-day crossover feeding experiment",
+      "abstract": "BackgroundEating with familiar others increases energy intake, and the increase is not compensated for at subsequent meals.ObjectiveTo compare energy intake, appetite, food liking, mood and meal duration between eating with a friend and eating alone, and, exploratorily, self-reported physical activity.MethodsWe re-analyzed a UK Data Service dataset in which 26 women in 13 friend dyads ate all meals with a friend or alone during two counterbalanced 3-day phases separated by a 14-day washout; identical foods were served in both conditions (468 meals). Linear mixed-effects models with a participant-level random intercept were the primary analysis; dyad-level models were sensitivity analyses. Sixteen indicators were also decomposed into 288 similarity networks and analyzed by consensus analysis and quadratic assignment procedure (QAP) tests, with false-discovery-rate correction and encoding checks.ResultsEnergy intake was higher with a friend than alone (+54 kcal per meal, 95% CI 21 to 88; +162 kcal/day, 62 to 263, +7.2%; p = 0.003, dz. = 0.65), and largest at dinner (+88 kcal, 37 to 140), though the interaction was not significant. Mealtime positive mood (+24.8 mm, 20.2 to 29.5) and meal duration (+566 s, 448 to 683) were higher with a friend, whereas pre-meal appetite did not differ (p = 0.78) and food liking differed only marginally (+2.0 mm, p = 0.10). Post-meal appetite was lower after social meals (−2.0 mm, −3.8 to −0.3). Light, moderate and vigorous activity did not differ (all p ≥ 0.27). Of 1,080 QAP tests, 100 reached p < 0.05 against 54 expected, none survived false-d…",
+      "authors": "Qiaohui (Ranrui) Wu, Linjian Wu, Yihan Zhang et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2028755",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1762321",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4215: Self-Reported Awareness and Knowledge of Ultra-Processed Foods and Their Association with Consumption and Dietary Recommendations Among Health Sciences Students",
-      "abstract": "Background/Objectives: Ultra-processed foods (UPFs) are a major public health concern, yet the competence of future healthcare professionals to accurately identify and communicate UPF-related evidence remains uncertain. This study evaluated Knowledge, Attitudes, and Practices (KAP) regarding UPFs among health sciences students. Methods: A cross-sectional study was conducted among 401 undergraduate students (Nutrition, Medicine, Nursing and Pharmacy or a double degree in Pharmacy Optics and Optometry) in Andalusia, Spain, using a culturally adapted and validated questionnaire. Results: Although 94.5% of students reported knowing what a UPF is, agreement with the scoring key across individual food-classification items ranged from 39.9% to 69.6%, and recognition of food-processing classification systems ranged from 5.5% to 39.2% (NOVA: 39.2%; SIGA: 18.2%; UNC: 5.5%). The median knowledge score was 7 with P25-P75 of 6&ndash;8 out of 12 points, with 7.5% of students falling into the highest exploratory score band (9&ndash;12 points). Nutrition students achieved higher median scores than peers in other degrees (8 vs. 6&ndash;7; p &lt; 0.001). Higher objective knowledge scores were independently associated with lower odds of self-reported frequent UPF consumption (aOR = 0.85; p = 0.007), whereas favorable attitudes showed the strongest positive association with frequent intake (aOR = 3.88; p &lt; 0.001). Hierarchical analyses confirmed that adding cognitive and attitudinal variables significantly improved model fit for dietary practice compared with sociodemographic covariates alo…",
-      "authors": "Javier S. Perona, David Vidal-Castilla, Ana Aguilar-Rodríguez et al.",
+      "title": "Nutrients, Vol. 18, Pages 4224: Does Antidepressant Treatment Shape the Circulating Short-Chain Fatty Acid Response to Probiotics? Secondary Results of PRO-DEMET RCT",
+      "abstract": "Probiotics may influence depression partly through short-chain fatty acids (SCFAs), but whether they alter circulating SCFAs in patients with depression, and whether this depends on antidepressant treatment, is unknown. In this secondary analysis of the PRO-DEMET randomised placebo-controlled trial, adults with depression received Lactobacillus helveticus R0052 and Bifidobacterium longum R0175 or placebo for 60 days. Circulating total SCFAs (bSCFAs; n = 94) and serum propionic acid (PA; n = 96) were measured at baseline and day 60 and related to antidepressant use and changes in psychometric scores. Over 60 days, bSCFAs increased in both groups (median +33.0% with probiotic, +19.4% with placebo) without a between-group difference, and PA decreased slightly in both groups. In the probiotic group, antidepressant users had lower baseline bSCFAs and a larger rise than non-users (median +49.4% vs. +14.2%, p = 0.011), particularly with antidepressants other than selective serotonin reuptake inhibitors; however, the treatment-by-antidepressant interaction was borderline (p = 0.048&ndash;0.062) and disappeared after adjustment for baseline levels. In this arm, larger increases in bSCFAs were accompanied by greater reductions in self-reported depressive symptoms. Whether antidepressant treatment modifies the circulating SCFA response to the probiotic therefore remains a hypothesis-generating question that requires testing in trials stratified by antidepressant use and class.",
+      "authors": "Mateusz Kapela, Joanna Grzelczyk, Karolina Czarnecka-Chrebelska et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4215",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4224",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04224/article_deploy/html/images/nutrients-18-04224-ag-550.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4225: Food Knowledge, Mediterranean Diet Adherence and Food Consumption by Degree of Processing in Children, Adolescents and Adults: Evidence from the ICARO Study",
+      "abstract": "Background: Food knowledge (FK) is a key factor of diet quality, influencing adherence to dietary patterns and potentially the consumption of ultra-processed foods (UPFs). This study evaluated the association between FK, Mediterranean diet (MD) adherence, UPFs consumption, and self-perceived adherence in children, adolescents, and adults in Southern Italy. Methods: Data were drawn from the web-based ICARO Study (2023&ndash;2025). FK and self-perceived MD adherence were assessed via the validated I-FKQ questionnaire (score range: 0&ndash;30). Dietary intake and MD adherence were evaluated using age-appropriate FFQs (NFFQ/NFFQ-Kids) and the KIDMED (children/adolescents) or MEDAS (adults) scores. Participants were stratified by age group and age-specific median FK score. Results: Mean FK scores were 23.6 &plusmn; 4.8, 17.3 &plusmn; 4.5, 23.0 &plusmn; 4.3 for children, adolescents, and adults, respectively. Higher FK was associated with lower consumption of UPFs in children (22.8 vs. 31.6%EI, p = 0.01), and adolescents (20.7 vs. 29.7%EI, p &lt; 0.001), and with higher MPFs in adolescents (35.9 vs. 30.4%EI, p = 0.01). In adults, MEDAS scores were higher in the lower-FK group (5.42 vs. 4.27, p = 0.03). Raw exact agreement between self-perceived and objectively assessed MD adherence was 57.1% in children (Cohen&rsquo;s &kappa; = 0.14), 56.0% in adolescents (&kappa; = 0.20), and 21.1% in adults (&kappa; = 0.01). In adolescents, higher FK was associated with higher adherence to MD recommendations (nuts, ultra-processed fish and olive oil). Conclusions: Knowledge alone may not be suf…",
+      "authors": "Marika Dello Russo, Annarita Formisano, Pasquale Marena et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4225",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4214: MIND Diet-Associated Metabolic Profiles and Plasma Biomarkers of Alzheimer’s Disease and Neurodegeneration",
-      "abstract": "Background/Objectives: The Mediterranean&ndash;Dietary Approaches to Stop Hypertension Intervention for Neurodegenerative Delay (MIND) diet has been associated with slower cognitive decline, but it remains unclear whether circulating metabolite profiles associated with MIND diet adherence relate to plasma markers of brain health. We aimed to identify metabolic profiles associated with MIND diet adherence and examine their relationships with plasma biomarkers of Alzheimer&rsquo;s disease (AD) pathology, neuroinflammation, and neurodegeneration. Methods: Across two bridged untargeted metabolomics datasets from the Wisconsin Registry for Alzheimer&rsquo;s Prevention (WRAP), we identified plasma metabolites associated with MIND diet adherence at a false discovery rate (FDR) &lt;0.10 in both datasets with concordant directions of association. We then derived metabolic profiles using sparse principal components analysis and examined their associations with plasma phosphorylated Tau 217 (p-Tau217), glial fibrillary acidic protein (GFAP), and neurofilament light chain (NfL). Results: Sixty-eight plasma metabolites were reproducibly associated with MIND d iet adherence. Nine sparse principal components (sPCs), explaining 55.0% of metabolite variance, were retained. Nominal associations (p &lt; 0.05) were observed across profiles characterized by modified nucleosides and amino acid derivatives linked to kidney filtration (sPC01), organic acids, long-chain acylcarnitines, sphingolipids, and polyunsaturated fatty acids. After FDR correction, sPC01 remained associated with higher p-Tau2…",
-      "authors": "Diandra Denier-Fields, Ruocheng Dong, Briana Rocha et al.",
+      "title": "Nutrients, Vol. 18, Pages 4223: Socioeconomic Inequalities in Mediterranean Diet Adherence Among Adolescents (Aged 11–15 Years) in Disadvantaged Areas of Central Catalonia: A Cross-Sectional Study of the ePro-Schools Project",
+      "abstract": "Background/Objectives: Adolescence is a key period for consolidating healthy dietary habits. To analyse Mediterranean Diet (MD) adherence and its association with socioeconomic factors and health behaviours among Catalonian adolescents in disadvantaged areas, a cross-sectional study was conducted using baseline ePro-Schools project data. Methods: The sample included 325 students (11&ndash;15 years) from vulnerable territories. Data were collected via self-administered questionnaires in secondary education centres. The dependent variable was the MD adherence score according to an adapted 13-item MD Adherence Screener (MEDAS) questionnaire, which has not undergone formal construct validation in adolescents. Independent variables included socioeconomic factors and health behaviours. Multivariable linear regression analysis was conducted on complete cases (n = 300), including interaction terms to assess sex differences. Results: Overall, 89.2% of the participants scored below the selected cutoff threshold of 9 points on the adapted 13-item MEDAS. Lower diet quality was significantly associated with inadequate water intake (&beta; = &minus;0.43; p = 0.03) across the entire sample, while rural residence showed a possible positive association with MEDAS scores (&beta; = 0.36; p = 0.08). Interaction terms revealed significant sex asymmetries with unknown parental education (&beta; = 1.10; p = 0.03): while boys unaware of their parents&rsquo; educational level obtained the lowest adherence scores (6.07), girls achieved the highest scores (7.10). Conclusions: Although the adapted 13-…",
+      "authors": "Eugeni Mas-Clavel, Ester Colillas-Malet, Marina Moreno-Martínez et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4214",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4223",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4212: Serum Vitamin D, BMI, and DunedinPACE in Relation to Pain-Related Outcomes: An Exploratory Cross-Sectional Analysis",
-      "abstract": "Background: This secondary data analysis examined the associations among serum vitamin D concentration, body mass index (BMI), the pace of biological aging estimated from blood DNA methylation measurements, nonspecific chronic low back pain (NSCLBP), and physical performance. Methods: Height and weight measurements were used to calculate BMI for each participant. Serum vitamin D concentration was measured using immunofluorescence. DunedinPACE was used to determine the pace of biological aging. Pain outcomes included pain status (NSCLBP vs. healthy control) and pain-related disability via the Oswestry Disability Index (ODI), while physical performance was assessed using the Short Physical Performance Battery (SPPB). Moderated mediation analyses (PROCESS Macro Model 7; 5000 bootstrap samples) were conducted with race, sex, and age as covariates. Results: A total of 409 adults (55.5% non-Hispanic Black; BMI range 17&ndash;65 kg/m2) were included. Moderated mediation analyses used complete-case samples (N = 253 for the pain status and pain-related disability models; N = 248 for the physical performance model). In the primary models, the serum vitamin D &times; BMI interaction was associated with DunedinPACE (p = 0.030 in the pain models; p = 0.036 in the physical performance model), and conditional indirect effects through DunedinPACE were statistically significant at the median and 84th-percentile BMI values, but not at the 16th percentile, for pain status, pain-related disability (ODI), and physical performance (SPPB). After additional adjustment for DNA methylation batch and…",
-      "authors": "Khalid W. Freij, Fiona B. A. T. Agbor, Kiari R. Kinnie et al.",
+      "title": "Nutrients, Vol. 18, Pages 4222: Intratumoral Bacteria and Microbial Metabolites in Hepatocellular Carcinoma",
+      "abstract": "Background: In hepatocellular carcinoma (HCC), dietary substrates may alter exposure to metabolites produced by intestinal or intratumoral bacteria. Underlying cirrhosis, alcohol exposure, and nutritional status can modify these relationships. Scope: This narrative review examines links between diet, microbial metabolism, and HCC, classifying evidence as observational detection or association, mechanistic perturbation in models, or human intervention. Evidence: Culture and spatial assays support the presence of bacterial material and, in selected specimens, viable bacteria. Taxonomic profiles and clinical associations vary across cohorts. Animal experiments link dietary fructose, fermentable fiber, bile acid metabolism, and tryptophan-derived metabolites to liver or tumor responses under defined conditions. Selected bacterial metabolites modulate treatment response in models, whereas the available human intervention studies supply preliminary or uninterpretable efficacy estimates. Conclusions: Paired measurements of intake and circulating and intratumoral metabolites, alongside assessment of cirrhosis severity and nutritional status, are needed to test diet&ndash;metabolite pathways. Guideline-based nutritional care remains the clinical foundation. Pharmacologic nicotinic acid carries a risk of liver injury and should not be inferred to mimic bacterial production.",
+      "authors": "Jun Wu, Zhenxiao Wang, Qiao Li et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4212",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4213: Honey Consumption, Cardiometabolic Health, and the Gut Microbiome: Current Evidence and Potential Mechanisms",
-      "abstract": "Honey is a complex natural sweetener consisting primarily of fructose and glucose, along with oligosaccharides, organic acids, enzymes, minerals, polyphenols, and extracellular vesicle-like nanoparticles. This review summarizes honey&rsquo;s composition and evaluates its potential antioxidant, anti-inflammatory, cardiometabolic, and gut microbiome-modulating effects, emphasizing human evidence. Preclinical studies support plausible biological mechanisms underlying honey&rsquo;s potential health benefits; however, human trials vary significantly in honey type, dose, intervention duration, control condition, and participants&rsquo; metabolic status. Although some trials and a meta-analysis suggest modest improvements in glycemic control and lipid profiles, findings remain inconsistent. Evidence for anti-inflammatory effects is inconclusive, and higher honey intakes may impair glycemic control in individuals with type 2 diabetes, particularly when honey contributes additional dietary energy. An updated meta-analysis incorporating dose&ndash;response analyses suggests that 10 g/day of honey may reduce HbA1c but adversely affect systolic blood pressure, triglycerides, fasting glucose, and high-sensitivity C-reactive protein. Preliminary human evidence suggests that honey may enhance fecal probiotic recovery, but benefits to the resident gut microbiome and host health remain unestablished. Overall, honey may possess bioactive properties beyond its sugar content, but larger, rigorously controlled human trials are needed to establish effective honey types and doses and clarify its …",
-      "authors": "Weiwen Chai, Sarah M. Eaton, Heather E. Rasmussen et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4213",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4222",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",
@@ -809,7 +809,7 @@
       "venue": "Foods",
       "feedName": "Lab Research",
       "citationCount": 44,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q2",
       "s2_paper_id": "58107c8058774580a57d044f21566325035de229",
       "url": "https://doi.org/10.3390/foods11233858",

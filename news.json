@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T07:56:46Z",
+  "updated": "2026-12-17T14:48:28Z",
   "items": [
+    {
+      "title": "Food-relevant pathogens in wild meat markets are predominantly linked to local disease burdens in Central and West Africa",
+      "abstract": "A survey of wild meat markets across ten African countries suggests that most food-relevant pathogen risks are local in scale, highlighting the need for improved surveillance and health monitoring.",
+      "authors": "Tally Yoh, Amy Ickowitz, Pierre Nouvellet et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01468-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01468-0/MediaObjects/43016_2026_1468_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Climate change impact of GLP-1 medications depends on dietary changes and food system responses",
+      "abstract": "New medications for weight management, including GLP-1 receptor agonist and related therapies, are widespread, yet their environmental impacts remain underexplored. A scenario analysis capturing changes in dietary composition and food waste behaviours shows how greenhouse gas emissions related to use of these medications may vary depending on how changes in energy intake and dietary composition translate into broader food system and spending responses.",
+      "authors": "Steven Lord, Shaun Solomon, Stephanie Walton et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01466-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01466-2/MediaObjects/43016_2026_1466_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "Systematic review and methods map for understanding complex food systems",
       "abstract": "This systematic review synthesizes 125 peer-reviewed studies that apply methods to multidomain analyses of complex food systems. The results reveal different approaches used for understanding system interactions, including their scope and key characteristics, as well as methodological knowledge gaps.",
@@ -19,26 +39,6 @@
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01478-y",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01478-y/MediaObjects/43016_2026_1478_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "A third of sub-Saharan Africa’s smallholders cultivate less than half a hectare of land",
-      "abstract": "In sub-Saharan Africa, data on farm size distributions are sparse. This study compiles nearly 180,000 georeferenced records from household surveys across 16 African countries and presents machine learning-based predictions of farm size distributions for 10-km-resolution grid cells across the region.",
-      "authors": "Deo-Gratias J. M. Hougni, Jordan Chamberlin, Robert J. Hijmans et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01474-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01474-2/MediaObjects/43016_2026_1474_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Nighttime heat drives nonlinear milk yield losses and economic costs across US dairy systems",
-      "abstract": "A causality-aware machine learning analysis of nationwide dairy records identifies nighttime heat as the dominant constraint on milk yield and reveals spatially uneven economic losses from heat and cold stress.",
-      "authors": "Eunkyoung Choi, Frances V. Davenport, Ziyi Lin et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01472-4",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01472-4/MediaObjects/43016_2026_1472_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -82,6 +82,26 @@
       "screen": "left"
     },
     {
+      "title": "Linking vinegar adulteration mechanisms to molecular traceability using endogenous fingerprints and acetic-acid isotope signatures",
+      "abstract": "",
+      "authors": "Yuxuan Du, Rong Zhang, Wei Jia",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007855?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Interfacial activity of food-derived amyloid fibrils: Structure-interface-function relationships, regulatory strategies, and applications in multiphase food systems",
+      "abstract": "",
+      "authors": "Jilong Wang, Wenqi Yin, David Julian McClements et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007983?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Food gels in oral processing: Structural evolution, dynamic perception, and multimodal characterisation",
       "abstract": "",
       "authors": "Xinyi Lu, Jianshe Chen, Jing Xu et al.",
@@ -98,26 +118,6 @@
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
       "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008022?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Precision design of yeast-derived savory flavor systems",
-      "abstract": "",
-      "authors": "B. Almeida, É. Pisco, M. Oliveira et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008009?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Hydrovoltaic–electrochemical coupling for autonomous food preservation: Principles, materials, architectures, and perspectives",
-      "abstract": "",
-      "authors": "Yuerong Zhao, Yi Hu, Yongli Jiang et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007910?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -202,6 +202,26 @@
       "screen": "left"
     },
     {
+      "title": "Strawberry postharvest management: integrating physiological responses, disease control, and commercial feasibility of emerging preservation technologies",
+      "abstract": "Strawberries (Fragaria × ananassa) are globally recognized for their exceptional nutritional and bioactive composition but remain among the most perishable horticultural commodities due to their non-climacteric ripening, high respiration rate, and susceptibility to microbial decay. Gray mold caused by Botrytis cinerea is especially challenging because infections established before harvest can remain latent and become visible during storage. This review presents an integrative evaluation of advanced postharvest technologies including Modified Atmosphere Packaging (MAP), UV-C radiation, edible coatings, ozone treatment, and chemical control, while highlighting emerging interventions such as biological control agents (BCAs), microbial volatile organic compounds (VOCs), and RNA interference (RNAi), linking their physiological efficacy with economic and operational feasibility. MAP and edible coatings offer promising and potentially scalable interventions, reducing respiration, moisture loss, and decay while preserving firmness, color, and sensory quality. In contrast, ozone and UV-C treatments, though environmentally sustainable and residue-free, entail moderate initial investment costs and require cultivar-specific optimization to avoid quality impairment. BCAs and VOCs provide environmentally friendly control, albeit with limited evidence at commercial scale. Spray-induced RNAi has also reduced gray mold in experiments with harvested strawberries. At the physiological level, abscisic acid (ABA) is a major regulator of strawberry receptacle ripening, including changes in color…",
+      "authors": "Laith M. Alomari, Suzanne M. Slack",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2071117",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Critical evaluation of the consequences of sonication assisted extraction on the quality of microalgal lipids",
+      "abstract": "Microalgae have emerged as an important source of lipids, most importantly the functional lipids like eicosapentaenoic acid, docosahexaenoic acid, and α-linolenic acid that are increasingly used in formulation of functional food products. However, selection of lipid extraction technology plays a key role in determining the quality and quantity of the extracted microalgal lipids. In recent years, the sonication-based extraction technology has attracted the attention due to its process intensification effects. The series of cavitational events occurring in the sonication extraction process intensifies the yield (%) and significantly reduces the extraction time as compared with the conventional extraction process. However, the process of Sonolysis occurring as a result of acoustic cavitation generates free radicals that oxidizes the PUFAs thereby reducing the quality of extracted lipids. The present review thoroughly evaluates the correlation between acoustic cavitation and the radical formation, while systematically integrating the impact of ultrasound functional parameters on the quantity and quality of extracted lipids. By bridging together, the two perspectives of efficiency of extraction process and the oxidative stability of extracted lipids, the review identifies process parameters and the strategies to maintain the quality of extracted lipids without affecting the yield (%). The review further highlights the industry scale reactors design and the scale-up considerations for the extraction of microalgal lipids at the industrial scale.",
+      "authors": "Dheeraj Kumar, Harsh B. Jadhav, Shivani Sharma et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2016281",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Chemical safety of sustainable food contact materials: a perspective",
       "abstract": "To mitigate the negative impact of the growing and intensive use of food packaging on the environment, the European Union has adopted plans and policies aimed at waste reduction, reuse, and recycling. These initiatives support both the incorporation of recycled content and the development of innovative, environmentally friendly materials. Alongside these sustainability measures, chemical safety remains of utmost importance, particularly for food contact materials. This perspective presents an overview of the challenges posed by bio-based and biodegradable polymers, recycled, and reusable food contact materials, as well as the current approaches used to assess their chemical safety.",
       "authors": "Ana Rodríguez Bernaldo de Quirós",
@@ -222,22 +242,12 @@
       "screen": "left"
     },
     {
-      "title": "Mass transfer characteristics of jamun (Syzygium cumini) slices during convective drying at low air velocity: a dincer–dost analytical approach",
-      "abstract": "Convective drying of Jamun (Syzygium cumini) slices has been described with empirical thin-layer models and a simplified Fickian diffusivity, yet it has not been quantified whether internal or external resistance limits moisture removal at the low air velocities typical of laboratory tray dryers. Dincer–Dost analytical model has been applied to drying data for single-layer Jamun slices (100 g; initial moisture 83.68% wet basis) dried in a hot-air tray dryer at 50, 60, 70 °C and 80 °C and 0.5 m/s, with mass recorded every 10 min until equilibrium. Dimensionless moisture ratios were fitted by nonlinear regression to obtain the drying coefficient and lag factor, from which the Biot number, effective moisture diffusivity and external mass-transfer coefficient were calculated; Arrhenius plots gave the activation energies. The model reproduced the data satisfactorily (R2 = 0.92–0.98). Lag factors of 1.10–1.17 corresponded to Biot numbers of 0.82–2.27, showing that internal diffusion and external convection both limit moisture transfer at 0.5 m/s. Between 50°C and 80°C, effective diffusivity rose from 9.7 × 10−11 to 4.4 × 10−10 m2/s and the mass-transfer coefficient from 1.4 × 10−7 to 3.8 × 10−7 m/s, with activation energies of 45.96 and 32.03 kJ/mol, respectively. The Biot-number range overlaps with that previously reported for 1–1.5 m/s, so internal and external resistances are comparable over the air velocities examined; the lower velocity mainly produced a less regular response to temperature, with the Biot number peaking at 70°C. Together with the earlier 1–1.5 m/s results, t…",
-      "authors": "Simit Prajapati, Mitesh Shah, Shivamurti Srivastava et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2041519",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "An optimized lemongrass and oregano blend against oxidative degradation induced by bactericidal UVC-LED in refrigerated trout fillets",
-      "abstract": "IntroductionThis study investigated the potential of an oil-in-water nanoemulsion containing an optimized essential oil blend (EOB; 66% lemongrass and 34% oregano), applied at concentrations of 0.01, 0.2, and 2%, to mitigate oxidative degradation in trout (Oncorhynchus mykiss) fillets exposed to an antibactericidal UVC-LED dose (4,000 mJ/cm2) and refrigerated for 9 days.MethodsAn oil-in-water nanoemulsion containing the optimized essential oil blend (66% lemongrass and 34% oregano) was prepared using ultrasound processing and characterized in terms of droplet size distribution, zeta-potential, and morphology. Rainbow trout fillets were divided into six treatments, including untreated and UVC-LED controls, BHT (0.01%), and nanoencapsulated EOB at 0.01, 0.2, and 2%. Samples were coated with the respective formulations, vacuum-packed, exposed to UVC-LED radiation (275 nm; 4,000 mJ/cm2), and stored at 4 ± 1 °C for 9 days. Lipid oxidation (TBARS), protein oxidation (carbonyl content), instrumental color, and texture profile were evaluated throughout storage. Treatment effects were assessed using one-way ANOVA followed by Tukey's post hoc test.ResultsNanoencapsulated EOB at 0.01% and 0.2% did not affect lipid and/or protein oxidation compared with the UVC-LED control (p > 0.05), whereas 2% EOB reduced lipid and protein oxidation by approximately 70% and 17%, respectively, achieving effectiveness comparable to BHT (p < 0.05). The 0.01% EOB treatment showed the highest lightness, while 0.2%, 2%, and BHT treatments maintained values similar to the UVC-LED control. For chromatic coor…",
-      "authors": "Luiz Torres Neto, Maria Lúcia Guerra Monteiro, Amanda Cristina Corrêa Cardoso et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2020412",
+      "title": "Shared facility, divergent microbiota: A comparative profiling of microbial community assembly across repeated sampling rounds in seasoned spinach and bracken",
+      "abstract": "",
+      "authors": "So Yoon Choi, Ga-Hee Ban, Tae Jin Cho et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003679?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -268,16 +278,6 @@
       "published": "Apr 2027",
       "feedName": "Food Microbiology",
       "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003631?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Identification and broad-spectrum immunoprotective evaluation of Salmonella epitope peptides using a phage-displayed cyclic heptapeptide library",
-      "abstract": "",
-      "authors": "Bingmei Du, Xu Dong, Xiaochen Ren et al.",
-      "published": "Apr 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003527?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -442,6 +442,16 @@
       "screen": "right"
     },
     {
+      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+      "abstract": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "image": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
+      "screen": "right"
+    },
+    {
       "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
       "abstract": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
       "authors": "",
@@ -472,36 +482,6 @@
       "screen": "right"
     },
     {
-      "title": "5 things Stanford scientists say you’re getting wrong about protein",
-      "abstract": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-      "image": "https://www.sciencedaily.com/images/1920/high-protein-food-with-sign.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Ultra-processed foods and food additives in adults with established inflammatory bowel disease: a systematic review of disease activity and relapse",
-      "abstract": "BackgroundNutritional management of established inflammatory bowel disease (IBD) requires evidence on how food processing and additives relate to disease activity and relapse.MethodsEight databases were searched for studies published from 2010 to 6 May 2026. We distinguished overall ultra-processed food (UPF) intake, individual additives, and related dietary interventions, linked potentially overlapping reports, and appraised studies using design-specific tools. Findings were synthesized by exposure, study design, IBD subtype, and clinical outcome.ResultsEighteen patient reports were included. Longitudinal findings varied across populations and outcomes. In one cohort of 111 adults with Crohn's disease in remission, 24 relapses occurred, and high UPF intake was associated with relapse (adjusted hazard ratio, 3.86; 95% confidence interval, 1.30–11.47). A Canadian cohort identified associations with activity and inflammation in ulcerative colitis, while other longitudinal association analyses were inconclusive or null. Flare-prediction studies addressed a different question from exposure–outcome associations. Additive-restriction trials reported mixed findings. Differences in dietary contrasts, outcome definitions, follow-up, and effect measures precluded a clinically interpretable pooled estimate.ConclusionHigher UPF intake was associated with unfavorable disease-course outcomes in specific adult IBD cohorts. The evidence supports attention to food processing during individualized nutritional assessment and identifies priorities for exposure-specific relapse-prevention trial…",
-      "authors": "Xi Yuan, Jia Zhang, Xin Jiao",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2040519",
-      "image": "",
-      "screen": "right"
-    },
-    {
-      "title": "Associations of dietary patterns with intracranial and extracranial atherosclerosis: findings from a cross-sectional study in a southern Chinese population",
-      "abstract": "BackgroundIschemic stroke is a major disease burden in Asia, with atherosclerosis as a leading cause. Given that dietary intervention is a primary prevention strategy, this study investigated the associations of dietary patterns with both intracranial and extracranial atherosclerosis.MethodsThis cross-sectional study involved participants aged ≥40 years residing in Guangdong Province, China. Dietary intake was assessed using a food frequency questionnaire, and dietary patterns were derived using principal component analysis. Extracranial and intracranial atherosclerosis were assessed using carotid ultrasonography and transcranial Doppler (TCD), respectively, whereas peripheral inflammatory biomarkers were measured using clinical laboratory tests. Descriptive statistics and multivariable logistic, linear, and gamma regression analyses were used to characterize the study population and assess the associations of dietary patterns with vascular and inflammatory measures. Analyses of the total carotid plaque count, maximum plaque height, and Crouse score were restricted to participants with carotid plaques.ResultsThree dietary patterns were identified: traditional Cantonese, localized Western, and modern Cantonese. Among participants with carotid plaques, the modern Cantonese dietary pattern was associated with a lower total carotid plaque count and Crouse score than the traditional Cantonese dietary pattern. This pattern was also associated with lower neutrophil counts and high-sensitivity C-reactive protein (hs-CRP) levels; systemic inflammation response index (SIRI); and rati…",
-      "authors": "Yinglin Liang, Yifan Chen, Guanlin Chen et al.",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2034355",
-      "image": "",
-      "screen": "right"
-    },
-    {
       "title": "Ketogenic diet or exogenous ketone supplementation and menstrual and ovulatory outcomes in women with PMOS: an interim pilot analysis of the SPARK trial",
       "abstract": "BackgroundPolyendocrine metabolic ovarian syndrome (PMOS), formerly polycystic ovary syndrome (PCOS), is the leading cause of anovulatory infertility. Whether nutritional ketosis, or intermittent exogenous ketone exposure without carbohydrate restriction, is associated with ovulation has rarely been tested against a biochemical endpoint.ObjectiveTo describe menstrual bleeding and biochemically confirmed ovulation in women with PMOS assigned to a ketogenic diet (KD) or to exogenous ketone supplementation (KS) with Qitone™, a bis-octanoyl-(R)-1,3-butanediol pro-ketone that transiently elevates circulating β-hydroxybutyrate (BHB) without carbohydrate restriction.MethodsIn this interim pilot analysis of an ongoing 12-week randomized trial (NCT07227363), 19 completers (KD n = 9; KS n = 10) were assessed for menstrual bleeding, ovulation by serum progesterone (P4 > 3 ng/mL), body composition by dual-energy X-ray absorptiometry, daily capillary BHB and glucose, and PROMIS® anxiety, depression, sleep disturbance, and cognitive function. All analyses are descriptive.ResultsOf 18 participants evaluable for menstrual outcomes, 16 (89%) had spontaneous menses, and 2 had spotting only. Ovulation was confirmed in 8 of 8 participants with KS (100%, 95% Confidence interval (CI) 63–100%) and 3 of 7 with KD (43%, 95% CI 10–82%), excluding participants using systemic ovulation-suppressing contraception. Nine participants had a single progesterone draw, so non-detection of ovulation does not establish anovulation. Bleeding and ovulation dissociated in 5 of 17 participants, including one first …",
       "authors": "Ashwini Chebbi, Gemma Huber, Mona Mchaourab et al.",
@@ -522,42 +502,62 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4242: Sustainable Nutrition and Human Health: Bridging Dietary Quality, Environmental Responsibility, and Public Health",
-      "abstract": "Sustainable nutrition has become one of the major challenges facing contemporary nutritional science and public health [...]",
-      "authors": "Magdalena Gibas-Dorna, Ewa Pruszyńska-Oszmałek",
+      "title": "Mechanisms of action of epigallocatechin in Alzheimer’s disease: current evidence and future directions",
+      "abstract": "Alzheimer’s disease (AD) is a progressive neurodegenerative disorder characterized by amyloid-β (Aβ) accumulation, tau pathology, oxidative stress, and cholinergic dysfunction. Epigallocatechin (EGC) and epigallocatechin-3-gallate (EGCG), two catechins found in green tea (Camellia sinensis), have attracted interest for their potential therapeutic effects. While EGCG has been extensively investigated in AD, EGC remains comparatively underexplored, although recent studies have begun to investigate its effects on several AD-related pathological mechanisms. This mini-review provides the first comprehensive overview of the current evidence on the mechanisms through which EGC may influence AD-related pathological processes, while identifying key gaps in the existing literature and outlining priorities for future research. The findings suggest that EGC influences multiple processes involved in AD pathology, including the modulation of amyloid precursor protein processing in a concentration- and time-dependent manner, reduction of Aβ fibril formation and alteration of aggregate morphology, disaggregation of preformed Aβ aggregates, antioxidant activity, and cholinesterase inhibition. However, important research gaps remain, including the lack of characterization of Aβ species generated upon disaggregation in terms of their molecular identity, abundance in solution, and toxicity, and the absence of studies addressing key pathological processes, such as tau pathology. Further investigation of EGC’s mechanisms of action in more complex experimental models, including in vivo studies, i…",
+      "authors": "Stéphanie Andrade, Ângela Ferreira, Maria C. Pereira",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2050262",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "The geriatric nutritional risk index is associated with 28-day in-hospital mortality in patients with acute ischemic stroke: a two-database retrospective cohort study",
+      "abstract": "BackgroundThe association between the Geriatric Nutritional Risk Index (GNRI) and mortality in intensive care patients with acute ischemic stroke (AIS) requires independent replication. Its independence from acute illness severity and incremental predictive value remain uncertain.MethodsWe analyzed Medical Information Mart for Intensive Care IV (MIMIC-IV) and eICU Collaborative Research Database (eICU-CRD) cohorts restricted to adults alive and hospitalized 24 h after intensive care unit (ICU) admission, with hospital day 28 still ahead. The primary outcome was subsequent in-hospital death through hospital-admission day 28. Logistic models evaluated GNRI per 1-point higher value, with hospital-clustered inference in eICU-CRD. Severity adjustment was compared within identical complete-case samples. Exploratory prediction analyses applied frozen MIMIC-IV coefficients to eICU-CRD without refitting.ResultsThe analysis included 1,012 MIMIC-IV patients (218 deaths) and 1,864 eICU-CRD admissions (193 deaths) from 144 hospitals. Extended-model odds ratios per 1-point higher GNRI were 0.965 (95% CI, 0.952–0.979) and 0.973 (0.952–0.995), respectively. In identical complete-case samples, joint severity-adjusted estimates were 0.974 (0.959–0.989) in MIMIC-IV and 1.003 (0.982–1.024) in eICU-CRD. Conventional category gradients did not consistently replicate. Standalone GNRI areas under the receiver operating characteristic curve (AUCs) were 0.609 and 0.568, respectively. The external prediction sample included 1,670 admissions with 178 deaths. Adding GNRI to age, sex, Glasgow Coma Scale…",
+      "authors": "Yukun Fan, Chuhan Yin, Yang Zhou et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Nutrition",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1976221",
+      "image": "",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4255: Resistant Starch in Diabetes Management: Mechanisms of Action, Gut Microbiota Modulation, and Clinical Evidence—A Narrative Review",
+      "abstract": "Diabetes mellitus affects approximately 589 million adults worldwide, and low-cost dietary strategies that complement pharmacotherapy are needed. Resistant starch (RS), the starch fraction that escapes small-intestinal digestion, comprises five types: physically inaccessible (RS1), native granular (RS2), retrograded (RS3), chemically modified (RS4), and amylose&ndash;lipid complexes (RS5). RS3, formed when cooked starchy foods are cooled, remains largely stable after domestic reheating, so its content can be increased by the cook&ndash;cool&ndash;reheat strategy. In the colon, RS selectively enriches degraders such as Ruminococcus bromii and Bifidobacterium adolescentis and increases short-chain fatty acid production, which is linked to incretin secretion, intestinal barrier integrity, and reduced inflammation, although much of this mechanistic evidence comes from experimental models. Cooling cooked rice, pasta, or chickpea pasta increases their RS content and lowers glycemic index and postprandial glycemia. In two small single-center, single-meal crossover trials in adults with type 1 diabetes using insulin pumps, cooled rice or pasta reduced the 180-min postprandial glycemic area under the curve (total for rice, incremental for pasta) by approximately 60%, but cooled rice with an unadjusted insulin dose increased hypoglycemia. In type 2 diabetes, meta-analyses, mainly of supplementation trials, show modest reductions in fasting glucose and insulin resistance at 20&ndash;30 g/day or more for over 8 weeks, whereas effects on HbA1c are inconsistent. RS is a promising adjunct…",
+      "authors": "Sylwia Stróżyk, Magdalena Tańska, Monika Waśkow et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4242",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4255",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04255/article_deploy/nutrients-18-04255-ag.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4256: Dietary Habits, Nutritional Status, and Body Composition in Adolescents with Heart Disease Compared with Healthy Peers Aged 14–18 Years: A Cross-Sectional Study",
+      "abstract": "Background/Objectives: Adolescents with heart disease may face additional nutritional and cardiovascular risks. This study aimed to compare dietary habits, nutritional status, body composition, and nutritional knowledge between adolescents with heart disease and their healthy peers. Methods: This cross-sectional study included 170 adolescents aged 14&ndash;18 years: 94 patients with heart disease and 76 healthy controls. Dietary habits were assessed using the SF-FFQ4 Polish Children and KomPAN questionnaires. Body composition was measured by bioelectrical impedance analysis (InBody 270), and BMI was interpreted using Polish OLAF percentile charts. Nutritional knowledge was evaluated using an 18-item test. Statistical analyses included between-group comparisons, Spearman&rsquo;s rank correlations, Benjamini&ndash;Hochberg (BH) correction for multiple comparisons, and multiple linear regression with HC3 robust standard errors. Results: Dietary behaviors were largely comparable between groups. Adolescents with heart disease consumed more meals daily than controls (3.49 &plusmn; 1.07 vs. 3.01 &plusmn; 1.30; BH-adjusted p = 0.022). Healthy controls more frequently reported using butter as a bread spread (BH-adjusted p = 0.045). BMI percentile categories and body composition parameters did not differ significantly after BH correction. After adjustment for sociodemographic factors, group membership was not significantly associated with BMI, percentage of body fat, fat-free mass, or skeletal muscle mass. Nutritional knowledge scores were higher in the cardiac group after covariate …",
+      "authors": "Agnieszka Bielaszka, Karolina Górnik-Horn, Renata Barczyńska-Felusiak et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4256",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4241: First-Trimester Urinary Iodine-to-Creatinine Ratio and Maternal Thyroid Status in Relation to Infant Developmental Screening at 2 Months",
-      "abstract": "Background/Objectives: We examined the association between first-trimester urinary iodine-to-creatinine ratio (UIC/Cr) and infant developmental screening outcomes, with ancillary analyses of pregnancy outcomes. Methods: This retrospective analysis included 1693 mother&ndash;infant pairs from the Beijing Birth Cohort. Primary logistic regression models were adjusted for maternal age, prepregnancy body mass index, gravidity, parity, education, and gestational age at delivery; pregnancy-outcome models included the first four covariates. The 2-month Ages and Stages Questionnaires, Third Edition (ASQ-3), was used for early developmental screening, not diagnosis. Abnormal screening results combined monitoring-zone and below-cutoff scores. Holm correction was applied separately to families of overall tests and individual contrasts. Sensitivity analyses included Firth regression, continuous log2(UIC/Cr), models omitting gestational age at delivery, and outcomes restricted to below-cutoff scores. Results: Overall quintile tests were nonsignificant for all five ASQ-3 domains (nominal p &ge; 0.070; Holm-adjusted p &ge; 0.352). For gross motor screening, the overall nominal p value was 0.120 and the Holm-adjusted p value was 0.479. Neither Q2 nor Q5 differed significantly from Q4 after correction (Holm-adjusted p = 0.498 and 0.489). Firth and continuous-exposure models did not support a robust gross motor association. Only one infant had a below-cutoff gross motor score, precluding reliable multivariable estimation. In ancillary analyses, Q1 had nominally higher odds of prelabor ruptur…",
-      "authors": "Xincong Shi, Weiyan Dong, Xianxian Yuan et al.",
+      "title": "Nutrients, Vol. 18, Pages 4253: Dietary Tryptophan Intake Relative to Requirements and Short Sleep Duration in an Exploratory Secondary Analysis of the uniHcos Study",
+      "abstract": "Background/Objectives: Dietary tryptophan and sleep have previously been investigated in uniHcos. This secondary analysis examined whether the association between estimated intake relative to requirements and short sleep duration departed from linearity. Methods: Cross-sectional data from 11,324 first-year students at 11 Spanish universities were analysed. Intake was estimated from 12 food groups and divided by a body-weight-based reference requirement of 4.5 mg/kg/day. Short sleep was defined as self-reported sleep &lt; 7 h/day (&le;6 h when recorded in whole hours), unlike the &le;7 h/day category used in the previous publication. Logistic models used quartiles, a linear term, natural cubic splines with three degrees of freedom, and an exploratory continuous segmented specification with a data-selected breakpoint at a ratio of 2. Results: Mean estimated intake was 692.40 mg/day and the mean intake-to-requirement ratio was 2.51. Adjusted quartile comparisons were not statistically significant. The spline modestly improved fit over the corresponding linear model (AIC: 10,820.73 vs. 10,822.92; likelihood-ratio p = 0.0452). In the extended-adjustment segmented model, the OR per one-unit increase was 0.757 (95% CI: 0.643&ndash;0.890) at ratios &le;2 and 1.011 (95% CI: 0.944&ndash;1.081) at ratios &gt; 2. Its comparison with the corresponding extended linear model yielded p = 0.0044; inference was conditional on the selected breakpoint. Conclusions: The analyses suggest a possible nonlinear association but do not provide independent confirmation of the previous uniHcos findings…",
+      "authors": "María Morales-Suárez-Varela, Isabel Peraita-Costa, Agustín Llopis-Gonzalez et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4241",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4253",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4240: Maternal Erythrocyte Fatty Acid Profiles in Pregnancy and Emotional and Behavioral Problems in Children at Age 5 Years",
-      "abstract": "Background/Objectives: Maternal fatty acid status may influence offspring neurodevelopment, but prospective biomarker evidence remains limited. We examined associations between maternal erythrocyte fatty acid profiles during pregnancy and offspring emotional and behavioral problems at age five. Methods: This prospective analysis included 420 mother&ndash;child pairs from the Yuexiu Birth Cohort. Maternal erythrocyte fatty acids were measured in pregnancy. Parents completed the Chinese version of the Strengths and Difficulties Questionnaire (SDQ) through structured interviews when their children were aged 5 years. Borderline and abnormal categories were combined and compared with the normal category. Multivariable generalized linear models evaluated individual fatty acids, ratios, and patterns identified by principal component analysis. Results: Compared with low groups, high stearic acid and arachidic acid groups had greater risk of hyperactivity/inattention (ORs [95% CIs]: 2.22 [1.09&ndash;4.53] and 3.21 [1.54&ndash;6.72], respectively). High docosapentaenoic acid (DPA) was associated with lower risk of hyperactivity/inattention (0.54 [0.30&ndash;0.96]), and high &alpha;-linolenic acid (ALA) with lower risk of low prosocial behavior (0.40 [0.20&ndash;0.76]). Selected n-6 polyunsaturated fatty acids (PUFAs) were positively associated with problems across several domains. A high n-6/n-3 ratio was associated with emotional symptoms, whereas a high linoleic acid/&alpha;-linolenic acid ratio was associated with hyperactivity/inattention and low prosocial behavior. A pattern cha…",
-      "authors": "Huixian Xie, Weixiao Liu, Weiyin Zhuang et al.",
+      "title": "Nutrients, Vol. 18, Pages 4252: Testing Generalizability and Construct Validity as a Function of Diet and Strain in the Fragile X Mouse Model",
+      "abstract": "Background/Objectives: Fragile X syndrome (FXS) is a neurodevelopmental disorder on the autism spectrum characterized by seizures, hyperactivity, sleep disturbances, intellectual disability and gastrointestinal problems. The best-validated preclinical model for the study of FXS is the fragile X messenger ribonucleoprotein 1 knockout (Fmr1KO) mouse, which is commonly generated in the C57BL/6J or the sighted FVB background strains. The objective of this paper is to compare the generalizability and construct validity of Fmr1KO phenotypes as a function of mouse strain and/or diet. Methods: The methods employed included audiogenic-induced seizures (AGS), 24/7 actigraphy, sleep electroencephalography (EEG), survival analysis, necropsy and brain magnetic resonance imaging (MRI). Diets tested included two chows (Teklad 2019 and Purina 5015) and two purified ingredient diets (matched casein and soy protein-based AIN-93G). Results: The findings indicated strain and diet-specific responses in AGS, actigraphy, mortality and necropsy findings. There were minimal differences in sleep EEG and brain MRI outcomes as a function of Fmr1 genotype or diet. Conclusions: Generalizability in Fmr1 mouse work was found regarding altered AGS sensitivity in response to genotype and diet, albeit seizures were more prevalent in FVB; hyperactivity at the dark/light transition in Fmr1KO male mice fed AIN-93G but not Purina 5015; and increased testes volume in Fmr1KO mice regardless of diet albeit AIN-93G/soy further increased testes weight. Sleep EEG and brain MRI were not associated with major difference…",
+      "authors": "Pamela R. Westmark, Maya Nebbia, Brian Corsiga et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4240",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04240/article_deploy/nutrients-18-04240-ag.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4239: A Multilayer-Validated Retrieval-Augmented Large Language Model Framework for Personalized Meal Recommendations in Type 2 Diabetes",
-      "abstract": "Background/Objectives: Personalized nutrition in adults with type 2 diabetes mellitus (T2DM) must consider glucose dynamics and comorbidities. Large language models (LLMs) may recommend meals without clinical grounding or explicit safety controls. This study developed and evaluated a retrieval-augmented LLM framework integrating glucose forecasting, clinical evidence retrieval, deterministic safety checks, and postprandial simulation. Methods: The Type 2 Diabetes Meal Recommendation Integrated Framework (T2D-MealRecIF) used demographics, clinical characteristics, current glucose, 30-, 60-, and 90-min forecasts, meal type, and activity to generate meals. Condition-aware retrieval selected clinical and nutritional guidance using comorbidities and predicted glucose trends. A deterministic Safety Layer screened candidates against glucose-aware carbohydrate limits, condition-specific rules, and food allergies. When all candidates failed, meals were regenerated under unchanged rules. Postprandial simulation compared approved meals. In 36 ShanghaiT2DM cases, GPT-5.6 Sol and Llama 4 Maverick were evaluated with and without T2D-MealRecIF (144 recommendations). Two blinded clinical nutrition experts independently rated clinical safety; glycemic, comorbidity, and nutritional appropriateness; clinical rationale quality; and practical and cultural feasibility on a five-point scale. Results: T2D-MealRecIF improved expert-rated glycemic appropriateness (+0.778; 95% CI [+0.556, +1.021]) and comorbidity appropriateness (+0.611; 95% CI [+0.389, +0.833]). Pooled effects (padj &lt; 0.001) and …",
-      "authors": "Rawan Alredaini, Maysoon Abulkhair, Hind Almisbahi et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4239",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4252",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },

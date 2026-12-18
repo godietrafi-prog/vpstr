@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18T07:36:36Z",
+  "updated": "2026-12-18T14:42:00Z",
   "items": [
+    {
+      "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
+      "abstract": "Since the beginning of the Israel–Gaza war in 2023, the monitoring of food aid in the Gaza Strip has been highly contested. Combining information on food shipments and local production, this study quantifies the monthly average per capita daily availability and consumption of food energy from October 2023 to September 2025.",
+      "authors": "Benjamin Davis, Stefania Di Giuseppe, Esther Heesemann et al.",
+      "published": "Dec 2026",
+      "feedName": "Nature Food",
+      "url": "https://www.nature.com/articles/s43016-026-01477-z",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01477-z/MediaObjects/43016_2026_1477_Fig1_HTML.png",
+      "screen": "left"
+    },
     {
       "title": "Food-relevant pathogens in wild meat markets are predominantly linked to local disease burdens in Central and West Africa",
       "abstract": "A survey of wild meat markets across ten African countries suggests that most food-relevant pathogen risks are local in scale, highlighting the need for improved surveillance and health monitoring.",
@@ -32,92 +42,92 @@
       "screen": "left"
     },
     {
-      "title": "Net-zero food systems in China are possible with moderate dietary shifts",
-      "abstract": "Food system decarbonization is often assumed to require major dietary change. However, a full supply chain analysis of China’s food system suggests that moderate dietary shifts, alongside supply-side mitigation measures and land-based carbon removal, can achieve net-zero emissions.",
-      "authors": "Lei Feng, Yi Gong, Haofeng Xu et al.",
-      "published": "Dec 2026",
-      "feedName": "Nature Food",
-      "url": "https://www.nature.com/articles/s43016-026-01478-y",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01478-y/MediaObjects/43016_2026_1478_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Trypsin hydrolysis-assisted amyloid fibrillation of β-lactoglobulin reduces allergenicity, improves functional properties, and modulates gut microbiota in sensitized mice",
+      "title": "Unveiling the potential of atmospheric pressure discharge for plum juice treatment: applications for its functionality and biosafety",
       "abstract": "",
-      "authors": "Chen Chen, Lidong Pang, Ming Liu et al.",
+      "authors": "Martyna Kepska, Pawel Pohl, Angelika Nowak et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626047849?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048430?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Sensomics-guided identification and sensory validation of key odorants in flaxseed and cold- and hot-pressed flaxseed oils",
+      "title": "Comparison of the soluble eggshell membrane prepared by gradient subcritical water extraction and enzymatic hydrolysis: Composition, antioxidant and cytoprotective activities",
       "abstract": "",
-      "authors": "Langyue Fan, Mingke Tian, Hongyu Tian et al.",
+      "authors": "Jiashuo Lyu, Kaipeng Cai, Yuting Zhao et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048727?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048466?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Light brining accelerates oxidative changes in semi-dried tilapia ( Oreochromis niloticus ) fillets: Lipidomics insights into the interplay between protein oxidation and lipid peroxidation",
+      "title": "Towards sustainable food innovation: Nutritional and elemental profiling of side-streams from sunflower, rapeseed & sea buckthorn oilseed for novel dietary applications",
       "abstract": "",
-      "authors": "Zilan Feng, Yi Liu, Ruimin Zhang et al.",
+      "authors": "Isabel Bastardo-Fernández, Alina Culetu, Mihaela Multescu et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048594?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048375?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Elucidation of muscle maturation-associated quality development in cultured meat using a gelatin-based porous scaffold system",
+      "title": "Potential of NIR spectroscopy for rapid sugar quantification in strawberry: Validation against HPLC across diverse genotypes",
       "abstract": "",
-      "authors": "Doo Yeon Jung, Hyun Jung Lee, Young-Seung Lee et al.",
+      "authors": "Ebru Kafkas, Hilmi Eriklioglu, Doğan Ergün et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S030881462604834X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048569?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Linking vinegar adulteration mechanisms to molecular traceability using endogenous fingerprints and acetic-acid isotope signatures",
+      "title": "Phenylethanoid glycosides from Cistanche deserticola as functional food ingredients: Processing stability, matrix interactions, delivery systems, and microbiota-dependent biotransformation",
       "abstract": "",
-      "authors": "Yuxuan Du, Rong Zhang, Wei Jia",
+      "authors": "Xuan Ma, Kejing Yan, Pengyu Zhu et al.",
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007855?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007818?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Interfacial activity of food-derived amyloid fibrils: Structure-interface-function relationships, regulatory strategies, and applications in multiphase food systems",
+      "title": "Microbial-driver claims in food-associated microbiomes: an evidence framework from computational prioritization to process validation",
       "abstract": "",
-      "authors": "Jilong Wang, Wenqi Yin, David Julian McClements et al.",
+      "authors": "Zhuangzhi Li, Jieqi Mao, Yaojia Shen et al.",
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007983?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007806?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Food gels in oral processing: Structural evolution, dynamic perception, and multimodal characterisation",
+      "title": "Cassava leaves as an alternative protein source: Integrating sustainability, safety and global protein demand",
       "abstract": "",
-      "authors": "Xinyi Lu, Jianshe Chen, Jing Xu et al.",
+      "authors": "Milad Hadidi, Rodrigo Ledesma-Amaro",
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008010?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008071?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "How novel food technologies will define food ingredients and food products in 2036: A commentary from the future foods workshop",
+      "title": "AI-enabled food spatial flavor metabolomics: From spatial representations to mechanistic hypotheses and sensory validation",
       "abstract": "",
-      "authors": "Lutz Grossmann",
+      "authors": "Zirui Guo, Yunhan Duan, Ting Meng et al.",
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008022?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008046?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Who values what in herbal teas? A consumer segmentation approach based on latent constructs and cluster analysis",
+      "abstract": "",
+      "authors": "Roberto Carbone, Daniela Spina, Mario D'Amico et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003721?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -148,16 +158,6 @@
       "published": "Apr 2027",
       "feedName": "Food Quality & Preference",
       "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003708?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Beyond aesthetics: The impact of informational and emotional communication on consumer acceptance of suboptimal food in real-world retail",
-      "abstract": "",
-      "authors": "Benedikt Jahnke, Ronja Hueppe, David Kilian",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S095032932600371X?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -202,6 +202,16 @@
       "screen": "left"
     },
     {
+      "title": "The trade-off between food safety and sustainability in the utilization of agroindustrial waste and wastewater within a circular economy framework",
+      "abstract": "Driven by the need to reduce global greenhouse gas emissions, minimise food loss, and achieve the Sustainable Development Goals (SDGs), integrating agricultural waste and wastewater into circular agri-food systems presents a fundamental trade-off between environmental sustainability and food safety. While valorising side-streams and adopting recycled water advance zero-waste goals, these practices introduce significant biological hazards—including microbial, viral, parasitic, fungal, and prion agents—alongside chemical contaminants such as heavy metals, mycotoxins, pesticide residues, and antimicrobial resistance genes. Importantly, persistent chemical hazards in valorised by-products directly reflect intensive primary production practices, which simultaneously drive ecosystem degradation and pollinator declines at the farm level. Mitigating these risks requires integrated processing strategies, comprising thermal treatments, anaerobic digestion, and advanced oxidation techniques, complemented by real-time monitoring via digital tools like artificial intelligence, Internet of Things sensors, and bioassays. Aligning composite safety indicators with robust regional governance frameworks should ensure that emerging circular models—such as insect farming and soilless agriculture—protect public and ecosystem health under a unified One Health paradigm, establishing food safety as a non-negotiable threshold for true agricultural sustainability.",
+      "authors": "Lucía Brelis, Rocío Corfield, Verónica Busch et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2008618",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Comparative growth modeling of three major foodborne pathogens using ComBase: single-pathogen versus multi-pathogen prediction and transferability across food matrices",
       "abstract": "IntroductionFoodborne diseases caused by Escherichia coli, Salmonella spp., and Listeria monocytogenes threaten public health. Although ComBase-based machine-learning models exist for individual and multiple pathogen groups, it remains unclear whether pooling data across pathogens improves predictive performance over single-pathogen models and how well culture-medium-trained models transfer to food matrices.MethodsCulture-medium records for E. coli, Salmonella spp., and L. monocytogenes/innocua (3,368 growth curves) were used to develop single-pathogen and multi-pathogen models using ridge regression, Random Forest, and XGBoost. Viable cell counts were predicted from temperature, pH, water activity, initial cell count, and time. Models were evaluated using five-fold curve-level cross-validation. A food dataset (1,193 growth curves, 13 food categories) was excluded from fitting and tuning and used to evaluate them.ResultsIn culture-medium cross-validation, multi-pathogen Random Forest and XGBoost models achieved RMSE of 0.95–1.26 (R2 0.68–0.83). Application to food without retraining increased RMSE by 0.325–0.647 versus curve-level cross-validation and reduced R2 to 0.23–0.48, but RMSE differences versus listed-source cross-validation were −0.161 to 0.225. Compared with single-pathogen models, multi-pathogen models reduced RMSE by 0.119–0.320 for Salmonella spp. and E. coli, the two groups with fewer culture-medium records, but provided no clear improvement for L. monocytogenes/innocua. Six of 11 interpretable pathogen–food combinations showed evidence of systematic bias, wi…",
       "authors": "Soo Jin Kong, Ki Sun Yoon",
@@ -222,22 +232,32 @@
       "screen": "left"
     },
     {
-      "title": "Chemical safety of sustainable food contact materials: a perspective",
-      "abstract": "To mitigate the negative impact of the growing and intensive use of food packaging on the environment, the European Union has adopted plans and policies aimed at waste reduction, reuse, and recycling. These initiatives support both the incorporation of recycled content and the development of innovative, environmentally friendly materials. Alongside these sustainability measures, chemical safety remains of utmost importance, particularly for food contact materials. This perspective presents an overview of the challenges posed by bio-based and biodegradable polymers, recycled, and reusable food contact materials, as well as the current approaches used to assess their chemical safety.",
-      "authors": "Ana Rodríguez Bernaldo de Quirós",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2044715",
-      "image": "",
-      "screen": "left"
-    },
-    {
       "title": "Critical evaluation of the consequences of sonication assisted extraction on the quality of microalgal lipids",
       "abstract": "Microalgae have emerged as an important source of lipids, most importantly the functional lipids like eicosapentaenoic acid, docosahexaenoic acid, and α-linolenic acid that are increasingly used in formulation of functional food products. However, selection of lipid extraction technology plays a key role in determining the quality and quantity of the extracted microalgal lipids. In recent years, the sonication-based extraction technology has attracted the attention due to its process intensification effects. The series of cavitational events occurring in the sonication extraction process intensifies the yield (%) and significantly reduces the extraction time as compared with the conventional extraction process. However, the process of Sonolysis occurring as a result of acoustic cavitation generates free radicals that oxidizes the PUFAs thereby reducing the quality of extracted lipids. The present review thoroughly evaluates the correlation between acoustic cavitation and the radical formation, while systematically integrating the impact of ultrasound functional parameters on the quantity and quality of extracted lipids. By bridging together, the two perspectives of efficiency of extraction process and the oxidative stability of extracted lipids, the review identifies process parameters and the strategies to maintain the quality of extracted lipids without affecting the yield (%). The review further highlights the industry scale reactors design and the scale-up considerations for the extraction of microalgal lipids at the industrial scale.",
       "authors": "Dheeraj Kumar, Harsh B. Jadhav, Shivani Sharma et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
       "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2016281",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "A PslG glycoside hydrolase-engineered bacteriophage enhances Pseudomonas aeruginosa biofilm removal and limits its colonization of refrigerated silver pomfret",
+      "abstract": "",
+      "authors": "Kairui Zhao, Chan Zhang, Xin Fang et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003692?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Dual omics-based integrated analysis of the regulatory mechanisms of TrlaeA in oxidative stress, cell membrane integrity, secondary metabolism, and pathogenicity of Trichothecium roseum",
+      "abstract": "",
+      "authors": "Qili Liu, Xiaobin Xu, Haijiao Chai et al.",
+      "published": "Apr 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003680?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -262,23 +282,23 @@
       "screen": "left"
     },
     {
-      "title": "Two-year survival kinetics of Salmonella and STEC on dried apple products: Effects of storage and product factors, Weibull modeling, and surrogate evaluation",
+      "title": "Diversity and relationships of agronomic traits, glucosinolate profiles, and nutritional quality in tuber mustard germplasm",
       "abstract": "",
-      "authors": "Mei-Jun Zhu, Mengqian Hang",
-      "published": "Apr 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003643?dgcid=rss_sd_all",
-      "image": "",
+      "authors": "Hongmei Di, Zhongrong Guan, Ling Rao et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01337-x",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01337-x/MediaObjects/41538_2026_1337_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Near-identical Listeria monocytogenes ST8 strains in unrelated Norwegian salmonid slaughter plants challenge SNP-based source attribution",
+      "title": "Processing-sensitive antioxidant-associated metabolites reveal compositional divergence between virgin and refined camellia oils",
       "abstract": "",
-      "authors": "Cecilie Smith Svanevik, Bjørn Tore Lunestad, Julia E. Storesund",
-      "published": "Apr 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003631?dgcid=rss_sd_all",
-      "image": "",
+      "authors": "Luyao Wang, Qingyang Li, Jiarong She et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01281-w",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01281-w/MediaObjects/41538_2026_1281_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -299,26 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01366-6",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01366-6/MediaObjects/41538_2026_1366_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Infant-derived Bifidobacterium pseudocatenulatum restores intestinal maturation and oral antigen tolerance in suckling IUGR rat offspring",
-      "abstract": "",
-      "authors": "Zhao Zhang, Yanchen Liu, Fanhua Kong et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01285-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01285-6/MediaObjects/41538_2026_1285_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Physicochemical and flavoromics profiles of different hot-boned beef cuts for Cantonese-style hotpot",
-      "abstract": "",
-      "authors": "Haojie Yu, Xiaoran Wang, Bo Zou et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01307-3",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01307-3/MediaObjects/41538_2026_1307_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,6 +362,16 @@
       "screen": "left"
     },
     {
+      "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
+      "abstract": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key component is a specially designed wide-angle deceleration lens that reduces electron kinetic energy to 1/50 of its initial value with fully corrected spherical aberration.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/electrons.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Scientists measure the changing aroma of Christmas trees",
       "abstract": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
       "authors": "",
@@ -389,16 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-path-autonomy-air-free-laboratory.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/navigating-the-path-to.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "No more mixing by hand: Standard solution puts 14 amino acids in one bottle",
-      "abstract": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a new standard solution containing a mixture of 14 amino acids, key markers of nutrition and metabolism, in phosphate-buffered saline (PBS) and has begun supplying it in earnest. The results were published in Journal of Chromatography A.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-standard-solution-amino-acids-bottle.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/no-more-mixing-by-hand.jpg",
       "screen": "right"
     },
     {
@@ -442,6 +442,26 @@
       "screen": "right"
     },
     {
+      "title": "Scientists reveal the hidden cost of losing weight too quickly",
+      "abstract": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "image": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
+      "screen": "right"
+    },
+    {
+      "title": "A few days of high-fat eating could fuel inflammation for weeks",
+      "abstract": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+      "image": "https://www.sciencedaily.com/images/1920/towering-triple-decker-burger-chicken-wings-and-french-fries.webp",
+      "screen": "right"
+    },
+    {
       "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
       "abstract": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
       "authors": "",
@@ -462,26 +482,6 @@
       "screen": "right"
     },
     {
-      "title": "The secret to a longer life may involve less protein, not fewer calories",
-      "abstract": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-      "image": "https://www.sciencedaily.com/images/1920/woman-holding-birthday-cake-for-100-year-old.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "abstract": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-      "image": "https://www.sciencedaily.com/images/1920/alzheimers-vs-healthy-brain-hemisphere.webp",
-      "screen": "right"
-    },
-    {
       "title": "A pilot feeding trial and willingness to consume quality protein maize in Chivara EPA, Dowa district, Malawi",
       "abstract": "This study was conducted to assess the feasibility and willingness to consume (WTC) levels of a quality protein maize (QPM) variety. The feeding trial used a community-led complementary feeding and learning sessions (CCFLS) model to determine the feasibility of feeding undernourished children QPM porridge, while the WTC tests used a cross-sectional research design to examine the situation at a single point in time. Results showed no significant differences between the initial body weight (7,480 ± 1121.31 g and 8,140 ± 1680.74 g), initial body mid-upper-arm circumference (MUAC) (119.7 ± 3.77 mm and 122.8 ± 2.94 mm), initial weight-for-height Z-scores (WHZ) (−1.2 ± 0.63 and −0.9 ± 0.88), final WHZ (−0.4 ± 0.7 and −0.1 ± 0.32), final body weight (7,970 ± 1208.35 g and 8,810 ± 1712.34 g), total body weight gain at 12 days (490 ± 255.82 g and 670 ± 279.09 g), average daily weight gain (40.83 ± 21.32 g/d and 55.83 ± 23.26 g/d), total MUAC gain at 12 days (5.7 ± 2.31 mm and 8 ± 4.37 mm), and average daily MUAC gain (0.48 ± 0.19 mm and 0.66 ± 0.36 mm) for the QPM and conventional maize porridge groups, respectively. However, the findings show a significant difference in the final body MUAC between the QPM-fed group (125.4 ± 3.03 mm) and the conventional maize-fed group (130.8 ± 5.20 mm) (p < 0.05). The findings also show that all (100%) of the caregivers of children under five years old cumulatively showed willingness to consume QPM porridge. There were no significant differences between caregivers who preferred QPM porridge and those who preferred conventional maize porridge. Ther…",
       "authors": "Victor Munkhuwa, Chimwemwe Chilenga, Agnes Mbachi Mwangwela et al.",
@@ -492,73 +492,73 @@
       "screen": "right"
     },
     {
-      "title": "Marital transitions and long-term changes in protein-rich food consumption among middle-aged and older adults: a systematic review of prospective evidence",
-      "abstract": "BackgroundOlder adults face high risks of sarcopenia and malnutrition. Marital transitions profoundly alter daily routines in older adulthood, yet prospective evidence on their associations with changes in protein-rich food consumption remains limited.MethodsFive bibliographic databases (Medline, Embase, Scopus, CINAHL, and ProQuest) were searched until January 2026 for longitudinal studies assessing changes in marital status or living arrangement in relation to changes in protein intake among middle-aged and older adults. Study quality was assessed and data were narratively analyzed. Review registration was in PROSPERO (CRD42024506939).ResultsOf the 9,264 deduplicated records screened, 79 full-text articles were assessed for eligibility, and three studies met all inclusion criteria. All included studies were rated medium quality. Despite searching “living arrangements,” prospective evidence is exclusively limited to marital transitions. Among aging women, becoming widowed and remaining unmarried were consistently associated with reduced intake of specific protein-rich foods (by half a serving or more per week of red meat) or combined protein-rich foods. Conversely, results for men were mixed and highly dependent on transition subtype and protein origin.ConclusionThere is limited prospective evidence on marital transitions and changes in protein-rich food consumption among middle-aged and older adults. Available findings suggest that loss and chronic absence of partnership may be associated with modest reductions in certain protein-rich foods, particularly among women. Furt…",
-      "authors": "Sanaz Mehranfar, Jasmine Lam, Mira Sehgal et al.",
+      "title": "The association between pre-pregnancy food addiction and depressive symptoms during pregnancy and the postpartum period: a cross-sectional study",
+      "abstract": "BackgroundExcessive reliance on high-sugar and high-fat foods may contribute to the development of food addiction (FA), which is closely associated with depressive symptoms. Pregnancy and the postpartum period represent a vulnerable stage for maternal mental health, during which depressive symptoms are common. However, evidence regarding the association between pre-pregnancy FA and depressive symptoms during this period remains limited. This study aimed to investigate the association between pre-pregnancy FA and depressive symptoms among pregnant and postpartum women in rural South China.MethodsA cross-sectional study was conducted among 844 pregnant and postpartum women in rural South China. Pre-pregnancy FA and depressive symptoms were assessed using the modified Yale Food Addiction Scale 2.0 (mYFAS 2.0) and Edinburgh Postnatal Depression Scale (EPDS), respectively. Multivariable linear and logistic regression models were used to examine the associations between pre-pregnancy FA and depressive symptoms. Sensitivity and stratified analyses were further conducted to assess the robustness and heterogeneity of the findings.ResultsAmong 844 participants, 19.7% screened positive for depressive symptoms. In the fully adjusted model, participants in the highest mYFAS 2.0 score quintile group (Q5) had higher EPDS score (β = 1.95, 95% CI: 1.05–2.84) and a greater likelihood of screening positive for depressive symptoms (OR = 2.90, 95% CI: 1.54–5.49) than those in Q1 group. Sensitivity analyses using an alternative EPDS cutoff and mYFAS 2.0 score tertiles yielded broadly consistent …",
+      "authors": "Menglu Qiu, Qin Zhang, Xiaofang Lin et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1940347",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2006395",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "A serum polyunsaturated fatty acid panel identifies a systemic desaturation bottleneck and provides hypothesis-generating nutritional insights in treatment-naïve colorectal cancer",
-      "abstract": "Background and aimsColorectal cancer (CRC) is tied to dietary lipids and chronic inflammation, yet the circulating polyunsaturated fatty acid (PUFA) profile of untreated patients remains poorly defined. We investigated whether a serum-free PUFA profile measured by liquid chromatography–tandem mass spectrometry (LC–MS/MS) identifies a mechanistically meaningful signature that adds diagnostic information beyond carcinoembryonic antigen (CEA).MethodsWe enrolled 48 patients with histopathologically confirmed, treatment-naïve CRC and 50 healthy controls of similar age and sex. Using a validated isotope-dilution LC–MS/MS assay in positive-electrospray multiple-reaction-monitoring mode after two-step derivatization, we quantified six PUFAs: linoleic acid (LA), γ-linolenic acid (GLA), arachidonic acid (AA), α-linolenic acid (ALA), eicosapentaenoic acid (EPA), and docosahexaenoic acid (DHA). We then compared groups and effect sizes, estimated Spearman correlations, and performed logistic regression and receiver-operating-characteristic (ROC) analyses. We internally validated the six-PUFA panel—built by multivariable logistic regression—by leave-one-out cross-validation (LOOCV), with bootstrap confidence intervals (CIs).ResultsThe CRC group displayed a coherent pattern: the 18-carbon precursors accumulated, whereas long-chain products fell. Specifically, LA, GLA, and ALA were higher, but AA, EPA, and DHA were lower than in controls (Cohen’s |d| = 0.47–1.44; all p ≤ 0.022). The ω-6/ω-3 ratio was also clearly elevated (19.07 ± 2.85 vs. 15.68 ± 2.26; p < 0.001). Individual fatty acids g…",
-      "authors": "Qi Wang, Xuemei Ruan, Shuo Ma et al.",
+      "title": "Clinical nutrition during neoadjuvant therapy for gastric cancer: preserving host reserve to support treatment deliverability and preoperative fitness",
+      "abstract": "Neoadjuvant therapy has become an increasingly important component of curative-intent treatment for locally advanced gastric cancer, extending the interval between diagnosis and gastrectomy into a period during which nutritional and functional reserve may deteriorate. Nutritional care in this setting should therefore move beyond static assessment of body weight, serum biomarkers, or malnutrition at a single time point. This narrative review examines nutritional vulnerability before and during neoadjuvant therapy, longitudinal assessment strategies, nutritional and multimodal interventions, and the emerging links between host reserve, treatment deliverability, and preoperative fitness. Distinct from prior reviews, the present synthesis organizes the evidence around longitudinal host-reserve trajectories and the linked domains of treatment delivery and multidimensional preoperative fitness across the neoadjuvant pathway. Current evidence indicates that changes in dietary intake, skeletal muscle, adipose tissue, strength, and physical performance are heterogeneous and may not occur in parallel. Accordingly, assessment should integrate nutritional risk screening, characterization of intake and symptom burden, objective evaluation of body composition and function when feasible, and repeated reassessment across the treatment course. Nutritional intervention should be needs-based and progressively intensified, ranging from dietary counseling and oral nutritional supplements to enteral or parenteral nutrition when clinically indicated, with integration into multimodal prehabilitati…",
+      "authors": "Na Li, Penghui Liu, Jiwu Guo et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2022881",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2000960",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Oat β-glucan attenuates high-fat diet-induced obesity in association with jejunal epithelial remodeling and gut microbiota alterations in mice",
-      "abstract": "IntroductionObesity is closely associated with gut microbiota dysbiosis and intestinal dysfunction. However, the effects of dietary bioactive compounds on small-intestinal epithelial homeostasis remain insufficiently understood. This study investigated the effects of oat β-glucan (OBG) on high-fat diet (HFD)-induced obesity, focusing on jejunal epithelial proliferation–differentiation homeostasis and its associations with gut microbiota composition and microbial metabolites.MethodsEighteen male C57BL/6J mice were randomly assigned to three groups (n = 6 per group): a low-fat diet (LFD) group, an HFD group, and an HFD group supplemented with OBG (200 mg/kg body weight/day) for 12 weeks. Metabolic parameters, tissue morphology, jejunal epithelial proliferation and differentiation, gut microbiota composition, and fecal short-chain fatty acids (SCFAs) were assessed using biochemical assays, histological and immunofluorescence staining, quantitative real-time PCR, 16S rRNA gene sequencing, and gas chromatography–mass spectrometry.ResultsOBG supplementation reduced HFD-induced body weight gain by 37.5% and improved glucose tolerance and serum lipid profiles. OBG also alleviated hepatic injury and lipid accumulation, reduced white adipocyte hypertrophy and brown adipose tissue lipid deposition, and improved the expression of genes associated with lipid metabolism and thermogenesis. Notably, OBG attenuated HFD-induced jejunal crypt hyperplasia and excessive epithelial proliferation, as evidenced by reduced crypt depth, fewer EdU-positive cells, and decreased expression of prolifera…",
-      "authors": "Zhichao Chen, Xiaoyue Bai, Yizhi Jing et al.",
+      "title": "Comparative characterization and anti-photoaging activities of low-molecular-weight collagen peptides from jellyfish, cod skin, and bovine bone",
+      "abstract": "BackgroundUV-induced photoaging is associated with oxidative stress, reduced skin hydration, and deterioration of dermal collagen. However, the functional differences among collagen peptides derived from different raw materials remain insufficiently characterized under comparable molecular-weight conditions. Therefore, this study compared the protective effects of collagen peptides from different sources against UV-induced skin photoaging.MethodsEnzymatically prepared collagen peptides from jellyfish, cod skin, and bovine bone were evaluated in a UV-exposed mouse model. Fractions below 1 kDa from all three sources were investigated, together with an additional 1-3 kDa fraction from jellyfish. Skin hydration, hyaluronic acid content, antioxidant enzyme activities, malondialdehyde levels, and histological changes were assessed to evaluate their protective effects.ResultsTopical application of 1% jellyfish collagen peptides below 1 kDa increased skin moisture to 67.83 ± 0.36%, compared with 55.72 ± 0.89% in the UV-exposed model group and 68.24 ± 0.56% in non-irradiated controls. Treatment with 0.5% cod skin peptides below 1 kDa increased skin hyaluronic acid content to 25.71 ± 0.15 µg/mg, compared with 21.22 ± 0.21 µg/mg in the model group. Peptide treatments also showed source-dependent improvements in antioxidant enzyme activities and collagen-related histological features, although malondialdehyde responses varied among treatments.ConclusionsThe findings indicate that the biological source of collagen peptides, in addition to molecular-weight range, may influence their func…",
+      "authors": "Yu Tao, Jianwei Yu, Zhengyang Liu et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2021653",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2002230",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4266: Environmental and Dietary Metal Exposure in Neurodegeneration: Epigenomic and Transcriptomic Mechanisms",
-      "abstract": "Background and Objectives: Dietary and environmental exposure to non-essential and essential metals has been implicated in neurodegenerative diseases including Alzheimer&rsquo;s disease (AD), Parkinson&rsquo;s disease (PD), and amyotrophic lateral sclerosis (ALS). Recent reviews have addressed environmental toxins and DNA methylation in these diseases, the epigenetic mechanisms of heavy-metal neurotoxicity, and the cumulative effects of metal mixtures across neurodegenerative diseases. However, the present review is narrower in exposure class, being restricted to metals reaching the body through the food supply and routine environmental contact, and broader in molecular layer, integrating transcriptomic with epigenomic evidence rather than DNA methylation alone. This review synthesizes epidemiological and experimental evidence on epigenomic and transcriptomic alterations associated with metals encountered through food and environmental exposures, with a specific emphasis on neurodegenerative processes. Methods: PubMed and Scopus were searched to locate primary epidemiological and experimental studies that were published between January 2010 and June 2026. Eligible articles went beyond proteomic outcomes to examine more upstream, neurologically relevant epigenomic and transcriptomic alterations induced by metals. Results: Thirty studies met the inclusion criteria. Evidence was concentrated in AD (nine studies), whereas PD and ALS were each represented by a single disease-specific study, and the remaining studies addressed general neurotoxic or neuroprotective pathways. Lead …",
-      "authors": "Michael M. Schmidt, Aneela Abedin, Khalid M. Khan et al.",
+      "title": "Nutrients, Vol. 18, Pages 4282: Beyond Antioxidants: Phytochemicals in Cardiometabolic Disease Through the Gut Microbiota–Epigenetic–Senescence–Inflammasome Axis",
+      "abstract": "Cardiometabolic diseases, including obesity, type 2 diabetes mellitus (T2DM), metabolic dysfunction-associated steatotic liver disease (MASLD), and cardiovascular diseases (CVDs), represent a major global health burden. Their pathogenesis involves interconnected processes, including oxidative stress, chronic inflammation, gut microbiota dysbiosis, epigenetic alterations, and cellular senescence. Phytochemicals, naturally occurring bioactive compounds found in plant-derived foods, have traditionally been studied for their antioxidant properties. However, emerging evidence suggests that their effects extend beyond free-radical scavenging and involve the modulation of interconnected molecular pathways. This review explores the potential role of phytochemicals in cardiometabolic health, focusing on the gut microbiota&ndash;epigenetics&ndash; senescence&ndash;inflammasome axis. Phytochemicals interact bidirectionally with the gut microbiota, influencing microbial composition, intestinal barrier integrity, and the production of bioactive metabolites, including short-chain fatty acids. These interactions may affect epigenetic regulation, inflammatory signaling, and cellular senescence. Particular attention is given to the senescence-associated secretory phenotype and its interplay with inflammasome activation, especially the NLRP3 inflammasome, which may contribute to chronic inflammation and metabolic dysfunction. Nevertheless, clinical translation remains challenging because of differences in bioavailability, interindividual variability in gut microbiota composition, and the pre…",
+      "authors": "Katarzyna Zalewska, Barbara Zalewska, Antoni Staniewski et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4266",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04266/article_deploy/html/images/nutrients-18-04266-ag-550.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4265: Eating Behavior, Physical Activity, and Body Image in Context",
-      "abstract": "This Special Issue brings together nine studies and reviews on eating disorders, physical activity, and body image [...]",
-      "authors": "Antonio Cepeda-Benito",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4265",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4282",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4264: Nutrition, Exercise and Fatigue: The Role of Nutritional Strategies in Optimising Recovery and Performance",
-      "abstract": "Exercise-induced fatigue is a complex physiological phenomenon characterised by a reduction in the capacity to generate or maintain the required force, power or exercise intensity [...]",
-      "authors": "Govindasamy Balasekaran, Myriam Guerra-Balic, Yew Cheo Ng",
+      "title": "Nutrients, Vol. 18, Pages 4281: Caffeinated Chewing Gum as a Countermeasure to Post-Nap Impairments Consistent with Sleep Inertia Following a 90-Min Afternoon Nap Opportunity in Physically Active Men: A Randomized Four-Condition Crossover Trial",
+      "abstract": "Background/Objectives: Long naps can induce sleep inertia. We examined whether 300 mg of caffeine delivered as gum attenuates post-nap sleepiness and impairments in readiness, vigilance, and physical performance after a 90-min nap opportunity. Methods: Eighteen physically active men were randomized to partially counterbalanced sequences of four crossover conditions: no-nap placebo (SC), no-nap caffeine (SC+Caf), nap placebo (Nap), and nap caffeine (Nap+Caf). Participants were blinded to gum type but not nap allocation. Gum was chewed 15&ndash;30 min after awakening or the end of rest. Primary outcomes were Psychomotor Vigilance Task (PVT) mean reaction time (RT), handgrip strength (HGS), and countermovement jump (CMJ) height. Stanford Sleepiness Scale (SSS) scores, readiness, and PVT lapses were also assessed. Blocks began 30 and 60 min after awakening or rest. Data were analyzed using repeated-measures factorial models. Results: Nap impaired all primary outcomes relative to SC in the first block. After post hoc Holm adjustment across six outcomes, Nap &times; Caffeine interactions were significant for SSS and PVT RT (both p &lt; 0.001), but not for other outcomes (p &ge; 0.170). In the first block, compared with Nap, Nap+Caf reduced PVT RT by 19.06 ms (p &lt; 0.001) and increased HGS by 1.95 kg (p = 0.005) and CMJ height by 2.63 cm (p &lt; 0.001). SSS scores and PVT RT were lower in Nap+Caf than in Nap in both blocks (all p &lt; 0.001). Conclusions: Caffeinated gum attenuated post-nap sleepiness and PVT RT slowing. Nap-specific benefits for readiness and physical performan…",
+      "authors": "Ali Abdelkafi, Achraf Ammar, Haitham Jahrami et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4264",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4281",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4263: Low-Concentration Fructose Alleviates DSS-Induced Colitis in Mice via Modulating the miR-155/PTEN/Akt/mTOR Signaling Axis",
-      "abstract": "Background/Objectives: Excessive fructose consumption is associated with intestinal inflammation, whereas the effects of low-concentration fructose remain unclear. Methods: Here, a DSS-induced acute colitis mouse model was used to evaluate the protective effect and possible mechanisms of low-concentration fructose. Results: Fructose attenuated DSS-associated body-weight loss without affecting glucose tolerance or body growth, whereas colon length and DAI scores did not differ significantly between the DSS and fructose groups. Fructose also reduced pro-inflammatory cytokines and enhanced intestinal barrier integrity by upregulating ZO-1, MUC2, and Occludin. Fructose also reshaped gut microbiota composition, altering the relative abundance of several bacterial taxa. Mechanistically, fructose intervention was associated with reduced miR-155 expression, restored PTEN expression, inhibited Akt/mTOR phosphorylation, and normalized the Th17/Treg cell ratio. Spearman correlation analysis further showed that Akkermansia abundance was associated with barrier-related markers and miR-155/PTEN/Akt/mTOR signaling. Conclusions: These findings suggest that low-concentration fructose alleviates DSS-induced colitis in association with gut microbiota remodeling and miR-155/PTEN/Akt/mTOR signaling regulation.",
-      "authors": "Yibang Zhang, Weiheng Kong, Xuexue Zhang et al.",
+      "title": "Nutrients, Vol. 18, Pages 4279: Beyond Self-Reported Mediterranean Diet Adherence: Emerging Biomarkers, Metabolomic Signatures, and Cardiometabolic Risk",
+      "abstract": "Self-reported dietary instruments remain central to assessing Mediterranean diet adherence, but their limitations have encouraged the use of nutritional biomarkers and metabolomic signatures. This narrative review examines human evidence across food-derived compounds, microbial metabolites, circulating lipids, and other endogenous pathways. It distinguishes dietary-exposure validity, questionnaire concordance, functional plausibility, and prognostic relevance, because evidence supporting one use does not establish the others. Hydroxytyrosol conjugates, urolithins, citrus betaines, tartaric acid, and marine fatty-acid-related lipids can indicate selected dietary components, although their interpretation depends on sampling time, alternative food sources, microbial metabolism, and host handling. Endogenous lipid and amino-acid profiles more often reflect metabolic response or disease susceptibility. Multimetabolite signatures have shown questionnaire concordance and controlled-diet discrimination, although reported correlations, classification performance, and disease associations are not directly comparable across studies. Several signatures have been tested in independent populations; others remain exploratory, and overlap with other healthful diets limits Mediterranean specificity. Current evidence supports complementary use of biomarkers and dietary questionnaires in research. Combining repeated dietary assessment with a smaller exposure panel is a hypothesis requiring joint validation, rather than an established optimal strategy. Priorities include chemical confirmation,…",
+      "authors": "Joško Božić, Roko Šantić, Željka Karin et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4263",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4279",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4280: Ejiao Pretreatment Is Associated with Altered Hematopoietic Responses, Gut Microbiota Composition and Bile Acid Profiles Following Acute Poly(I:C) Challenge",
+      "abstract": "Hematopoiesis is essential for host health, as it continuously generates blood and immune cells required for tissue homeostasis and immune defense. Infections and inflammatory stimuli, including viral-like inflammatory challenges, may disrupt hematopoietic homeostasis and induce stress hematopoiesis, thus impairing hematopoietic function when sustained over prolonged periods. This study explored the potential of Ejiao, a collagen-derived food product rich in proteins and peptides, to modulate inflammatory and hematopoietic responses. A Poly(I:C)-induced acute inflammation model was established in male C57BL/6J mice to evaluate the effects of Ejiao pretreatment on hematopoiesis, immune responses, and gut microbiota metabolism. Results showed that Ejiao pretreatment was associated with lower frequencies of selected hematopoietic stem and progenitor cell (HSPC) subsets during early inflammatory stress and less pronounced bone marrow histological alterations. The administration of Ejiao also modulated systemic and gut-associated immune responses, including lower serum IL-6 levels and altered immune cell populations. Gut microbiota and metabolomic analyses revealed that Ejiao was associated with increased secondary bile acid concentrations in intestinal contents, accompanied by higher relative abundances of specific bacterial taxa, including Christensenella, Roseburia, and members of the Lachnospiraceae family. These findings suggest that Ejiao pretreatment may modulate inflammation-associated hematopoietic alterations, potentially via the gut microbiota&ndash;bile acid&ndash;im…",
+      "authors": "Sherlyn Sze Ning Koay, Zhenghuan Yang, Qin Feng et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4280",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04280/article_deploy/html/images/nutrients-18-04280-ag-550.jpg",
       "screen": "right"
     },
     {
@@ -782,46 +782,6 @@
       }
     },
     {
-      "title": "New Analytical Approach to Quinolizidine Alkaloids and Their Assumed Biosynthesis Pathways in Lupin Seeds",
-      "abstract": "Alkaloids play an essential role in protecting plants against herbivores. Humans can also benefit from the pharmacological effects of these compounds. Plants produce an immense variety of structurally different alkaloids, including quinolizidine alkaloids, a group of bi-, tri-, and tetracyclic compounds produced by Lupinus species. Various lupin species produce different alkaloid profiles. To study the composition of quinolizidine alkaloids in lupin seeds, we collected 31 populations of two wild species native to Israel, L. pilosus and L. palaestinus, and analyzed their quinolizidine alkaloid contents. Our goal was to study the alkaloid profiles of these two wild species to better understand the challenges and prospective uses of wild lupins. We compared their profiles with those of other commercial and wild lupin species. To this end, a straightforward method for extracting alkaloids from seeds and determining the quinolizidine alkaloid profile by LC–MS/MS was developed and validated in-house. For the quantification of quinolizidine alkaloids, 15 analytical reference standards were used. We used GC–MS to verify and cross-reference the identity of certain alkaloids for which no analytical standards were available. The results enabled further exploration of quinolizidine alkaloid biosynthesis. We reviewed and re-analyzed the suggested quinolizidine alkaloid biosynthesis pathway, including the relationship between the amino acid precursor l-lysine and the different quinolizidine alkaloids occurring in seeds of lupin species. Revealing alkaloid compositions and highlighting so…",
-      "authors": "D. Namdar, Patrick P. J. Mulder, E. Ben-Simchon et al.",
-      "published": "2024",
-      "venue": "Toxins",
-      "feedName": "Lab Research",
-      "citationCount": 22,
-      "recentCitations": 1,
-      "quartile": null,
-      "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
-      "url": "https://doi.org/10.3390/toxins16030163",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Loai Basheer",
-        "photo": "media/photos/loai_basheer.png"
-      }
-    },
-    {
-      "title": "Valorization of Local Legumes and Nuts as Key Components of the Mediterranean Diet",
-      "abstract": "Legumes and nuts are components of high importance in the diet of many countries, mainly those in the Mediterranean region. They are also very versatile and culturally diverse foods found all over the world, acting as a basic protein source in certain countries. Their genetic diversity is needed to sustain the food supply and security for humans and livestock, especially because of the current loss of habitats, species, and genetic diversity worldwide, but also because of the ever present need to feed the increasing human population. Even though both legumes and nuts are considered as high-protein food and environmentally friendly crops, developed countries have lower consumption rates when compared to Asia or Africa. With a view to increasing the consumption of legumes and nuts, the objective of this review is to present the advantages on the use of autochthonous varieties from different countries around the world, thus providing a boost to the local market in the area. The consumption of these varieties could be helped by their use in ready-to-eat foods (RTE), which are now on the rise thanks to today’s fast-paced lifestyles and the search for more nutritious and sustainable foods. The versatility of legumes and nuts covers a wide range of possibilities through their use in plant-based dairy analogues, providing alternative-protein and maximal amounts of nutrients and bioactive compounds, potential plant-based flours for bakery and pasta, and added-value traditional RTE meals. For this reason, information about legume and nut nutrition could possibly increase its acceptan…",
-      "authors": "Israel Hernández-López, J. Ortiz-Solà, C. Alamprese et al.",
-      "published": "2022",
-      "venue": "Foods",
-      "feedName": "Lab Research",
-      "citationCount": 44,
-      "recentCitations": 0,
-      "quartile": "Q2",
-      "s2_paper_id": "58107c8058774580a57d044f21566325035de229",
-      "url": "https://doi.org/10.3390/foods11233858",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Loai Basheer",
-        "photo": "media/photos/loai_basheer.png"
-      }
-    },
-    {
       "title": "Dictated cell adhesion and migration using microfluidic-controlled synthetic hydrogels exhibiting programmable viscoelasticities.",
       "abstract": "Mechanosensing interactions between the extracellular matrix (ECM) and the intracellular cytoskeleton are fundamental to cellular functions such as motility, proliferation, and adhesion, driven by the dynamic, bidirectional, tension-regulated maturation of focal adhesion (FA) sites. We demonstrate that native mechanosensing interactions and their downstream functions are precisely controlled using synthetic hydrogels. We introduce a microfluidic-assisted synthesis of imine-crosslinked hyaluronic acid-gelatin copolymer hydrogels (HAG), enabling controlled, predefined gradient viscoelasticity. Specifically, three native tissues (muscle, epidermis, and cartilage)-mimicking HAG hydrogels were prepared, matching their effective Young's modulus (Ymod) and stress relaxation time (τ1/2). Enhanced cell spreading and directional cell migration are observed, with a preference for substrates with tissue-matching viscoelasticity. These mechanosensing reactions are confirmed by traction force microscopy, revealing a tight correlation between native tissue mechano-properties and the hydrogel viscoelastic parameters. We demonstrate that the signaling efficacies of the FAK and associated YAP/TAZ pathways, central regulators of FA formation and cell migration, are tuned by substrate tissue-matching viscoelasticity. We implement these preprogrammed viscoelastic gradient hydrogels as spatiotemporal cell-separation matrices, enabling viscoelasticity-driven migration of binary cell mixtures. This work provides a potent platform for studying cell-material interactions, offering significant potent…",
       "authors": "Haochen Yang, Ziyuan Li, Gilad Davidson-Rozenfeld et al.",
@@ -929,7 +889,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 4,
-      "recentCitations": 3,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",

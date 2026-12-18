@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:42:00Z",
+  "updated": "2026-12-18T20:16:08Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -282,6 +282,16 @@
       "screen": "left"
     },
     {
+      "title": "Whey protein isolate binding attenuates the α-glucosidase inhibitory and postprandial glucose-lowering effects of tea polyphenols",
+      "abstract": "",
+      "authors": "Jianjian Gao, Zhiyuan Lin, Xinyao Han et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01294-5",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01294-5/MediaObjects/41538_2026_1294_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Diversity and relationships of agronomic traits, glucosinolate profiles, and nutritional quality in tuber mustard germplasm",
       "abstract": "",
       "authors": "Hongmei Di, Zhongrong Guan, Ling Rao et al.",
@@ -302,23 +312,23 @@
       "screen": "left"
     },
     {
-      "title": "Emerging mycotoxins: establishing a criteria-based definition to guide surveillance and policy",
+      "title": "A randomized, double-blind, controlled trial on the effects of ambient yogurt containing live Lacticaseibacillus rhamnosus GG on gastrointestinal symptoms in adults",
       "abstract": "",
-      "authors": "Tamara Krska, Alexandra Malachova, Franz Berthiller et al.",
+      "authors": "Zeyu Jiang, Rong Liang, Dong Liang et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01363-9",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01363-9/MediaObjects/41538_2026_1363_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01265-w",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01265-w/MediaObjects/41538_2026_1265_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste",
+      "title": "OctPlantNet: An efficient and robust octree-based framework for synchronized semantic-instance segmentation of maize vegetative organs from terrestrial LiDAR point clouds",
       "abstract": "",
-      "authors": "María del Carmen Razola-Díaz, María José Áznar-Ramos, Alfonso Ruiz-Bravo et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01366-6",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01366-6/MediaObjects/41538_2026_1366_Fig1_HTML.png",
+      "authors": "Xianda Huang, Wei Su, Xin Su et al.",
+      "published": "Jan 2027",
+      "feedName": "AI in Agriculture",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2589721726001467?dgcid=rss_sd_all",
+      "image": "",
       "screen": "left"
     },
     {
@@ -352,14 +362,14 @@
       "screen": "left"
     },
     {
-      "title": "SPGrowing: an unsupervised individual plant segmentation pipeline from UAV-derived point clouds for high-throughput in-field maize phenotyping",
-      "abstract": "",
-      "authors": "Ziang Niu, Ting Huang, Chen Yang et al.",
-      "published": "Jan 2027",
-      "feedName": "AI in Agriculture",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2589721726001285?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
+      "title": "Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins",
+      "abstract": "New research shows that distinguishing microbial from geological methane is more difficult than previously thought. A study published in Science involving MARUM at the University of Bremen sheds light on the role of novel microorganisms in oil fields.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/not-all-methane-produc.jpg",
+      "screen": "right"
     },
     {
       "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
@@ -389,16 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-electronic-states.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/seeing-empty-electroni-1.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Navigating the path to autonomy: What it really takes to build an air-free laboratory for autonomous discovery",
-      "abstract": "The promise of autonomous discovery sounds simple enough: Robots run experiments, algorithms help choose what to test next, and scientists can drive discovery faster than they could by hand alone. But when researchers at the U.S. Department of Energy's (DOE) Argonne National Laboratory set out to build an air-free autonomous laboratory for battery chemistry, they found that making autonomy work in practice required far more than installing robots and training models.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-path-autonomy-air-free-laboratory.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/navigating-the-path-to.jpg",
       "screen": "right"
     },
     {
@@ -522,43 +522,43 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4282: Beyond Antioxidants: Phytochemicals in Cardiometabolic Disease Through the Gut Microbiota–Epigenetic–Senescence–Inflammasome Axis",
-      "abstract": "Cardiometabolic diseases, including obesity, type 2 diabetes mellitus (T2DM), metabolic dysfunction-associated steatotic liver disease (MASLD), and cardiovascular diseases (CVDs), represent a major global health burden. Their pathogenesis involves interconnected processes, including oxidative stress, chronic inflammation, gut microbiota dysbiosis, epigenetic alterations, and cellular senescence. Phytochemicals, naturally occurring bioactive compounds found in plant-derived foods, have traditionally been studied for their antioxidant properties. However, emerging evidence suggests that their effects extend beyond free-radical scavenging and involve the modulation of interconnected molecular pathways. This review explores the potential role of phytochemicals in cardiometabolic health, focusing on the gut microbiota&ndash;epigenetics&ndash; senescence&ndash;inflammasome axis. Phytochemicals interact bidirectionally with the gut microbiota, influencing microbial composition, intestinal barrier integrity, and the production of bioactive metabolites, including short-chain fatty acids. These interactions may affect epigenetic regulation, inflammatory signaling, and cellular senescence. Particular attention is given to the senescence-associated secretory phenotype and its interplay with inflammasome activation, especially the NLRP3 inflammasome, which may contribute to chronic inflammation and metabolic dysfunction. Nevertheless, clinical translation remains challenging because of differences in bioavailability, interindividual variability in gut microbiota composition, and the pre…",
-      "authors": "Katarzyna Zalewska, Barbara Zalewska, Antoni Staniewski et al.",
+      "title": "Nutrients, Vol. 18, Pages 4293: Oleocanthal- and Oleacein-Rich Extra Virgin Olive Oil and NMR-Derived Lipoprotein Characteristics in Adults with Obesity and Prediabetes: A Secondary Analysis of the APRIL Randomized Crossover Trial",
+      "abstract": "Background/Objectives: The APRIL randomized, double-blind, controlled crossover trial found that oleocanthal- and oleacein-rich extra virgin olive oil (EVOO) improved selected cardiometabolic markers without statistically significant changes in routine lipid parameters. This secondary analysis examined whether nuclear magnetic resonance (NMR)-derived profiling could detect additional differences in lipoprotein characteristics in adults with obesity and prediabetes. Methods: Ninety-one participants received EVOO and common olive oil (OO) in two 4-week periods separated by a 15-day washout. Serum samples were analyzed using the Liposcale&reg; 2D diffusion-ordered NMR test. Period-specific changes were compared using a marginal model adjusted for period, sequence, age and sex, with participant-clustered robust inference. Results: Nominal between-treatment differences (EVOO &minus; OO) indicated a greater reduction in the small/large high-density lipoprotein (HDL) particle ratio (&minus;3.21; 95% CI &minus;6.16 to &minus;0.26; p = 0.0333) and greater increases in large low-density lipoprotein (LDL) particle concentration (11.62 nmol/L; 95% CI 2.07 to 21.17; p = 0.0177) and non-HDL particle concentration (87.18 nmol/L; 95% CI 0.35 to 174.0; p = 0.0491). However, none of the 31 between-treatment contrasts or six interactions remained significant after Holm correction. Conclusions: NMR profiling provides additional information on lipoprotein particle characteristics beyond routine lipid measurements, but these exploratory findings require confirmation and do not establish clinical…",
+      "authors": "Ignacio Ruiz-García, Silvana-Yanina Romero-Zerbo, Lucía Fernández-Fernández et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4282",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4293",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4281: Caffeinated Chewing Gum as a Countermeasure to Post-Nap Impairments Consistent with Sleep Inertia Following a 90-Min Afternoon Nap Opportunity in Physically Active Men: A Randomized Four-Condition Crossover Trial",
-      "abstract": "Background/Objectives: Long naps can induce sleep inertia. We examined whether 300 mg of caffeine delivered as gum attenuates post-nap sleepiness and impairments in readiness, vigilance, and physical performance after a 90-min nap opportunity. Methods: Eighteen physically active men were randomized to partially counterbalanced sequences of four crossover conditions: no-nap placebo (SC), no-nap caffeine (SC+Caf), nap placebo (Nap), and nap caffeine (Nap+Caf). Participants were blinded to gum type but not nap allocation. Gum was chewed 15&ndash;30 min after awakening or the end of rest. Primary outcomes were Psychomotor Vigilance Task (PVT) mean reaction time (RT), handgrip strength (HGS), and countermovement jump (CMJ) height. Stanford Sleepiness Scale (SSS) scores, readiness, and PVT lapses were also assessed. Blocks began 30 and 60 min after awakening or rest. Data were analyzed using repeated-measures factorial models. Results: Nap impaired all primary outcomes relative to SC in the first block. After post hoc Holm adjustment across six outcomes, Nap &times; Caffeine interactions were significant for SSS and PVT RT (both p &lt; 0.001), but not for other outcomes (p &ge; 0.170). In the first block, compared with Nap, Nap+Caf reduced PVT RT by 19.06 ms (p &lt; 0.001) and increased HGS by 1.95 kg (p = 0.005) and CMJ height by 2.63 cm (p &lt; 0.001). SSS scores and PVT RT were lower in Nap+Caf than in Nap in both blocks (all p &lt; 0.001). Conclusions: Caffeinated gum attenuated post-nap sleepiness and PVT RT slowing. Nap-specific benefits for readiness and physical performan…",
-      "authors": "Ali Abdelkafi, Achraf Ammar, Haitham Jahrami et al.",
+      "title": "Nutrients, Vol. 18, Pages 4292: Eating Habits, Health Behaviors, and Leisure-Time Physical Activity in Relation to Body Composition and Cardiorespiratory Fitness Among Polish University Students: Implications for Cardiovascular Disease Prevention",
+      "abstract": "Background/Objectives: Cardiovascular diseases (CVD) remain one of the leading causes of morbidity and mortality worldwide. University years are a key period for establishing healthy habits that can have lasting effects on future health. The aim of the study was to assess the associations between health behaviors, leisure-time physical activity (LTPA), and body composition parameters, adiposity indices, somatotype, and cardiorespiratory fitness (CRF) in a group of students. Methods: This cross-sectional study included 309 students from Polish universities. Health behaviors were assessed using the Health Behavior Inventory (HBI), and leisure-time physical activity was assessed using the Minnesota Leisure Time Physical Activity Questionnaire (MLTPAQ). Anthropometric measurements and body composition were assessed using bioelectrical impedance analysis (BIA) and direct measurement of oxygen uptake (VO2peak) to evaluate cardiorespiratory fitness (CRF). An analysis of the relationships between the studied variables was conducted. Results: The percentage of participants classified as overweight or obese varied depending on the method used to assess nutritional status. Most classifications indicated a higher prevalence of excess body weight, increased body fat percentage, and abdominal obesity among men than among women. Statistically significant differences were found between women and men in the HBI&mdash;Proper Eating Habits subscale (p &lt; 0.001). The factor significantly associated with women&rsquo;s CRF was LTPA, while for men, in addition to LTPA, it was also the Health Pr…",
+      "authors": "Maria Zadarko-Domaradzka, Marek Sobolewski, Edyta Nizioł-Babiarz et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4281",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4292",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4279: Beyond Self-Reported Mediterranean Diet Adherence: Emerging Biomarkers, Metabolomic Signatures, and Cardiometabolic Risk",
-      "abstract": "Self-reported dietary instruments remain central to assessing Mediterranean diet adherence, but their limitations have encouraged the use of nutritional biomarkers and metabolomic signatures. This narrative review examines human evidence across food-derived compounds, microbial metabolites, circulating lipids, and other endogenous pathways. It distinguishes dietary-exposure validity, questionnaire concordance, functional plausibility, and prognostic relevance, because evidence supporting one use does not establish the others. Hydroxytyrosol conjugates, urolithins, citrus betaines, tartaric acid, and marine fatty-acid-related lipids can indicate selected dietary components, although their interpretation depends on sampling time, alternative food sources, microbial metabolism, and host handling. Endogenous lipid and amino-acid profiles more often reflect metabolic response or disease susceptibility. Multimetabolite signatures have shown questionnaire concordance and controlled-diet discrimination, although reported correlations, classification performance, and disease associations are not directly comparable across studies. Several signatures have been tested in independent populations; others remain exploratory, and overlap with other healthful diets limits Mediterranean specificity. Current evidence supports complementary use of biomarkers and dietary questionnaires in research. Combining repeated dietary assessment with a smaller exposure panel is a hypothesis requiring joint validation, rather than an established optimal strategy. Priorities include chemical confirmation,…",
-      "authors": "Joško Božić, Roko Šantić, Željka Karin et al.",
+      "title": "Nutrients, Vol. 18, Pages 4291: Nutritional Status and Ocular Measurements in Children with Celiac Disease: A Cross-Sectional Study",
+      "abstract": "Background/Objectives: A gluten-free diet (GFD) is essential to managing pediatric celiac disease (CD), yet nutritional abnormalities may persist. We compared nutritional and biochemical markers between treated children with CD and healthy children and explored biomarker&ndash;ocular associations. Methods: This cross-sectional study recruited 62 children with CD and 63 controls. Primary analyses included 46 children with CD aged 6&ndash;17 years who met clinical GFD-adherence criteria and all controls aged 6&ndash;16 years. Median GFD duration was 4.25 years (range, 0.5&ndash;11). The same pediatric gastroenterologist assessed adherence using dietary interviews, clinical response, and serial serology. Laboratory testing was combined with ocular imaging, biometry, and functional and ocular-surface assessments. Right-eye analyses used correlations, covariate-adjusted regression models, Benjamini&ndash;Hochberg false-discovery-rate (FDR) correction, and sensitivity analyses. Results: Children with CD had lower ferritin and higher free triiodothyronine concentrations than controls after FDR correction. The folate difference did not survive FDR correction in the unadjusted comparison (q = 0.0501), but the age- and sex-adjusted mean difference was significant (q = 0.009). None of the 220 exploratory correlations survived FDR correction. In treated children, serum magnesium was positively associated with axial length (n = 45; standardized &beta; = 0.436; 95% CI, 0.176&ndash;0.697; q = 0.018), the only association significant after FDR correction across 11 selected models. It persi…",
+      "authors": "Monika Senterkiewicz, Bartłomiej J. Kałużny, Anna Szaflarska-Popławska",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4279",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4291",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4280: Ejiao Pretreatment Is Associated with Altered Hematopoietic Responses, Gut Microbiota Composition and Bile Acid Profiles Following Acute Poly(I:C) Challenge",
-      "abstract": "Hematopoiesis is essential for host health, as it continuously generates blood and immune cells required for tissue homeostasis and immune defense. Infections and inflammatory stimuli, including viral-like inflammatory challenges, may disrupt hematopoietic homeostasis and induce stress hematopoiesis, thus impairing hematopoietic function when sustained over prolonged periods. This study explored the potential of Ejiao, a collagen-derived food product rich in proteins and peptides, to modulate inflammatory and hematopoietic responses. A Poly(I:C)-induced acute inflammation model was established in male C57BL/6J mice to evaluate the effects of Ejiao pretreatment on hematopoiesis, immune responses, and gut microbiota metabolism. Results showed that Ejiao pretreatment was associated with lower frequencies of selected hematopoietic stem and progenitor cell (HSPC) subsets during early inflammatory stress and less pronounced bone marrow histological alterations. The administration of Ejiao also modulated systemic and gut-associated immune responses, including lower serum IL-6 levels and altered immune cell populations. Gut microbiota and metabolomic analyses revealed that Ejiao was associated with increased secondary bile acid concentrations in intestinal contents, accompanied by higher relative abundances of specific bacterial taxa, including Christensenella, Roseburia, and members of the Lachnospiraceae family. These findings suggest that Ejiao pretreatment may modulate inflammation-associated hematopoietic alterations, potentially via the gut microbiota&ndash;bile acid&ndash;im…",
-      "authors": "Sherlyn Sze Ning Koay, Zhenghuan Yang, Qin Feng et al.",
+      "title": "Nutrients, Vol. 18, Pages 4290: Dietary Intake Shows No Significant Associations with Oral Microbiome Composition in Patients with Newly Diagnosed Head and Neck Squamous Cell Carcinoma",
+      "abstract": "Background/Objectives: The oral microbiome, a dynamic and diverse microbial ecosystem, plays a pivotal role in maintaining health and has been linked to both oral conditions and systemic diseases. While established risk factors for head and neck squamous cell carcinoma (HNSCC), such as tobacco use, alcohol consumption, and Human Papillomavirus (HPV) infection, are well-documented, the influence of dietary patterns on the oral microbiome, particularly in HNSCC patients, remains largely unexplored. Methods: This study evaluated the relationship between diet quality, using six commonly referenced a priori diet quality indices, and measures of oral microbiome diversity and composition in newly diagnosed HNSCC patients from the University of Michigan Head and Neck Specialized Program of Research Excellence (UM-SPORE) cohort. We hypothesized that several of the diet quality indices would be associated with oral microbiome composition. Microbiome structure and composition were measured using 16S rRNA sequencing. Additionally, the impact of individual food groups on these markers was assessed. Results: The analysis demonstrated no consistent or significant relationships between the diet quality indices and any metric of microbiome composition or diversity. There were some significant results involving individual food groups in the genus-level analysis. However, the effect sizes were weak, and further residual confounding could not be ruled out. Conclusions: These results suggest a weak to null relationship between dietary intake and oral microbiome structure in HNSCC patients. Neve…",
+      "authors": "Christian A. Maino Vieytes, Kai Wang, Maureen Sartor et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4280",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04280/article_deploy/html/images/nutrients-18-04280-ag-550.jpg",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4290",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
@@ -782,6 +782,46 @@
       }
     },
     {
+      "title": "New Analytical Approach to Quinolizidine Alkaloids and Their Assumed Biosynthesis Pathways in Lupin Seeds",
+      "abstract": "Alkaloids play an essential role in protecting plants against herbivores. Humans can also benefit from the pharmacological effects of these compounds. Plants produce an immense variety of structurally different alkaloids, including quinolizidine alkaloids, a group of bi-, tri-, and tetracyclic compounds produced by Lupinus species. Various lupin species produce different alkaloid profiles. To study the composition of quinolizidine alkaloids in lupin seeds, we collected 31 populations of two wild species native to Israel, L. pilosus and L. palaestinus, and analyzed their quinolizidine alkaloid contents. Our goal was to study the alkaloid profiles of these two wild species to better understand the challenges and prospective uses of wild lupins. We compared their profiles with those of other commercial and wild lupin species. To this end, a straightforward method for extracting alkaloids from seeds and determining the quinolizidine alkaloid profile by LC–MS/MS was developed and validated in-house. For the quantification of quinolizidine alkaloids, 15 analytical reference standards were used. We used GC–MS to verify and cross-reference the identity of certain alkaloids for which no analytical standards were available. The results enabled further exploration of quinolizidine alkaloid biosynthesis. We reviewed and re-analyzed the suggested quinolizidine alkaloid biosynthesis pathway, including the relationship between the amino acid precursor l-lysine and the different quinolizidine alkaloids occurring in seeds of lupin species. Revealing alkaloid compositions and highlighting so…",
+      "authors": "D. Namdar, Patrick P. J. Mulder, E. Ben-Simchon et al.",
+      "published": "2024",
+      "venue": "Toxins",
+      "feedName": "Lab Research",
+      "citationCount": 22,
+      "recentCitations": 1,
+      "quartile": null,
+      "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
+      "url": "https://doi.org/10.3390/toxins16030163",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Loai Basheer",
+        "photo": "media/photos/loai_basheer.png"
+      }
+    },
+    {
+      "title": "Valorization of Local Legumes and Nuts as Key Components of the Mediterranean Diet",
+      "abstract": "Legumes and nuts are components of high importance in the diet of many countries, mainly those in the Mediterranean region. They are also very versatile and culturally diverse foods found all over the world, acting as a basic protein source in certain countries. Their genetic diversity is needed to sustain the food supply and security for humans and livestock, especially because of the current loss of habitats, species, and genetic diversity worldwide, but also because of the ever present need to feed the increasing human population. Even though both legumes and nuts are considered as high-protein food and environmentally friendly crops, developed countries have lower consumption rates when compared to Asia or Africa. With a view to increasing the consumption of legumes and nuts, the objective of this review is to present the advantages on the use of autochthonous varieties from different countries around the world, thus providing a boost to the local market in the area. The consumption of these varieties could be helped by their use in ready-to-eat foods (RTE), which are now on the rise thanks to today’s fast-paced lifestyles and the search for more nutritious and sustainable foods. The versatility of legumes and nuts covers a wide range of possibilities through their use in plant-based dairy analogues, providing alternative-protein and maximal amounts of nutrients and bioactive compounds, potential plant-based flours for bakery and pasta, and added-value traditional RTE meals. For this reason, information about legume and nut nutrition could possibly increase its acceptan…",
+      "authors": "Israel Hernández-López, J. Ortiz-Solà, C. Alamprese et al.",
+      "published": "2022",
+      "venue": "Foods",
+      "feedName": "Lab Research",
+      "citationCount": 44,
+      "recentCitations": 1,
+      "quartile": "Q2",
+      "s2_paper_id": "58107c8058774580a57d044f21566325035de229",
+      "url": "https://doi.org/10.3390/foods11233858",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Loai Basheer",
+        "photo": "media/photos/loai_basheer.png"
+      }
+    },
+    {
       "title": "Dictated cell adhesion and migration using microfluidic-controlled synthetic hydrogels exhibiting programmable viscoelasticities.",
       "abstract": "Mechanosensing interactions between the extracellular matrix (ECM) and the intracellular cytoskeleton are fundamental to cellular functions such as motility, proliferation, and adhesion, driven by the dynamic, bidirectional, tension-regulated maturation of focal adhesion (FA) sites. We demonstrate that native mechanosensing interactions and their downstream functions are precisely controlled using synthetic hydrogels. We introduce a microfluidic-assisted synthesis of imine-crosslinked hyaluronic acid-gelatin copolymer hydrogels (HAG), enabling controlled, predefined gradient viscoelasticity. Specifically, three native tissues (muscle, epidermis, and cartilage)-mimicking HAG hydrogels were prepared, matching their effective Young's modulus (Ymod) and stress relaxation time (τ1/2). Enhanced cell spreading and directional cell migration are observed, with a preference for substrates with tissue-matching viscoelasticity. These mechanosensing reactions are confirmed by traction force microscopy, revealing a tight correlation between native tissue mechano-properties and the hydrogel viscoelastic parameters. We demonstrate that the signaling efficacies of the FAK and associated YAP/TAZ pathways, central regulators of FA formation and cell migration, are tuned by substrate tissue-matching viscoelasticity. We implement these preprogrammed viscoelastic gradient hydrogels as spatiotemporal cell-separation matrices, enabling viscoelasticity-driven migration of binary cell mixtures. This work provides a potent platform for studying cell-material interactions, offering significant potent…",
       "authors": "Haochen Yang, Ziyuan Li, Gilad Davidson-Rozenfeld et al.",
@@ -889,7 +929,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 4,
-      "recentCitations": 0,
+      "recentCitations": 3,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",

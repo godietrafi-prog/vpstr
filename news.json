@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:01:56Z",
+  "updated": "2026-12-19T07:23:53Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -522,6 +522,26 @@
       "screen": "right"
     },
     {
+      "title": "Nutrients, Vol. 18, Pages 4295: Plant-Based Foods at the Intersection of Gut Microbiome Health and the Digital Food Culture",
+      "abstract": "Background/Objectives: Diet is a central determinant of human and planetary health. Low consumption of plant-based foods contributes to diet-related disease, while animal-based food systems exert substantial environmental pressures. This narrative mini-review examines how predominantly whole-food plant-based diets may support health through gut microbiome-related processes, reduce environmental impacts, and inform responsible nutrition communication. Methods: A narrative synthesis examines evidence linking plant-based dietary patterns with gut microbial ecology, metabolic and immune processes, and environmental sustainability. It also considers the role of social media and artificial intelligence (AI)-driven recommendation platforms in shaping food exposure, dietary choices, and public perceptions of sustainable nutrition. Results: Predominantly plant-based diets are associated with fiber-fermenting microbes and microbial pathways involved in short-chain fatty acid production. These metabolites may contribute to metabolic regulation and immune modulation, providing potential mechanisms underlying some observed health benefits. Animal-based food systems contribute disproportionately to greenhouse gas emissions, land and freshwater use, and biodiversity loss, supporting a shift toward more plant-rich dietary patterns. Digital communication platforms offer opportunities to disseminate evidence-based nutrition and sustainability information but may also amplify nutritionally incomplete guidance that overlooks dietary quality and adequate prebiotic fiber intake. Conclusions: Who…",
+      "authors": "Maria Vazquez Godoy-Vitorino, Melanie O’Brien, Mia Gordon et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4295",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4294: Energy and Macronutrient Adequacy, Growth, and School Burnout Among Male Adolescents in Islamic Boarding Schools of Islamabad, Pakistan: A Cross-Sectional Study",
+      "abstract": "Background: Adolescence is a period of accelerated growth, when nutrient requirements peak and academic demands can precipitate school burnout. In Pakistan, boarders in donation-supported Islamic boarding schools rely on a fixed institutional menu during prolonged Qur&rsquo;an memorization, yet their nutrition and burnout are undocumented. Objective: To assess energy and macronutrient adequacy, dietary diversity, growth, and school burnout and their associations among male boarders in Islamic boarding schools of Islamabad. Methods: This cross-sectional study included 146 male boarders aged 10&ndash;17 years in four schools. Diet was assessed by 24 h recall against age-specific energy and macronutrient requirements, growth by the WHO 2007 reference, and burnout by the School Burnout Inventory. Intraclass correlation (ICC) and school-adjusted regression were used. Results: Mean intake was 1514 &plusmn; 273 kcal/day (63.9% of requirements); 98.6% had inadequate intake. Carbohydrate, protein, and fat supplied 62.5%, 14.1%, and 23.5% of energy, respectively; 54.8% obtained &lt;25% of energy from fat. Protein needs were met by 89.0%, but fiber needs by none. Stunting affected 45.2%, thinness 30.8%, and overweight or obesity 14.4%, and 55.5% had high burnout. Thinness clustered by school (ICC = 0.11) and was associated with Punjab origin (AOR 6.33, 95% CI 2.06&ndash;19.49) and parental death (AOR 8.05, 95% CI 1.69&ndash;38.42). Burnout clustered by school (ICC = 0.22) but was unrelated to energy adequacy, thinness, or stunting. Conclusions: Near-universal energy deficit, low-fat m…",
+      "authors": "Mudassar Mushtaq Jawad Abbasi, Tariq Mahmood Ali, Saira Zafar et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4294",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
       "title": "Nutrients, Vol. 18, Pages 4293: Oleocanthal- and Oleacein-Rich Extra Virgin Olive Oil and NMR-Derived Lipoprotein Characteristics in Adults with Obesity and Prediabetes: A Secondary Analysis of the APRIL Randomized Crossover Trial",
       "abstract": "Background/Objectives: The APRIL randomized, double-blind, controlled crossover trial found that oleocanthal- and oleacein-rich extra virgin olive oil (EVOO) improved selected cardiometabolic markers without statistically significant changes in routine lipid parameters. This secondary analysis examined whether nuclear magnetic resonance (NMR)-derived profiling could detect additional differences in lipoprotein characteristics in adults with obesity and prediabetes. Methods: Ninety-one participants received EVOO and common olive oil (OO) in two 4-week periods separated by a 15-day washout. Serum samples were analyzed using the Liposcale&reg; 2D diffusion-ordered NMR test. Period-specific changes were compared using a marginal model adjusted for period, sequence, age and sex, with participant-clustered robust inference. Results: Nominal between-treatment differences (EVOO &minus; OO) indicated a greater reduction in the small/large high-density lipoprotein (HDL) particle ratio (&minus;3.21; 95% CI &minus;6.16 to &minus;0.26; p = 0.0333) and greater increases in large low-density lipoprotein (LDL) particle concentration (11.62 nmol/L; 95% CI 2.07 to 21.17; p = 0.0177) and non-HDL particle concentration (87.18 nmol/L; 95% CI 0.35 to 174.0; p = 0.0491). However, none of the 31 between-treatment contrasts or six interactions remained significant after Holm correction. Conclusions: NMR profiling provides additional information on lipoprotein particle characteristics beyond routine lipid measurements, but these exploratory findings require confirmation and do not establish clinical…",
       "authors": "Ignacio Ruiz-García, Silvana-Yanina Romero-Zerbo, Lucía Fernández-Fernández et al.",
@@ -538,26 +558,6 @@
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/18/24/4292",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4291: Nutritional Status and Ocular Measurements in Children with Celiac Disease: A Cross-Sectional Study",
-      "abstract": "Background/Objectives: A gluten-free diet (GFD) is essential to managing pediatric celiac disease (CD), yet nutritional abnormalities may persist. We compared nutritional and biochemical markers between treated children with CD and healthy children and explored biomarker&ndash;ocular associations. Methods: This cross-sectional study recruited 62 children with CD and 63 controls. Primary analyses included 46 children with CD aged 6&ndash;17 years who met clinical GFD-adherence criteria and all controls aged 6&ndash;16 years. Median GFD duration was 4.25 years (range, 0.5&ndash;11). The same pediatric gastroenterologist assessed adherence using dietary interviews, clinical response, and serial serology. Laboratory testing was combined with ocular imaging, biometry, and functional and ocular-surface assessments. Right-eye analyses used correlations, covariate-adjusted regression models, Benjamini&ndash;Hochberg false-discovery-rate (FDR) correction, and sensitivity analyses. Results: Children with CD had lower ferritin and higher free triiodothyronine concentrations than controls after FDR correction. The folate difference did not survive FDR correction in the unadjusted comparison (q = 0.0501), but the age- and sex-adjusted mean difference was significant (q = 0.009). None of the 220 exploratory correlations survived FDR correction. In treated children, serum magnesium was positively associated with axial length (n = 45; standardized &beta; = 0.436; 95% CI, 0.176&ndash;0.697; q = 0.018), the only association significant after FDR correction across 11 selected models. It persi…",
-      "authors": "Monika Senterkiewicz, Bartłomiej J. Kałużny, Anna Szaflarska-Popławska",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4291",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4290: Dietary Intake Shows No Significant Associations with Oral Microbiome Composition in Patients with Newly Diagnosed Head and Neck Squamous Cell Carcinoma",
-      "abstract": "Background/Objectives: The oral microbiome, a dynamic and diverse microbial ecosystem, plays a pivotal role in maintaining health and has been linked to both oral conditions and systemic diseases. While established risk factors for head and neck squamous cell carcinoma (HNSCC), such as tobacco use, alcohol consumption, and Human Papillomavirus (HPV) infection, are well-documented, the influence of dietary patterns on the oral microbiome, particularly in HNSCC patients, remains largely unexplored. Methods: This study evaluated the relationship between diet quality, using six commonly referenced a priori diet quality indices, and measures of oral microbiome diversity and composition in newly diagnosed HNSCC patients from the University of Michigan Head and Neck Specialized Program of Research Excellence (UM-SPORE) cohort. We hypothesized that several of the diet quality indices would be associated with oral microbiome composition. Microbiome structure and composition were measured using 16S rRNA sequencing. Additionally, the impact of individual food groups on these markers was assessed. Results: The analysis demonstrated no consistent or significant relationships between the diet quality indices and any metric of microbiome composition or diversity. There were some significant results involving individual food groups in the genus-level analysis. However, the effect sizes were weak, and further residual confounding could not be ruled out. Conclusions: These results suggest a weak to null relationship between dietary intake and oral microbiome structure in HNSCC patients. Neve…",
-      "authors": "Christian A. Maino Vieytes, Kai Wang, Maureen Sartor et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4290",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -669,7 +669,7 @@
       "venue": "Science of the Total Environment",
       "feedName": "Lab Research",
       "citationCount": 10,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
@@ -709,7 +709,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 2,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
@@ -869,7 +869,7 @@
       "venue": "Journal of the American Chemical Society",
       "feedName": "Lab Research",
       "citationCount": 29,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "e8f95caa1e8ece0c16f246b34ead0788c6d4b146",
       "url": "https://doi.org/10.1021/jacs.4c00625",

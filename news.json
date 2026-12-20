@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:22:24Z",
+  "updated": "2026-12-20T07:31:45Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -522,42 +522,42 @@
       "screen": "right"
     },
     {
+      "title": "Nutrients, Vol. 18, Pages 4310: Prehydrolysis Is Not Always Better: Digestion Behavior and GLP-1/CCK Secretion of Plant Proteins and Their Prehydrolyzed Peptides",
+      "abstract": "Background/Objectives: Prehydrolysis is often regarded as an effective method for enhancing the absorption and bioactivity of plant proteins. However, there is a lack of direct evidence, within a unified framework, linking the degree of hydrolysis to intestinal hormone secretion activity. Methods: Using the unified INFOGEST in vitro gastrointestinal digestion system and the STC-1 enteroendocrine cell model, we compared the digestive behavior, peptomic characteristics, and ability to stimulate GLP-1/CCK secretion of soy protein (SPI), rice protein (RPI), vital wheat gluten (WPI), and their prehydrolyzed peptides (SPs, RPs, WPs). Results: SPI had the highest digestibility (81.57%), characterized by dynamic changes involving depolymerization and repolymerization; RPI had the lowest digestibility (41.11%) and exhibited a relatively stable structure; and WPI underwent depolymerization primarily in the intestinal tract. Prehydrolysis increases the proportion of peptides with low molecular weight, but this does not necessarily indicate increased hormonal secretory activity. Proteins and peptide digestion products derived from rice and soybeans are more effective at enhancing GLP-1/CCK secretion. Peptidomic and structural profiling further suggested that peptide segments enriched in hydrophobic, aromatic, and branched-chain amino acids at the N- and C-termini, together with the retention of &alpha;-helices and &beta;-turns and a lower proportion of random coils, may contribute to hormone release. Conclusions: Functional potential depends on structure, changes in conformation during…",
+      "authors": "Qiaoli Zhang, Shengjuan Yu, Saiya Hou et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4310",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4309: Effects of 1,25-Dihydroxyvitamin D3 on Natural Killer Cell Activity and Functional Markers in High-Fat Diet-Fed and Diabetic Mice",
+      "abstract": "Background/Objectives: Type 2 diabetes mellitus (T2DM) is linked to immune dysfunction, including reduced natural killer (NK) cell activity. Vitamin D exerts immunomodulatory effects on innate and adaptive immunity; however, its impact on NK cell functions in T2DM remains unclear. Methods: Male C57BLKS/J-m+/m+ mice fed a control (CON) or high-fat diet (HFD) and male C57BLKS/J-db/db (DB) mice fed the control diet were maintained for 7 weeks. Splenocytes were cultured for 24 h with or without 1,25-dihydroxyvitamin D3 (1,25[OH]2D3). Flow cytometry was employed to analyze splenocyte subpopulations. NK cell-specific intracellular expression of interferon-gamma (IFN-&gamma;), mammalian target of rapamycin (mTOR), and transforming growth factor-beta 1 (TGF-&beta;1) as well as surface expression of cluster of differentiation 107a (CD107a) and natural killer group 2, member D (NKG2D) were determined. Additionally, the expression levels of genes related to TGF-&beta;1, its receptors, vitamin D, and NK cell activation were assessed. Results: Splenic NK cell activity was significantly lower in DB mice than in HFD mice. The percentage of mature NK cells was lower in DB mice than in CON and HFD mice. In vitro 1,25(OH)2D3 treatment decreased surface NKG2D expression and intracellular IFN-&gamma; and mTOR expression in DB and HFD mice, and intracellular TGF-&beta;1 expression across all groups. Furthermore, 1,25(OH)2D3 reduced mRNA levels of Tgfb1 and Tgfbr2 in splenocytes from HFD-fed and DB mice, and of Tgfbr1 in DB mice. Conclusions: The study showed lower NK cell activity in DB mice, w…",
+      "authors": "YeKyoung Son, Ga Young Lee, Ungue Shin et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4309",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4308: Mediterranean Diet Adherence, Diabetic Retinopathy, Renal Involvement, and Microvascular Burden in Type 2 Diabetes: An Explainable Machine-Learning Analysis",
+      "abstract": "Background/Objectives: We primarily examined the association between Mediterranean diet adherence and concurrent microvascular burden, while also evaluating prevalent diabetic retinopathy, renal involvement, and any microvascular complication in adults with type 2 diabetes (T2D). A complementary objective was to assess the incremental contribution of dietary adherence to the classification of documented microvascular complications. Methods: This cross-sectional secondary analysis included 680 adults with T2D. Mediterranean diet adherence was assessed using the 14-item Mediterranean Diet Adherence Screener (MEDAS-14). Associations were examined using multivariable binary logistic regression and proportional-odds ordinal logistic regression. Four classification approaches were evaluated using five-fold stratified cross-validation, with Gradient Boosting interpreted using SHapley Additive exPlanations (SHAP). Results: Retinopathy was present in 29.3% of participants, renal involvement in 31.6%, and any microvascular complication in 44.1% of evaluable participants. In the principal fully adjusted models, each 1-point higher MEDAS-14 score was associated with lower odds of retinopathy (OR 0.827, 95% CI 0.754&ndash;0.906), renal involvement (OR 0.858, 95% CI 0.792&ndash;0.929), any microvascular complication (OR 0.838, 95% CI 0.774&ndash;0.908), and belonging to a higher microvascular burden category (common OR 0.838, 95% CI 0.779&ndash;0.901); all p &lt; 0.001. Adjusted categorical associations were less consistent. Classification performance showed moderate discrimination (ROC-…",
+      "authors": "Alcibíades Segundo Díaz Vera, José Abellán Alemán, Miladi del Socorro Golac Rabanal et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4308",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
       "title": "Nutrients, Vol. 18, Pages 4305: Nutritional Risk Identifies Sarcopenia Associated with Mortality in Interstitial Lung Disease: A Prospective Single-Center Cohort Study",
       "abstract": "Background/Objectives: Sarcopenia is an important extrapulmonary manifestation of interstitial lung disease (ILD), yet routine screening remains limited. Because malnutrition and sarcopenia share pathways such as low body weight, weight loss, and reduced intake, we evaluated whether nutritional risk assessed by the Malnutrition Universal Screening Tool (MUST) could identify sarcopenia, and whether sarcopenia and nutritional risk were associated with mortality. Methods: In this single-center prospective cohort study, adults with multidisciplinary discussion-confirmed ILD were consecutively enrolled from an ongoing registry. Sarcopenia was diagnosed using the Asian Working Group for Sarcopenia (AWGS) 2019 criteria, and nutritional risk was assessed using MUST. Associations with sarcopenia and all-cause mortality were evaluated using multivariable logistic regression and Cox models. Results: Of 333 patients screened, 291 were included. Sarcopenia was identified in 71 patients (24.4%) and was associated with older age, greater physiological impairment, reduced exercise capacity, and poorer quality of life. Its prevalence was higher among patients with medium-to-high versus low MUST-defined nutritional risk (53.7% vs. 15.6%, p &lt; 0.001), and medium-to-high risk was independently associated with sarcopenia (adjusted odds ratio 6.72, 95% CI 3.45&ndash;13.08; p &lt; 0.001). During a median 3.1-year follow-up, 35 patients died. After adjustment for nutritional risk and the Gender&ndash;Age&ndash;Physiology index, sarcopenia was associated with higher mortality (adjusted hazard rat…",
       "authors": "Li-Chun Liu, Ya-Ling Wang, Yu-Wan Liao et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/18/24/4305",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4306: Effects of Chlorogenic Acids on Objective and Subjective Sleep Quality in a Free-Living Environment: Evidence from a Home-Based Wearable PSG Study",
-      "abstract": "Background/Objectives: Chlorogenic acids (CGAs), dietary polyphenols abundant in coffee, have been shown to shorten sleep latency and improve subjective sleep quality under controlled laboratory conditions. However, its effects on objective sleep architecture in real-world settings remain unknown. This study investigated the effects of CGAs ingestion on both subjective and objective sleep quality, assessed by continuous, free-living, at-home polysomnography (PSG) recording. Methods: In this randomized, double-blind, placebo-controlled intervention study, 60 adults consumed a test food containing 0 or 300 mg of CGAs daily for 2 weeks, and 54 (29 men and 25 women) were included in the analysis. Sleep was recorded at home over multiple nights using a wearable PSG device, and subjective sleep quality was assessed with the OSA-MA inventory. Results: Subjective sleep quality did not differ significantly from the placebo, although sleepiness upon rising and feeling refreshed upon awakening improved from baseline in the CGAs group. For objective sleep quality, a significant group main effect was observed for the lower non-REM stage 2 (N2) duration and the higher percentage of slow-wave sleep (SWS). Conclusions: In this free-living, wearable-PSG-based study, CGAs ingestion was associated with shorter N2 duration and a higher percentage of SWS relative to the placebo. Subjective sleep quality upon awakening improved within the CGAs group. Whether these changes in subjective and objective sleep reflect better sleep quality remains to be determined.",
-      "authors": "Insung Park, Ryuji Ochiai, Shuji Nakamura et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4306",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4307: Parallel Sex-Specific Evaluation of Body Composition, Energy Metabolism, and Skeletal Muscle Markers During Weight Loss Induced by Different Ketogenic Diets in Diet-Induced Obese Male and Ovariectomized Female Mice",
-      "abstract": "Background/Objectives: Ketogenic diets have recently attracted attention for their weight-loss effects. However, the effects of different weight-loss diets on obese mice extend beyond weight reduction. This study assessed the effects of ketogenic diets with different protein sources and intervention durations on body composition, energy expenditure, and musculoskeletal health in obese male and ovariectomized (OVX) female mice. Methods: Obese male and OVX female mice received a control diet, a casein-based ketogenic diet, or a soy protein-based ketogenic diet for 8 or 16 weeks under isocaloric feeding conditions. Results: High-fat diet-induced obesity was associated with considerably increased body weight gain in both male and OVX female mice. Under isocaloric feeding conditions, a long-term ketogenic diet resulted in greater weight loss in male mice during the intervention period than did a control diet. However, no significant between-group differences were observed in body weight change in OVX female mice. Body weight-adjusted grip strength was significantly higher following a short-term ketogenic diet intervention in male mice, whereas no significant between-group differences were noted in muscle inflammatory markers. Male mice receiving a ketogenic diet also exhibited changes in muscle protein synthesis-related signaling markers. Although the short-term ketogenic diet was associated with a lower proportion of lean mass than the long-term ketogenic diet, both diets increased energy expenditure in male mice. Conclusions: Overall, the physiological responses to ketogenic d…",
-      "authors": "Pei-Ni Lee, Wen-Chi Wu, I-Ting Wu et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4307",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4304: Prevalence, Screening Performance, and Clinical Impact of Malnutrition and Sarcopenia in Hospitalised Older Adults: A Systematic Review",
-      "abstract": "Background/Objectives: Malnutrition and sarcopenia often coexist in hospitalised older adults, but reported estimates depend on the definition applied. This systematic review synthesised evidence on their prevalence and screening-tool performance (main outcomes), their co-occurrence, including overlap with frailty, and their association with clinical outcomes. Methods: PubMed/MEDLINE, Embase and CINAHL were searched for studies of adults aged &ge;65 years in acute or rehabilitation wards, published January 2019&ndash;February 2026 (PROSPERO CRD420261411498). Quality was appraised with the Newcastle&ndash;Ottawa Scale and, for accuracy analyses, QUADAS-2; synthesis was narrative. Results: Sixteen observational studies (&asymp;6500 patients) were included. Confirmed sarcopenia ranged from 18.1% to 50.7% (EWGSOP2) and from 54.0% to 76.9% (AWGS 2019); GLIM-defined malnutrition ranged from 46.1% to 75.1%. Both conditions, formally diagnosed, co-occurred in 11.7&ndash;29.6% of patients. No instrument combined high sensitivity and specificity; the highest AUCs came from comparisons in which the index test and reference standard shared components. Each condition was associated with mortality in at least one cohort, but detection depended on the instrument, and no study adjusted for all three conditions together. Four publications from a supplementary search (three new cohorts) were consistent with these findings and did not modify the conclusions. Conclusions: Reported prevalence reflects framework, instrument and setting as much as patients, and the instrument chosen shapes who is…",
-      "authors": "Francisco Valadares Cachide de Almeida, Océane Mausse, Patrizia D’Amelio et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4304",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -709,7 +709,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 0,
+      "recentCitations": 2,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",

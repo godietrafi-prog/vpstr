@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:02:14Z",
+  "updated": "2026-12-20T18:11:53Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -42,42 +42,42 @@
       "screen": "left"
     },
     {
-      "title": "Soft-shelled turtle egg-derived saltiness-enhancing peptide–naringenin composite for low-salt surimi gels: network remodeling, flavor modulation and gastrointestinal digestion characteristics",
+      "title": "Integrated flavoromics and metagenomics characterize flavor dynamics and associated microbial changes in Gracilariopsis lemaneiformis during kombucha fermentation",
       "abstract": "",
-      "authors": "Haijing Lan, Lei Chen, Ruizi Zhou et al.",
+      "authors": "Lingqi Yu, Na Zhou, Mengyao Zhao et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626043025?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048958?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Delineating the formation mechanisms of meat quality and flavor indicated by multi-omics analysis in Yantai black pigs",
+      "title": "Structure–function relationship of structurally homologous citrus flavonoids as Pickering stabilizers: Glycosylation effect and cyclodextrin regulation",
       "abstract": "",
-      "authors": "Ming Qin, Cai Ma, Yuxin Zhang et al.",
+      "authors": "Lanlan Hu, Jiahui Lu, Yiwen Fang et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626042378?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048739?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Red beetroot ( Beta vulgaris L.) extract ameliorates lipid dysregulation and alters gut microbiota and tryptophan-indole metabolism in high-fat diet-fed mice",
+      "title": "Microfluidization of faba bean ( Vicia faba L.) protein and its effects on the structural, physicochemical, and foaming properties",
       "abstract": "",
-      "authors": "Qingyang Wu, Tianren Shi, Zheng Pang et al.",
+      "authors": "Fangzhou Wang, Iness Khatiri, Matthieu Creton et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626045668?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049137?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Characterization of an Aquirhabdus parva lipase from sequence-network screening and ethyl ester profiles in milk and butter models",
+      "title": "Food-contact plastic migration and metabolic hepatotoxicity of tris(2,4-di-tert-butylphenyl) phosphate (AO168=O)",
       "abstract": "",
-      "authors": "Jae Woong Choi, Seong-Jin Jeong, Min Yoo et al.",
+      "authors": "Zijuan Peng, Feifei Xue, Yuzhu Zhang et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049216?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048934?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -292,16 +292,6 @@
       "screen": "left"
     },
     {
-      "title": "Distinct roles of Gardenia floral parts in aroma formation and quality improvement of scented tea",
-      "abstract": "",
-      "authors": "Sirui Wang, Huimin An, Xiaodie Zhou et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01270-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01270-z/MediaObjects/41538_2026_1270_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
       "title": "The unenforced entitlement: a call to re-embed the right to food in global food-systems governance",
       "abstract": "",
       "authors": "Menno van der Velde, Marijn van der Velde",
@@ -319,6 +309,16 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01294-5",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01294-5/MediaObjects/41538_2026_1294_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Diversity and relationships of agronomic traits, glucosinolate profiles, and nutritional quality in tuber mustard germplasm",
+      "abstract": "",
+      "authors": "Hongmei Di, Zhongrong Guan, Ling Rao et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01337-x",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01337-x/MediaObjects/41538_2026_1337_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -1069,10 +1069,30 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 0,
+      "recentCitations": 2,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Giora Rytwo",
+        "photo": "media/photos/giora_rytwo.jpg"
+      }
+    },
+    {
+      "title": "An Improved Flow-Through Photodegradation Device for the Removal of Emerging Contaminants",
+      "abstract": "Cost-effective procedures can't achieve complete removal of priority contaminants present in water at very low concentrations (as pesticides or pharmaceuticals). Advanced oxidation processes and photo-degradation are considered promising technologies for such tasks. However, while on one hand, hundreds of scientific publications based on such processes are published every month, on the other hand, only a few fully operational devices can be found in the water industry due to technical problems, making the implementation of the scientific achievements expensive or ineffective at a large scale. This study presents a device planned to overcome the difficulties exhibiting efficient light-catalyst-pollutant contact while enabling the combination of catalytic processes, including the separation of solid phase catalysts. The device is based on a flow-through chamber with a UVC lamp, pumps that dose the reactants (hydrogen peroxide solution, solid catalyst suspension) into the effluent as required, and a membrane filter that recirculates the solid catalysts. The device was tested for the removal of iohexol (with addition of low concentrations of hydrogen peroxide), and acesulfame (as photolysis only) at low concentration, and complete removal was achieved in a few minutes. The device was also successfully tested in raw and spiked wastewater treatment plant effluents. We concluded that such a system can be the skeleton of future, relatively cheap and effective AOP devices working at full industrial scale.",
+      "authors": "R. Schweitzer, S. Khatib, Lior Levi et al.",
+      "published": "2025",
+      "venue": "Catalysts",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "e4c12ab407b4d9cb2f378a8c74ba90d71fa32e88",
+      "url": "https://doi.org/10.3390/catal15080778",
       "image": "",
       "screen": "both",
       "lab_paper": true,
@@ -1148,7 +1168,7 @@
       "published": "2023",
       "venue": "Clean Technology",
       "feedName": "Lab Research",
-      "citationCount": 0,
+      "citationCount": 1,
       "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
@@ -1188,7 +1208,7 @@
       "published": "2022",
       "venue": "Water",
       "feedName": "Lab Research",
-      "citationCount": 7,
+      "citationCount": 8,
       "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "ac6397222c96e268d9875d49caffce160835579a",

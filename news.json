@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:31:45Z",
+  "updated": "2026-12-20T14:02:14Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -122,6 +122,16 @@
       "screen": "left"
     },
     {
+      "title": "Cultivated or wild-harvested? Production source shapes consumer acceptance of insect-based foods",
+      "abstract": "",
+      "authors": "Zining Wang, Yanzhe Yuan",
+      "published": "Apr 2027",
+      "feedName": "Food Quality & Preference",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003770?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Who values what in herbal teas? A consumer segmentation approach based on latent constructs and cluster analysis",
       "abstract": "",
       "authors": "Roberto Carbone, Daniela Spina, Mario D'Amico et al.",
@@ -148,16 +158,6 @@
       "published": "Apr 2027",
       "feedName": "Food Quality & Preference",
       "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003733?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Intensity-dependent bitterness suppression in sucrose–NaCl–quinine mixtures: Static perception, temporal dynamics, and consumer liking",
-      "abstract": "",
-      "authors": "Aili Wang, Ping Yang, Xinyi Li et al.",
-      "published": "Apr 2027",
-      "feedName": "Food Quality & Preference",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0950329326003708?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -282,6 +282,36 @@
       "screen": "left"
     },
     {
+      "title": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation",
+      "abstract": "",
+      "authors": "Elahesadat Hosseini, Farzad Mohammadi, Ismail Fliss",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01342-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01342-0/MediaObjects/41538_2026_1342_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "Distinct roles of Gardenia floral parts in aroma formation and quality improvement of scented tea",
+      "abstract": "",
+      "authors": "Sirui Wang, Huimin An, Xiaodie Zhou et al.",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01270-z",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01270-z/MediaObjects/41538_2026_1270_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
+      "title": "The unenforced entitlement: a call to re-embed the right to food in global food-systems governance",
+      "abstract": "",
+      "authors": "Menno van der Velde, Marijn van der Velde",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01261-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01261-0/MediaObjects/41538_2026_1261_Fig1_HTML.png",
+      "screen": "left"
+    },
+    {
       "title": "Whey protein isolate binding attenuates the α-glucosidase inhibitory and postprandial glucose-lowering effects of tea polyphenols",
       "abstract": "",
       "authors": "Jianjian Gao, Zhiyuan Lin, Xinyao Han et al.",
@@ -289,36 +319,6 @@
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01294-5",
       "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01294-5/MediaObjects/41538_2026_1294_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Diversity and relationships of agronomic traits, glucosinolate profiles, and nutritional quality in tuber mustard germplasm",
-      "abstract": "",
-      "authors": "Hongmei Di, Zhongrong Guan, Ling Rao et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01337-x",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01337-x/MediaObjects/41538_2026_1337_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Processing-sensitive antioxidant-associated metabolites reveal compositional divergence between virgin and refined camellia oils",
-      "abstract": "",
-      "authors": "Luyao Wang, Qingyang Li, Jiarong She et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01281-w",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01281-w/MediaObjects/41538_2026_1281_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "A randomized, double-blind, controlled trial on the effects of ambient yogurt containing live Lacticaseibacillus rhamnosus GG on gastrointestinal symptoms in adults",
-      "abstract": "",
-      "authors": "Zeyu Jiang, Rong Liang, Dong Liang et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01265-w",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01265-w/MediaObjects/41538_2026_1265_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -522,42 +522,42 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4310: Prehydrolysis Is Not Always Better: Digestion Behavior and GLP-1/CCK Secretion of Plant Proteins and Their Prehydrolyzed Peptides",
-      "abstract": "Background/Objectives: Prehydrolysis is often regarded as an effective method for enhancing the absorption and bioactivity of plant proteins. However, there is a lack of direct evidence, within a unified framework, linking the degree of hydrolysis to intestinal hormone secretion activity. Methods: Using the unified INFOGEST in vitro gastrointestinal digestion system and the STC-1 enteroendocrine cell model, we compared the digestive behavior, peptomic characteristics, and ability to stimulate GLP-1/CCK secretion of soy protein (SPI), rice protein (RPI), vital wheat gluten (WPI), and their prehydrolyzed peptides (SPs, RPs, WPs). Results: SPI had the highest digestibility (81.57%), characterized by dynamic changes involving depolymerization and repolymerization; RPI had the lowest digestibility (41.11%) and exhibited a relatively stable structure; and WPI underwent depolymerization primarily in the intestinal tract. Prehydrolysis increases the proportion of peptides with low molecular weight, but this does not necessarily indicate increased hormonal secretory activity. Proteins and peptide digestion products derived from rice and soybeans are more effective at enhancing GLP-1/CCK secretion. Peptidomic and structural profiling further suggested that peptide segments enriched in hydrophobic, aromatic, and branched-chain amino acids at the N- and C-termini, together with the retention of &alpha;-helices and &beta;-turns and a lower proportion of random coils, may contribute to hormone release. Conclusions: Functional potential depends on structure, changes in conformation during…",
-      "authors": "Qiaoli Zhang, Shengjuan Yu, Saiya Hou et al.",
+      "title": "Nutrients, Vol. 18, Pages 4317: Age-Related and Regional Differences in Complementary Feeding Practices Among Children Aged 6–23 Months in Türkiye: A Multicenter Cross-Sectional Study",
+      "abstract": "Background: Complementary feeding (CF) involves food introduction, texture progression, and acquisition of independent feeding skills. We examined age-related patterns and regional differences in CF practices among children aged 6&ndash;23 months in T&uuml;rkiye. Methods: This multicenter cross-sectional study included 2207 children recruited through non-probability sampling from pediatric outpatient clinics in 15 provinces across five regions. Maternal interviews assessed food tasting before formal CF initiation, first foods, texture introduction and current use, feeding skills, mealtime practices, and introduction of individual foods. Regional associations with introduction before 12 months were assessed for 47 foods using adjusted logistic regression (n = 1107), with investigator-clustered CR1 and CR2/Satterthwaite models in 19 clusters (n = 1079). A sensitivity analysis excluded unknown and missing food-introduction responses. Results: Caregiver-reported food tasting before formal CF initiation occurred in 60.8%, while 70.6% initiated formal CF at 6 months. Yogurt (66.6%), vegetables (39.5%), and fruit (28.5%) were the most common first foods. Pur&eacute;ed/blended foods were less commonly consumed in older age groups, whereas foods in small pieces were more commonly consumed. Hand self-feeding was reported in 19.6% of children in the youngest age group versus 73.3% in the oldest age group, while independent spoon use was reported in 3.2% versus 61.0%, respectively. Regional associations with texture-feeding patterns were significant after age-group adjustment (all glob…",
+      "authors": "Sıddika Songül Yalçın, Sevim Gonca Kocagözoğlu, Meltem Dinleyici et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4310",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4317",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4309: Effects of 1,25-Dihydroxyvitamin D3 on Natural Killer Cell Activity and Functional Markers in High-Fat Diet-Fed and Diabetic Mice",
-      "abstract": "Background/Objectives: Type 2 diabetes mellitus (T2DM) is linked to immune dysfunction, including reduced natural killer (NK) cell activity. Vitamin D exerts immunomodulatory effects on innate and adaptive immunity; however, its impact on NK cell functions in T2DM remains unclear. Methods: Male C57BLKS/J-m+/m+ mice fed a control (CON) or high-fat diet (HFD) and male C57BLKS/J-db/db (DB) mice fed the control diet were maintained for 7 weeks. Splenocytes were cultured for 24 h with or without 1,25-dihydroxyvitamin D3 (1,25[OH]2D3). Flow cytometry was employed to analyze splenocyte subpopulations. NK cell-specific intracellular expression of interferon-gamma (IFN-&gamma;), mammalian target of rapamycin (mTOR), and transforming growth factor-beta 1 (TGF-&beta;1) as well as surface expression of cluster of differentiation 107a (CD107a) and natural killer group 2, member D (NKG2D) were determined. Additionally, the expression levels of genes related to TGF-&beta;1, its receptors, vitamin D, and NK cell activation were assessed. Results: Splenic NK cell activity was significantly lower in DB mice than in HFD mice. The percentage of mature NK cells was lower in DB mice than in CON and HFD mice. In vitro 1,25(OH)2D3 treatment decreased surface NKG2D expression and intracellular IFN-&gamma; and mTOR expression in DB and HFD mice, and intracellular TGF-&beta;1 expression across all groups. Furthermore, 1,25(OH)2D3 reduced mRNA levels of Tgfb1 and Tgfbr2 in splenocytes from HFD-fed and DB mice, and of Tgfbr1 in DB mice. Conclusions: The study showed lower NK cell activity in DB mice, w…",
-      "authors": "YeKyoung Son, Ga Young Lee, Ungue Shin et al.",
+      "title": "Nutrients, Vol. 18, Pages 4316: Helicobacter pylori Seropositivity Steepens the Relationship Between Dietary Cadmium from Wheat Flour and Blood Cadmium in Pakistani Adults: A Flour-to-Blood Cross-Sectional Study",
+      "abstract": "Background/Objectives: Wheat flour is the main staple in Pakistan and carries both essential minerals and toxic metals. H. pylori lowers the absorption of iron and vitamin B12, and low iron stores raise the gut uptake of cadmium. Whether H. pylori changes how much cadmium in flour reaches the blood has not been studied. Methods: In a hospital-based cross-sectional study in Multan, Pakistan, 80 wheat flour samples (refined or whole-wheat, unfortified or fortified; 20 per group) were analyzed for 12 elements by ICP-MS and for phytate by a colorimetric method. Each of 240 adults was linked to the flour used at home and from the bakery, and the daily intake of each element was calculated. Serum anti-H. pylori IgG was measured by ELISA. Whole-blood Pb, Cd and Mn, serum Fe, Zn and Cu, ferritin, vitamin B12, CRP and a blood count were measured in the same participants. Data were analyzed by ANOVA with post hoc tests and by linear and logistic regression with intake &times; serostatus interaction terms. Results: In all, 114 adults (47.5%) were H. pylori-positive. Unfortified refined flour had the least iron (7.1 &plusmn; 1.4 mg/kg) and zinc (9.0 &plusmn; 2.1 mg/kg). Fortification raised zinc in refined flour to 29.9 &plusmn; 3.1 mg/kg and lowered its phytate: zinc molar ratio from 33.2 to 8.8. Flour cadmium alone gave 35.2 &plusmn; 22.8% of the EFSA tolerable weekly intake. After adjustment, H. pylori-positive adults had 57.4% higher blood cadmium (95% CI 42.8&ndash;73.5), 22.4% lower ferritin, 57.6 pg/mL lower vitamin B12, and lower serum iron, serum zinc and hemoglobin. Anemia af…",
+      "authors": "Khadija Ashraf, Hamza Shafiq, Mamoona Amir et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4309",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4316",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4308: Mediterranean Diet Adherence, Diabetic Retinopathy, Renal Involvement, and Microvascular Burden in Type 2 Diabetes: An Explainable Machine-Learning Analysis",
-      "abstract": "Background/Objectives: We primarily examined the association between Mediterranean diet adherence and concurrent microvascular burden, while also evaluating prevalent diabetic retinopathy, renal involvement, and any microvascular complication in adults with type 2 diabetes (T2D). A complementary objective was to assess the incremental contribution of dietary adherence to the classification of documented microvascular complications. Methods: This cross-sectional secondary analysis included 680 adults with T2D. Mediterranean diet adherence was assessed using the 14-item Mediterranean Diet Adherence Screener (MEDAS-14). Associations were examined using multivariable binary logistic regression and proportional-odds ordinal logistic regression. Four classification approaches were evaluated using five-fold stratified cross-validation, with Gradient Boosting interpreted using SHapley Additive exPlanations (SHAP). Results: Retinopathy was present in 29.3% of participants, renal involvement in 31.6%, and any microvascular complication in 44.1% of evaluable participants. In the principal fully adjusted models, each 1-point higher MEDAS-14 score was associated with lower odds of retinopathy (OR 0.827, 95% CI 0.754&ndash;0.906), renal involvement (OR 0.858, 95% CI 0.792&ndash;0.929), any microvascular complication (OR 0.838, 95% CI 0.774&ndash;0.908), and belonging to a higher microvascular burden category (common OR 0.838, 95% CI 0.779&ndash;0.901); all p &lt; 0.001. Adjusted categorical associations were less consistent. Classification performance showed moderate discrimination (ROC-…",
-      "authors": "Alcibíades Segundo Díaz Vera, José Abellán Alemán, Miladi del Socorro Golac Rabanal et al.",
+      "title": "Nutrients, Vol. 18, Pages 4315: Food Insecurity, SARS-CoV-2 Seropositivity, Overweight/Obesity and Metabolic Syndrome in Mexican Adults: A Cross-Sectional Analysis of a National Survey",
+      "abstract": "Background: Overweight and obesity are critical public health challenges in Mexico. The interaction between food insecurity, socioeconomic status, and the impact of the COVID-19 pandemic on metabolic outcomes remains understudied. Objective: To estimate and contrast the associations between moderate/severe food insecurity, SARS-CoV-2 infection and socioeconomic level, and OVOB and metabolic syndrome (MS) in Mexican adults using ENSANUT-COVID-19 data. Methods: A cross-sectional analysis was conducted on a complete-data analytic subsample of 2165 Mexican adults (aged &ge;20) from the ENSANUT-COVID-19 2020 survey. Food insecurity was categorized as food security (FS: security/mild insecurity) versus food insecurity (FI: moderate/severe). Multivariate logistic regression models, which were adjusted for the survey design, were used to evaluate OVOB and MS while controlling for SARS-CoV-2 seropositivity, wealth, education, and demographics. Both models were fitted using the same analytic subsample. MS was defined using modified WHO criteria. Results: The prevalence of FI was 23.8%. The MS prevalence was significantly higher in the FI group than in the FS group (27.3% vs. 20.6%; p = 0.041), with a higher prevalence of insulin and glucose alterations (44.3% vs. 35.5%; p = 0.016). In adjusted models, FI was associated with higher odds of MS (OR 1.50; 95% CI 1.03&ndash;2.19), but not OVOB (OR 0.95; 95% CI 0.69&ndash;1.33). Conversely, SARS-CoV-2 seropositivity was associated with higher odds of OVOB (OR 1.42; 95% CI 1.02&ndash;1.97) but not MS (OR 0.97; 95% CI 0.69&ndash;1.36). Highe…",
+      "authors": "Carlos Galindo-Gómez, Lucia Cuevas-Nasu, Armando García-Guerra et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4308",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4315",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4305: Nutritional Risk Identifies Sarcopenia Associated with Mortality in Interstitial Lung Disease: A Prospective Single-Center Cohort Study",
-      "abstract": "Background/Objectives: Sarcopenia is an important extrapulmonary manifestation of interstitial lung disease (ILD), yet routine screening remains limited. Because malnutrition and sarcopenia share pathways such as low body weight, weight loss, and reduced intake, we evaluated whether nutritional risk assessed by the Malnutrition Universal Screening Tool (MUST) could identify sarcopenia, and whether sarcopenia and nutritional risk were associated with mortality. Methods: In this single-center prospective cohort study, adults with multidisciplinary discussion-confirmed ILD were consecutively enrolled from an ongoing registry. Sarcopenia was diagnosed using the Asian Working Group for Sarcopenia (AWGS) 2019 criteria, and nutritional risk was assessed using MUST. Associations with sarcopenia and all-cause mortality were evaluated using multivariable logistic regression and Cox models. Results: Of 333 patients screened, 291 were included. Sarcopenia was identified in 71 patients (24.4%) and was associated with older age, greater physiological impairment, reduced exercise capacity, and poorer quality of life. Its prevalence was higher among patients with medium-to-high versus low MUST-defined nutritional risk (53.7% vs. 15.6%, p &lt; 0.001), and medium-to-high risk was independently associated with sarcopenia (adjusted odds ratio 6.72, 95% CI 3.45&ndash;13.08; p &lt; 0.001). During a median 3.1-year follow-up, 35 patients died. After adjustment for nutritional risk and the Gender&ndash;Age&ndash;Physiology index, sarcopenia was associated with higher mortality (adjusted hazard rat…",
-      "authors": "Li-Chun Liu, Ya-Ling Wang, Yu-Wan Liao et al.",
+      "title": "Nutrients, Vol. 18, Pages 4313: BMI Variability in Relation to First MetS Reversal and Long-Term MetS Status Patterns Among Adults with Established MetS: A Prospective Cohort Study",
+      "abstract": "Background/Objectives: We examined associations of BMI variability with first metabolic syndrome (MetS) reversal and long-term MetS status patterns, and explored variation by net BMI change and baseline BMI. Methods: Time-varying Cox models assessed time-updated BMI variability (standard deviation [SD], coefficient of variation [CV], and average real variability [ARV]) in relation to first reversal among 2623 adults with baseline MetS (Hubei ChinaHEART cohort, 2015&ndash;2023). Post-landmark MetS status patterns were analyzed using multinomial logistic regression in 1917 participants from the 2019 landmark cohort. Results: First MetS reversal was observed in 884 participants (33.7%). In the primary model, HRs were 1.12 (95% CI, 1.03&ndash;1.22) per 1 kg/m2 higher SD and 1.04 (95% CI, 1.02&ndash;1.06) per 1-percentage-point higher CV; ARV was not significantly associated with reversal. After adjustment for time-updated net BMI change, HRs declined to 1.06 (95% CI, 0.97&ndash;1.16) for SD and 1.02 (95% CI, 1.00&ndash;1.05) for CV, with neither remaining significant. After Holm correction, positive associations in the primary model remained significant for SD and CV during BMI-loss person-time and for CV in the overweight and obesity strata. For stable reversal versus persistent MetS, ORs were 1.30 (95% CI, 1.03&ndash;1.64) for SD and 1.08 (95% CI, 1.01&ndash;1.15) for CV. No metric was significantly associated with stable reversal versus fluctuating MetS in direct comparisons. Conclusions: Overall associations with first reversal weakened after adjustment for time-updated net…",
+      "authors": "Likun Ren, Jie Cai, Junfeng Qi et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4305",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4313",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",
@@ -1069,7 +1069,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 2,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:35:39Z",
+  "updated": "2026-12-21T20:45:39Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -42,42 +42,52 @@
       "screen": "left"
     },
     {
-      "title": "Integrated flavoromics and metagenomics characterize flavor dynamics and associated microbial changes in Gracilariopsis lemaneiformis during kombucha fermentation",
+      "title": "Soy lecithin–milk fat globule membrane blending modulates physical stability and in vitro lipid digestion of infant formula emulsions",
       "abstract": "",
-      "authors": "Lingqi Yu, Na Zhou, Mengyao Zhao et al.",
+      "authors": "Yueling Tian, Zhiyu Yuan, Xinzhe Che et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048958?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048478?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Structure–function relationship of structurally homologous citrus flavonoids as Pickering stabilizers: Glycosylation effect and cyclodextrin regulation",
+      "title": "Structural complexities of fructooligosaccharides in Polygonatum sibiricum rhizomes revealed by 3D-chromatography and 2D-NMR",
       "abstract": "",
-      "authors": "Lanlan Hu, Jiahui Lu, Yiwen Fang et al.",
+      "authors": "Yi Zheng, Junyi Liu, Yang Han et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048739?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049253?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Microfluidization of faba bean ( Vicia faba L.) protein and its effects on the structural, physicochemical, and foaming properties",
+      "title": "Octenyl succinic anhydride-modified kudzu starch as a Pickering stabilizer for yolk-free mayonnaise: structure, physicochemical stability and sensory properties",
       "abstract": "",
-      "authors": "Fangzhou Wang, Iness Khatiri, Matthieu Creton et al.",
+      "authors": "Fang Fang, Jiahui Sui, Shuyu Cheng et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049137?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049113?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Food-contact plastic migration and metabolic hepatotoxicity of tris(2,4-di-tert-butylphenyl) phosphate (AO168=O)",
+      "title": "Encapsulation of Litsea cubeba essential oil in chitosan–gum arabic nanoparticles: Formulation, characterization, and preservative effects on postharvest pepper ( Capsicum annuum L.)",
       "abstract": "",
-      "authors": "Zijuan Peng, Feifei Xue, Yuzhu Zhang et al.",
+      "authors": "Lingzhi Zhang, Zhiwei Zhang, Yulian Chen et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048934?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626048831?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
+      "title": "Towards data-driven food value chain ecosystems",
+      "abstract": "",
+      "authors": "Cor Verdouw, Siavash Farahbakhsh, Machiel J. Reinders et al.",
+      "published": "Feb 2027",
+      "feedName": "Trends in Food Sci & Tech",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008058?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -108,16 +118,6 @@
       "published": "Feb 2027",
       "feedName": "Trends in Food Sci & Tech",
       "url": "https://www.sciencedirect.com/science/article/pii/S0924224426008095?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Phenylethanoid glycosides from Cistanche deserticola as functional food ingredients: Processing stability, matrix interactions, delivery systems, and microbiota-dependent biotransformation",
-      "abstract": "",
-      "authors": "Xuan Ma, Kejing Yan, Pengyu Zhu et al.",
-      "published": "Feb 2027",
-      "feedName": "Trends in Food Sci & Tech",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0924224426007818?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -242,6 +242,16 @@
       "screen": "left"
     },
     {
+      "title": "Construction and application of a concise synthetic microbiota for low-temperature Daqu based on a triple-constraint strategy: Strain interaction, flavor characteristic, and safety information",
+      "abstract": "",
+      "authors": "Xingtao Chen, Hua Tang, Xin Liu et al.",
+      "published": "Jun 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003746?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "A PslG glycoside hydrolase-engineered bacteriophage enhances Pseudomonas aeruginosa biofilm removal and limits its colonization of refrigerated silver pomfret",
       "abstract": "",
       "authors": "Kairui Zhao, Chan Zhang, Xin Fang et al.",
@@ -272,53 +282,43 @@
       "screen": "left"
     },
     {
-      "title": "Thymine enhances freeze-drying survival of Lactiplantibacillus plantarum LIP-1 through pyrimidine-associated metabolism and membrane fatty acid remodeling",
+      "title": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation",
       "abstract": "",
-      "authors": "Jingjing E, Yujie Yuan, Xuan Bai et al.",
-      "published": "Apr 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S074000202600362X?dgcid=rss_sd_all",
-      "image": "",
+      "authors": "Elahesadat Hosseini, Farzad Mohammadi, Ismail Fliss",
+      "published": "Dec 2026",
+      "feedName": "npj Science of Food",
+      "url": "https://www.nature.com/articles/s41538-026-01342-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01342-0/MediaObjects/41538_2026_1342_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae",
+      "title": "Distinct roles of Gardenia floral parts in aroma formation and quality improvement of scented tea",
       "abstract": "",
-      "authors": "Fiona Småros, Vilma M. Tiainen, Marja Ilmén et al.",
+      "authors": "Sirui Wang, Huimin An, Xiaodie Zhou et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01283-8",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01283-8/MediaObjects/41538_2026_1283_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01270-z",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01270-z/MediaObjects/41538_2026_1270_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Integrated screening of Lycium barbarum polyphenols as functional food ingredients for alleviating obesity-related lipid accumulation",
+      "title": "n-3 PUFAs reprogram macrophage mechanosensitivity by modulating membrane lipid order to suppress inflammation",
       "abstract": "",
-      "authors": "Yuyang Liu, Yan Zhang, Qida Li et al.",
+      "authors": "Ya Liu, Yanhong Zhang, Na Qi et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01321-5",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01321-5/MediaObjects/41538_2026_1321_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01332-2",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01332-2/MediaObjects/41538_2026_1332_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Unraveling the molecular basis of flavor differences across grades of Hehong black tea via metabolomics and molecular docking",
+      "title": "The unenforced entitlement: a call to re-embed the right to food in global food-systems governance",
       "abstract": "",
-      "authors": "Yi Huang, Min Lin, Yingxuan Ye et al.",
+      "authors": "Menno van der Velde, Marijn van der Velde",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01305-5",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01305-5/MediaObjects/41538_2026_1305_Fig1_HTML.png",
-      "screen": "left"
-    },
-    {
-      "title": "Structure guided valorization of insoluble dietary fiber from food processing byproducts beyond solubilization",
-      "abstract": "",
-      "authors": "Zhengda Li, Xiyan Wang, Muzi Tian et al.",
-      "published": "Dec 2026",
-      "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01367-5",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01367-5/MediaObjects/41538_2026_1367_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01261-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01261-0/MediaObjects/41538_2026_1261_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -402,6 +402,16 @@
       "screen": "right"
     },
     {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "abstract": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Biotech",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+      "screen": "right"
+    },
+    {
       "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
       "abstract": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
       "authors": "",
@@ -432,13 +442,33 @@
       "screen": "right"
     },
     {
-      "title": "Scientists discover why a 100-year-old mushroom disease won't go away",
-      "abstract": "Scientists have uncovered a surprising secret behind a mushroom disease that has frustrated growers for more than a century: It involves more than 17 species of harmful bacteria, not just one. The discovery could explain why treatments have struggled to stop the disease and open the door to more effective, eco-friendly solutions.",
+      "title": "Two natural molecules could rival Ozempic with fewer side effects",
+      "abstract": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
       "authors": "",
-      "published": "Oct 2026",
-      "feedName": "ScienceDaily Biotech",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261008102716.htm",
-      "image": "https://www.sciencedaily.com/images/1920/mushroom-farm.webp",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+      "image": "https://www.sciencedaily.com/images/1920/weight-loss-molecule-woman.webp",
+      "screen": "right"
+    },
+    {
+      "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+      "abstract": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+      "image": "https://www.sciencedaily.com/images/1920/fresh-garlic-close.webp",
+      "screen": "right"
+    },
+    {
+      "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+      "abstract": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+      "image": "https://www.sciencedaily.com/images/1920/smartphone-tracking-nutrition-facts-and-calories-in-food.webp",
       "screen": "right"
     },
     {
@@ -449,36 +479,6 @@
       "feedName": "ScienceDaily Nutrition",
       "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
       "image": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
-      "screen": "right"
-    },
-    {
-      "title": "A few days of high-fat eating could fuel inflammation for weeks",
-      "abstract": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-      "image": "https://www.sciencedaily.com/images/1920/towering-triple-decker-burger-chicken-wings-and-french-fries.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-      "abstract": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-      "image": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-      "abstract": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-      "image": "https://www.sciencedaily.com/images/1920/raw-meat-and-fish-salmon-beef-pork-chicken.webp",
       "screen": "right"
     },
     {
@@ -522,42 +522,42 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4320: Dietary Fatty Acid Composition Modulates Adipose Tissue Inflammation and Adipose–Muscle Crosstalk in High-Fat-Fed Rats",
-      "abstract": "Background/Objectives: Obesity-associated inflammation disrupts communication between adipose tissue (AT) and skeletal muscle, contributing to metabolic dysfunction. Preservation of skeletal muscle metabolic function is important for healthy aging, and dietary polyunsaturated fatty acids (PUFA) have emerged as a potential nutritional strategy to modulate adipose&ndash;muscle crosstalk. However, their effects during short- and longer-term high-fat feeding remain unclear. This study examined whether high-fat (HF) diets enriched with n-3 or n-6 PUFA alter AT inflammatory characteristics, adipose&ndash;muscle cross talk, and insulin-related responses in L6 myotubes. Methods: Male Sprague-Dawley rats were fed isocaloric HF, HFn-3 PUFA, or HFn-6 PUFA diets for 2 or 12 weeks. Epididymal white AT (eWAT) inflammatory gene expression was assessed, and adipose-conditioned media (ACM) were generated from eWAT explants cultured with or without lipopolysaccharide. L6 myotubes were cultured in ACM to measure inflammatory gene expression, the abundance of phosphorylated insulin signaling proteins and glucose uptake under insulin-stimulated conditions. Cytokine concentrations were measured in ACM. Results: Dietary fatty acid composition influenced eWAT fatty acid composition. eWAT expression of MCP-1 and TGF-&beta; was greater at 12 than at 2 weeks, whereas most inflammatory markers and secreted cytokines were unaffected by diet. Similarly, ACM-induced inflammatory gene expression in L6 myotubes differed primarily between time points rather than among diet groups. However, ACM from HFn-6-fe…",
-      "authors": "Alyssa Lucchesi, Jennifer M. Monk, David W. L. Ma et al.",
+      "title": "Nutrients, Vol. 18, Pages 4326: Development and Evaluation of Standardized Blueberry Confections from Whole Blueberry Powder and Blueberry Extract: Physicochemical Characterization, Sensory Acceptability, and Pilot Crossover",
+      "abstract": "Background/Objectives: Whole fruits and fruit extracts represent distinct nutritional interventions because the native food matrix can influence polyphenol stability, bioaccessibility, and metabolism. However, clinical comparisons are limited by variation in anthocyanin content and the lack of standardized delivery systems. This study developed two blueberry confections formulated with either whole freeze-dried blueberry powder (BBPC, 10.83 &plusmn; 0.53 mg ACN/g) or anthocyanin-rich blueberry extract (BBEC, 115.29 &plusmn; 0.43 mg ACN/g) to compare matrix-dependent effects while delivering equivalent anthocyanin doses. Methods: Gelatin-based confections were prepared and evaluated for anthocyanin stability, physicochemical properties, and consumer acceptability. In a randomized crossover pilot study, 12 healthy adults (BMI 25.0 &plusmn; 2.8 kg/m2) consumed each confection, providing a standardized dose of ~125 mg anthocyanins, equivalent to ~1 cup of fresh blueberries. Targeted anthocyanin recovery and metabolite profile assessment were conducted on 24 h urine collections before and after each intervention. Results: Both formulations remained stable during 4 weeks of refrigerated storage, reaching a hardness of 48.8 N (BBEC) and 59.5 N (BBPC). They showed similar consumer acceptability (6.3 vs. 6.2 on a 9-point scale; p = 0.250). Total anthocyanins recovered in 24 h urine (~0.05% of dose) did not differ between interventions (100.1 &plusmn; 33.3 nmol for BBEC vs. 107.3 &plusmn; 90.8 nmol for BBPC, p &gt; 0.05). However, BBEC produced significantly higher urinary malvidin g…",
+      "authors": "Jennifer Ahn-Jarvis, Meredith R. Myers, Ken Riedl et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4320",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4326",
+      "image": "https://mdpi-res.com/nutrients/nutrients-18-04326/article_deploy/html/images/nutrients-18-04326-ag-550.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 18, Pages 4325: Gestational Anemia and Iron Deficiency by Indigenous Ethnicity and Migration Status Among Pregnant Women in La Guajira, Colombia: A Cross-Sectional Study",
+      "abstract": "Background/Objectives: Gestational anemia (GA), primarily caused by iron deficiency (ID), is a major public health issue linked to adverse maternal and perinatal outcomes. In La Guajira, Colombia, a region with a predominantly Wayu&uacute; Indigenous population and substantial Venezuelan migration, local evidence on GA and its determinants is scarce. This study aimed to estimate the prevalence of GA and identify factors associated with GA among third-trimester pregnant women in Riohacha, La Guajira. Methods: A cross-sectional study was conducted among 431 pregnant women attending an Indigenous-focused health facility in Riohacha, La Guajira. Hematocrit, hemoglobin, serum ferritin (SF), soluble transferrin receptor (sTfR), and C-reactive protein levels were measured. GA was defined as hemoglobin &lt;11 g/dL and SF depletion as &lt;12 &mu;g/L. Hierarchical logistic regression models were used to identify associated factors. Results: The prevalence of GA was 53.4% (95% CI: 48.7&ndash;58.1), and SF depletion was observed in 63.8% of participants. Being born in Venezuela was modestly associated with GA (adjusted OR [aOR] = 1.53; 95% CI: 1.02&ndash;2.28), whereas belonging to the Wayu&uacute; Indigenous group (aOR = 2.06; 95% CI: 1.36&ndash;3.14) and cooking with firewood (aOR = 1.85; 95% CI: 1.04&ndash;3.29) were associated with SF depletion. The prevalence of low birth weight was 9.0% and did not differ across groups. Conclusions: GA and ID were highly prevalent among women attending this hospital, particularly those from Indigenous or migrant backgrounds. Socioeconomic vulnera…",
+      "authors": "Alejandra Puerto, Amith Arelis Aldana Lyons, Yamasain Romero Sánchez et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4325",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4319: Gastrointestinal Symptoms in PKU: An Under-Recognised Clinical Burden",
-      "abstract": "Background: Gastrointestinal (GI) symptoms have been reported in phenylketonuria (PKU), but their frequency, severity and assessment in routine care remain poorly characterised. We investigated self- and caregiver-reported GI symptoms in an international PKU cohort. Methods: This cross-sectional online survey included 61 questions on GI symptoms, PKU management, medication use and investigations. Recruitment was undertaken through PKU patient organisations and their online platforms. Results: A total of 515 questionnaires were completed, with 53% completed by adults with PKU and 47% by caregivers. The study population comprised 64% (328/515) females, with 48% (247/515) aged &le; 18 years and 52% (268/515) aged &gt; 18 years. Pharmacological treatments included sapropterin (23%; 117/515), sepiapterin (4%; 21/515), and pegvaliase (2%; 8/515). Most participants followed a low-protein diet (87%, n = 447) supplemented with protein substitute (86%, n = 444). Gastrointestinal (GI) symptoms were highly prevalent, with 79% (n = 409) of respondents reporting stomach pain and 46% (n = 237) reporting moderate-to-severe pain. Heartburn or reflux was reported by 56% (n = 286) of respondents, with 27% (n = 140) experiencing moderate-to-severe symptoms. Wind or bloating was the most frequently reported symptom (91%, n = 470), followed by burping (84%, n = 435), constipation (68%, n = 351) and nausea or vomiting (49%, n = 254). The proportion of participants reporting severe symptoms ranged from 4% to 12% across these domains. Nearly one quarter of respondents (24%; 124/515) reported using …",
-      "authors": "Alex Pinto, Catarina Rodrigues, Martina Tosi et al.",
+      "title": "Nutrients, Vol. 18, Pages 4324: Geriatric Nutritional Risk Index and Related Measures of Nutritional Status in Pancreatic Cancer: Patterns of Association with Patient Factors",
+      "abstract": "Background/Objectives: Poor nutritional status at diagnosis in pancreatic cancer (PC) impacts survival and other clinical outcomes. Inconsistent practice of nutritional assessment makes it difficult to identify patients most in need of nutritional intervention. This study examined the Geriatric Nutritional Risk Index (GNRI), a nutritional assessment tool, along with weight, body mass index (BMI), and serum albumin measured at diagnosis and their relationships with patient-specific clinical and demographic factors. Methods: This retrospective study used data from the electronic health records of 924 PC patients (age &ge; 18 years) treated at a large academic medical center between 2012 and 2020. Variables: GNRI (continuous and categorical), albumin, weight, and BMI at diagnosis, age, sex, race, cancer stage, tumor location, and smoking history. Analysis: descriptive statistics, chi-square tests, ANOVA, and general linear models. Results: Weight varied significantly by age and sex (p &lt; 0.05); the global test for cancer stage was not significant for weight in either the univariable or multivariable model, although stage III and IV contrasts were nominally lower than stage I and should be interpreted as exploratory. BMI varied significantly by sex, race, cancer stage, and smoking history (p &lt; 0.05); age was not a significant predictor of BMI after adjustment (p = 0.0712). Females had significantly lower weight (&beta; = &minus;9.13, 95% CI = &minus;11.68, &minus;6.58) and higher BMI (&beta; = 1.50, 95% CI = 0.63, 2.36) than males. Patients with stages III (p = 0.0420, &be…",
+      "authors": "Christina M. Grinstead, Oliver Grundmann, Tamara G. R. Macieira et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4319",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4324",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 18, Pages 4318: The Reproductive Exposome and Nutrition: Can Dietary Strategies Modulate Endocrine-Disrupting Chemical Exposure and Reproductive Outcomes in IVF and Recurrent Pregnancy Loss?",
-      "abstract": "Background: Recurrent pregnancy loss (RPL), infertility, and suboptimal assisted reproductive technology (ART) outcomes are increasingly recognized as multifactorial conditions in which environmental exposures may interact with nutritional and metabolic factors. Phthalates, bisphenols, per- and polyfluoroalkyl substances (PFAS), pesticides, and other environmental pollutants are examples of endocrine-disrupting chemicals (EDCs) that can enter the ovarian and reproductive microenvironment and interfere with endocrine signaling, redox homeostasis, inflammatory pathways, gametogenesis, implantation, and early embryonic development. Objectives: This narrative review aims to examine the role of diet and nutrition within the reproductive exposome, focusing on EDC exposure and reproductive outcomes in women undergoing in vitro fertilization (IVF) and other ART procedures and those experiencing RPL. Evidence Synthesis: Multiple EDCs have been detected simultaneously in follicular fluid, with reported associations with oocyte yield and maturation, fertilization, embryo development, and early pregnancy outcomes. Diet may contribute to exposure to some of these chemicals, while nutritional status may influence oxidative stress, inflammation, mitochondrial and metabolic function, and the gut microbiota. Although dietary interventions have demonstrated reductions in selected EDC exposure biomarkers, evidence that these reductions translate into improved IVF outcomes or reduced pregnancy loss remains insufficient. Evidence specifically addressing RPL is particularly limited. This is part…",
-      "authors": "Anastasios Potiris, Nikolaos Machairiotis, Athanasios Zikopoulos et al.",
+      "title": "Nutrients, Vol. 18, Pages 4323: Machine Learning for Response Prediction Across Lifestyle, Pharmacological and Surgical Obesity Treatments",
+      "abstract": "Response to obesity treatment varies substantially between individuals, creating a need for tools that can support treatment planning and identify patients who may require additional care. Machine learning (ML) offers approaches to integrating clinical, behavioural and biological information to estimate these responses. This narrative review examines applications of ML to lifestyle interventions, pharmacotherapy and metabolic and bariatric surgery, distinguishing predictions made before treatment initiation from those incorporating measurements collected during treatment, and considering prediction targets and model validation. Across treatment groups, models have been developed to predict continuous weight changes, attainment of weight-loss thresholds and longer-term weight trajectories or recurrence. Lifestyle studies illustrate the use of early weight changes and behavioural measurements to forecast subsequent outcomes, alongside exploratory applications of molecular profiling. Pharmacotherapy studies explore clinical and genetic predictors, although the timing of predictor collection and limited validation often constrain interpretation. Surgical studies include models based on routinely available clinical variables, with some undergoing multinational external validation. Despite promising findings, clinical translation is limited by small or selected samples, heterogeneous outcome definitions, incomplete reporting and insufficient evaluation in independent populations. Future studies should specify the clinical decision timepoint and the interval between prediction and…",
+      "authors": "Rocío Marugán-Pinos, Gema Frühbeck, Javier Gómez-Ambrosi et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4318",
-      "image": "https://mdpi-res.com/nutrients/nutrients-18-04318/article_deploy/html/images/nutrients-18-04318-ag-550.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 18, Pages 4317: Age-Related and Regional Differences in Complementary Feeding Practices Among Children Aged 6–23 Months in Türkiye: A Multicenter Cross-Sectional Study",
-      "abstract": "Background: Complementary feeding (CF) involves food introduction, texture progression, and acquisition of independent feeding skills. We examined age-related patterns and regional differences in CF practices among children aged 6&ndash;23 months in T&uuml;rkiye. Methods: This multicenter cross-sectional study included 2207 children recruited through non-probability sampling from pediatric outpatient clinics in 15 provinces across five regions. Maternal interviews assessed food tasting before formal CF initiation, first foods, texture introduction and current use, feeding skills, mealtime practices, and introduction of individual foods. Regional associations with introduction before 12 months were assessed for 47 foods using adjusted logistic regression (n = 1107), with investigator-clustered CR1 and CR2/Satterthwaite models in 19 clusters (n = 1079). A sensitivity analysis excluded unknown and missing food-introduction responses. Results: Caregiver-reported food tasting before formal CF initiation occurred in 60.8%, while 70.6% initiated formal CF at 6 months. Yogurt (66.6%), vegetables (39.5%), and fruit (28.5%) were the most common first foods. Pur&eacute;ed/blended foods were less commonly consumed in older age groups, whereas foods in small pieces were more commonly consumed. Hand self-feeding was reported in 19.6% of children in the youngest age group versus 73.3% in the oldest age group, while independent spoon use was reported in 3.2% versus 61.0%, respectively. Regional associations with texture-feeding patterns were significant after age-group adjustment (all glob…",
-      "authors": "Sıddika Songül Yalçın, Sevim Gonca Kocagözoğlu, Meltem Dinleyici et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/18/24/4317",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4323",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -600,6 +600,106 @@
       "url": "https://link.springer.com/article/10.1007/s00394-026-04182-6",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00394-026-04182-6/MediaObjects/394_2026_4182_Fig1_HTML.png",
       "screen": "right"
+    },
+    {
+      "title": "Valorization of industrial black soldier fly (Hermetia illucens) production residuals as bio-fertilizers and soil amendments: Insights from a tomato pot experiment.",
+      "abstract": "The growing black soldier fly (Hermetia illucens, BSF) farming industry generates residual streams, including exuviae, puparia, and dead adults, that are currently discarded or underutilized. This study evaluated the three BSF residuals (BSFR) separately as bio-fertilizers and soil amendments using mass-based application rates, allowing their distinct properties and agronomic responses to be compared. Chemical characterization revealed distinct elemental profiles among the three BSFR. Phytotoxicity assays showed concentration- and residual-specific effects: at 3% (w/v), puparia extract reduced tomato seed germination (36.7% vs. 90% in controls), whereas exuviae and adult extracts had little effect; at 10%, all BSFR prevented germination, with recovery remaining limited after puparia exposure. In the six-week pot experiment, 3% BSFR initially suppressed seedling vitality, but plants recovered from week three onward, ultimately yielding significantly higher vegetative biomass than both the unfertilized control and a commercial slow-release fertilizer (fresh biomass: F7,34 = 46.4, p < 0.001). The 3% application resulted in high transient concentrations of soluble N (up to 85 mg L⁻1) and P (1.9 mg L⁻1) in the leachate, followed by declining concentrations. Post-harvest soils retained elevated nitrate and ammonium (25-36 μg g⁻1). Despite distinct elemental profiles and leachate nutrient dynamics, all three BSFR at 3% supported similarly strong plant growth, indicating that elemental composition alone did not predict agronomic performance. Overall, these results demonstrate the p…",
+      "authors": "A. Jonas-Levi, I. Zohar",
+      "published": "2026",
+      "venue": "Waste Management",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": null,
+      "s2_paper_id": "1d80f49ecc6906784cfeea02e9bca577e05cb6ac",
+      "url": "https://doi.org/10.1016/j.wasman.2026.116041",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "Opportunities and limitations of image analysis-based microplastic quantification and characterization in a hydrological context",
+      "abstract": "Precise characterization of microplastic morphology and size distribution is essential for understanding particle mobility through porous media, since particle size and morphology strongly influence filtration, retention, and transport behavior. Image analysis has been investigated as a cost-effective and efficient way to quantify and measure polydisperse environmental microplastics, but it has yet to be proven effective for use in hydrological studies. In this study, three common image-analysis workflows were evaluated to quantify concentrations and size distributions of Nile Red-stained microplastics in laboratory transport studies. Filter images were captured using (1) a digital single-lens reflex camera; or (2) a stereomicroscope, both as random frames or as stitched full-filter images. Automated particle counts were compared to manual counts from various dilutions, based on panoramic full-filter images. Then, a controlled sand column experiment was conducted as proof-of-concept to evaluate method performance under advective transport conditions. All imaging approaches exhibited concentration-dependent sensitivity, with high particle densities causing quantification and sizing errors due to particle overlap (coincidence) and fluorescence halo effects. Stitched full-filter stereomicroscopic images were deemed too time-consuming for use in high-throughput hydrological studies, but DSLR photography and random frame-stereomicroscopy identified comparable breakthrough timing and mobility trends. Differences in particle recovery and relative concentration magnitudes were driv…",
+      "authors": "Ofir Meidan, I. Zohar, S. Arnon et al.",
+      "published": "2026",
+      "venue": "Microplastics and Nanoplastics",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "c1cb297987f2c744cd9d263c55831499cfb6769a",
+      "url": "https://doi.org/10.1186/s43591-026-00212-6",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "Phosphorus in Balance: Evaluating the Costs and Benefits of a Circular Economy Approach",
+      "abstract": "This paper presents a comprehensive cost-benefit analysis of producing alternative phosphorus (P) fertilizers from recycled water treatment residuals (Fe-WTR) and cowshed effluents. The cost-benefit values of Fe-WTR are compared to the net costs of recycling P using a synthetic adsorbent (commonly used practice-layered double hydroxide, P-LDH) and the costs of commercial fertilizers. Dairy wastewater is used as a source of P. The cost of 1 ton P using the Fe-WTR process is €329. In contrast, synthetic adsorbents (P-LDH) incur significantly higher costs, amounting to €3329 per ton, underscoring the economic advantage of utilizing waste-derived materials. Adopting Fe-WTR fertilizer not only offers substantial cost savings by avoiding landfill fees (€40 per ton) and wastewater discharge fines (€500 per ton) but also reduces environmental impacts when compared to the use of commercial P fertilizers (non-recycled P). The Fe-WTR method mitigates eutrophication and pollution, presenting the dual benefit of cost-effectiveness and environmental protection, which exceeds the common P recycling practice (LDH). Our conclusions are based on production processes in Israel and compared to previous cost estimations at the world level, assessing the potential gain from such circular production of P globally. Recycling P from waste streams can be economically viable and environmentally preferable at small and large economic scales, supporting global sustainability goals.",
+      "authors": "H. E. Ganem, I. Zohar, M. Litaor et al.",
+      "published": "2024",
+      "venue": "Journal of Environmental Science Studies",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": null,
+      "s2_paper_id": "5a7645fb724f2527117a809194848a4b84de25da",
+      "url": "https://doi.org/10.20849/jess.v7i2.1469",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "The impact of alternative recycled and synthetic phosphorus sources on plant growth and responses, soil interactions and sustainable agriculture - lettuce (Lactuca sativa) as a case model.",
+      "abstract": "This research assesses the efficacy of two phosphorus (P) adsorbents as alternative fertilizers in promoting lettuce growth. A synthetic Mg/Al-layered double hydroxide (LDH) and an iron-based recycled water treatment residual (Fe-WTR), both enriched with P from dairy wastewater and added at three dosage levels. We hypothesized that the adsorbents' physicochemical nature will overshadow the biological efforts in the plant ecosystem to increase P solubility, impacting plant growth, nutritional composition, and metabolite profiles. Fe-WTR significantly enhanced lettuce biomass compared to LDH. Yet, elemental analysis revealed higher or equal P concentrations in the low-biomass LDH plants relative to other treatments. Phosphorus uptake appears to influence the assimilation of other nutrients that divided into two groups: calcium, magnesium, zinc, and copper with notable correlations to P and nitrogen, iron, aluminum, vanadium and manganese with low correlations to P. Conversely, P retained poor correlation with most metabolites whereas iron showed a higher correlation with numerous metabolites. Analysis of metabolites, encompassing carbohydrates, the Krebs cycle, amino acids, nucleic acids, and stress and regulatory pathways, revealed diminished levels in the LDH treatments. Overall, carbon assimilation (plant growth) was more effectively predicted by soil P availability (adsorbent type and dose) rather than by cellular P concentration, suggesting root signaling was at play, influencing carbohydrate translocation to the roots. Diminished levels of cellular sugars further affect…",
+      "authors": "I. Zohar, H. E. Ganem, D. DiSegni et al.",
+      "published": "2024",
+      "venue": "Science of the Total Environment",
+      "feedName": "Lab Research",
+      "citationCount": 10,
+      "recentCitations": 1,
+      "quartile": "Q1",
+      "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
+      "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
+    },
+    {
+      "title": "Biogeochemical impacts on soil phosphorus and other macro- and micro elements solubility, ratios and forms during heatwaves",
+      "abstract": "Increased frequency and amplitude of extreme heat events can affect soil temperature, and biogeochemical processes. High temperatures may have contradicting geochemical and biological effects on essential elements solubility and forms. Endothermic behavior of minerals and oxides results in decreased solubility with increased temperature, while bio-mineralization is stimulated in response to high temperature. To elucidate heatwave impacts on soil biogeochemical processes, we performed a controlled soil incubation experiment and a field survey. Wet and dry alluvial soil sets were incubated at background temperature (33°C) for two weeks and then, a sequence of three heat events was induced (41°C/33°C alternations, five days each) followed by two short events of extreme heat (48°C for two days). Most soil indices changed trends after about 25-30 days. At the first part of the period, P, Al, Fe appeared to reflect endothermic behavior of (hydr)oxides and minerals in the dry soil (i.e., sorbed P was likely dependent on Fe (hydr)oxides dissolution), while trends of Fe/Al in the wet soil followed the dissolved organic C trend. Phosphatases enzymatic activities fluctuated positively with temperature, emphasizing the activity of residual extracellular enzymes sorbed to soil particles (dry soil) in addition to living cells excreted enzymes (wet soil). With the 3 rd heatwave, soluble P dramatically fluctuated with temperature, suggesting a sequence of temperature-enhanced bio-mineralization, releasing P to the soil solution, counteracted by geochemical sorption, removing P from solutio…",
+      "authors": "I. Zohar, Maria Khoury, Yael Kirshenbaum et al.",
+      "published": "2023",
+      "venue": "Goldschmidt2023 abstracts",
+      "feedName": "Lab Research",
+      "citationCount": 0,
+      "recentCitations": 0,
+      "quartile": null,
+      "s2_paper_id": "e71980935a3dcce1c2b9257fe6bd261b6cf61461",
+      "url": "https://doi.org/10.7185/gold2023.18565",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Iris Zohar",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
+      }
     },
     {
       "title": "Effect of Quinoa Protein Concentrate in Particulate and Fibrillar Forms on the Physico-Chemical Properties of Quinoa Starch Gels",
@@ -1069,7 +1169,7 @@
       "venue": "Clean Technology",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
       "url": "https://doi.org/10.3390/cleantechnol5030043",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:45:39Z",
+  "updated": "2026-12-22T03:08:04Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -282,43 +282,43 @@
       "screen": "left"
     },
     {
-      "title": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation",
+      "title": "Dietary influences on the human gut resistome based on metagenomic evidence",
       "abstract": "",
-      "authors": "Elahesadat Hosseini, Farzad Mohammadi, Ismail Fliss",
+      "authors": "Agustín Mayans-Moncho, Eduard Flores Ventura, Manuel Bernabeu et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01342-0",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01342-0/MediaObjects/41538_2026_1342_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01375-5",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01375-5/MediaObjects/41538_2026_1375_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "Distinct roles of Gardenia floral parts in aroma formation and quality improvement of scented tea",
+      "title": "From non-targeted profiling to regulatory-relevant evidence: a tiered, multi-omics decision framework for cultivated meat safety",
       "abstract": "",
-      "authors": "Sirui Wang, Huimin An, Xiaodie Zhou et al.",
+      "authors": "Kyung Seob Kim, Seoyoung Heo",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01270-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01270-z/MediaObjects/41538_2026_1270_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01304-6",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01304-6/MediaObjects/41538_2026_1304_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "n-3 PUFAs reprogram macrophage mechanosensitivity by modulating membrane lipid order to suppress inflammation",
+      "title": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae",
       "abstract": "",
-      "authors": "Ya Liu, Yanhong Zhang, Na Qi et al.",
+      "authors": "Fiona Småros, Vilma M. Tiainen, Marja Ilmén et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01332-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01332-2/MediaObjects/41538_2026_1332_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01283-8",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01283-8/MediaObjects/41538_2026_1283_Fig1_HTML.png",
       "screen": "left"
     },
     {
-      "title": "The unenforced entitlement: a call to re-embed the right to food in global food-systems governance",
+      "title": "Miscanthus lutarioriparius-derived xylo-oligosaccharides ameliorate T-2 toxin-induced lipid metabolism disorders and remodel the gut microbiota",
       "abstract": "",
-      "authors": "Menno van der Velde, Marijn van der Velde",
+      "authors": "Yi Xie, Liu Xu, Zizhuo Huang et al.",
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
-      "url": "https://www.nature.com/articles/s41538-026-01261-0",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01261-0/MediaObjects/41538_2026_1261_Fig1_HTML.png",
+      "url": "https://www.nature.com/articles/s41538-026-01326-0",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01326-0/MediaObjects/41538_2026_1326_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -362,6 +362,26 @@
       "screen": "left"
     },
     {
+      "title": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
+      "abstract": "Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably detected biomarkers of inflammation and heart failure at low concentrations. The findings are reported in Lab on a Chip.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/glass-capillary-as-a-m-1.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Silicone oil may influence how reliably disposable sensors detect antibiotics",
+      "abstract": "Vancomycin is an antibiotic used to treat a range of serious bacterial infections, including those caused by methicillin-resistant Staphylococcus aureus. It is important to monitor the levels of vancomycin in the body, as too little may be ineffective in treating the infection, while too much can increase the risk of kidney damage. The problem with measuring vancomycin in blood is that it can require special equipment, sample preparation and skilled personnel. Researchers are therefore looking at simpler methods of detection.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "Phys.org Analytics",
+      "url": "https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html",
+      "image": "https://scx1.b-cdn.net/csz/news/800/2026/silicone-oil-may-influ.jpg",
+      "screen": "right"
+    },
+    {
       "title": "Accidental discovery leads to a flu test that uses an airborne signal",
       "abstract": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
       "authors": "",
@@ -379,26 +399,6 @@
       "feedName": "Phys.org Analytics",
       "url": "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html",
       "image": "https://scx1.b-cdn.net/csz/news/800/2026/not-all-methane-produc.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
-      "abstract": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key component is a specially designed wide-angle deceleration lens that reduces electron kinetic energy to 1/50 of its initial value with fully corrected spherical aberration.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/electrons.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Scientists measure the changing aroma of Christmas trees",
-      "abstract": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "Phys.org Analytics",
-      "url": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
-      "image": "https://scx1.b-cdn.net/csz/news/800/2026/composite-featuring-a.jpg",
       "screen": "right"
     },
     {
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",

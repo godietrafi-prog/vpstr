@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:14:46Z",
+  "updated": "2026-12-23T08:18:22Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -162,6 +162,16 @@
       "screen": "left"
     },
     {
+      "title": "Authentic hair-guided development of a rapid and miniaturized LC-MSMS method for cocaine and its metabolites",
+      "abstract": "Cocaine, a central nervous system stimulant with a high potential for abuse and severe psychological and physical dependence, is often encountered in forensic and clinical cases. Hair provides an extended detection window compared with blood and urine, but presents interpretative challenges related to external contamination. Hydroxylated cocaine metabolites have been proposed as additional markers to support cocaine use, although many existing methods include limited metabolite panels and/or require large sample amounts. This study aimed to develop and validate a rapid, simple, and sensitive liquid chromatography-tandem mass spectrometry (LC-MSMS) method for cocaine and ten metabolites in hair, including benzoylecgonine (BE), anhydroecgonine methyl ester (AEME), ecgonine methyl ester (EME), norcocaine (NCOC), cocaethylene (CE), two hydroxy-benzoylecgonine isomers (m-OH-BE, p-OH-BE) and three hydroxy-cocaine isomers (m-OH-COC, p-OH-COC, and o-OH-COC) to improve interpretation of cocaine positive results in forensic hair testing. Method development incorporated authentic cocaine-positive hair specimens, which were combined into pooled samples and used to optimize hair amount and extraction conditions, including bead-mill and ultrasonic procedures, incubation time, and temperature. The optimized procedure consisted of 5 mg finely cut hair and 25 μL of internal standard (0.1 μg/mL COC-d3, BE-d3, CE-d3, NCOC-d3, EME-d3, p-OH-COC-d3, and m-OH-BE-d3), simultaneously homogenized and incubated in 1 mL methanol in a bead mill (five 1-min cycles, speed 6 m/s, dwell time 5 min). Twenty…",
+      "authors": "Alexis Palma, Brooke Fontaine, Tina M. Binz et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Anal. Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frans.2026.2046047",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Recycled graphite as a versatile electrode material: application to the electrochemical determination of theophylline",
       "abstract": "IntroductionThe development of electrochemical sensing platforms based on recycled materials represents a promising approach to more sustainable analytical methodologies. In this study, a carbon‐based electrode fabricated from material recovered from spent batteries was investigated for the electrochemical determination of theophylline.MethodsThe electrochemical behavior of theophylline was examined using cyclic voltammetry and differential pulse voltammetry.ResultsThe oxidation of theophylline showed an irreversible electrochemical response, and the dependence of the oxidation peak potential on pH indicated the involvement of protons in the electrode process. Scan‐rate studies indicated that the oxidation process was predominantly diffusion controlled. Under the selected experimental conditions (pH 3), differential pulse voltammetry measurements showed a linear response to theophylline over the concentration range of 1–10 µM. The limits of detection and quantification were estimated to be 0.30 and 0.90 µM, respectively.DiscussionThese results demonstrate the potential of carbon recovered from spent batteries as an electrode material for the electrochemical determination of theophylline without additional surface modification.",
       "authors": "Anđelija V. Bogdanović, Žaklina Z. Tasić, Milan B. Radovanović et al.",
@@ -192,12 +202,12 @@
       "screen": "left"
     },
     {
-      "title": "Water as an analytical target in near-infrared spectroscopy: from pharmaceutical quality control to nutraceutical authenticity",
-      "abstract": "Water often plays a critical role across all stages of drug development and manufacturing — governing not only solubility and bioavailability, but also solid-state transformations, granulation behavior, freeze-drying stability, and product authenticity. Near-infrared spectroscopy (NIRS) has become an indispensable tool in pharmaceutical analysis — rapid, non-destructive, and applicable across the full range of development and manufacturing stages. Yet one of its most distinctive features remains underutilized: water absorbs strongly in the NIR region providing a wealth of information, with different absorbance bands reflecting distinct hydrogen-bonding environments and water molecular structures that are directly relevant to pharmaceutical quality. This review explores how water molecular structure, tracked via NIRS, may represent previously underrecognized CQAs that Analytical Quality by Design (AQbD) frameworks have historically underexploited. Drawing on case studies spanning pharmaceutical quality control, process analytical technology (PAT), traditional Chinese medicine (TCM) extraction, and nutraceutical authenticity assessment, this review compiles and assigns specific water-sensitive NIR absorbance bands across these contexts, proposes a systematic Combination Band Water Matrix Coordinates (CB-WAMACs) framework for the analytically underexplored ∼1,880–2,020 nm spectral region, and shows how the capacity of NIR methods to resolve these water-sensitive bands and track their responses can serve as a Critical Method Attribute (CMA) within AQbD-structured method develop…",
-      "authors": "Jelena Muncan, Anastasiia Surkova",
-      "published": "Nov 2026",
-      "feedName": "Frontiers Anal. Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frans.2026.1896903",
+      "title": "Clove essential oil as a natural strategy to improve oxidative stability and preserve the quality of secretos alentejano pork meat during long-term frozen storage",
+      "abstract": "This study investigated the effects of clove essential oil (CEO) on the oxidative stability and quality of Alentejano × Duroc pork secretos during 24 months of frozen storage at −18 °C. Three independent meat batches were subjected to an untreated control or treatments with aqueous preparations containing nominal CEO concentrations of 50 or 500 ppm. Physicochemical composition, lipid oxidation, instrumental colour and texture, microbiological quality, and sensory characteristics were evaluated throughout storage. Peroxide values (PV) were influenced by storage duration, whereas no statistically significant effect of CEO treatment was detected. In contrast, CEO-treated samples exhibited lower thiobarbituric acid-reactive substances (TBARS) values, particularly at the higher concentration. After 24 months, TBARS values were 2.060 ± 0.066, 1.546 ± 0.000 and 0.847 ± 0.053 mg MDA/kg meat in the control, 50 ppm and 500 ppm treatments, respectively, corresponding to a numerical reduction of 58.9% in the 500 ppm treatment relative to the control. Fat and moisture contents and instrumental colour remained relatively stable, whereas instrumental texture and selected sensory attributes exhibited treatment-associated variations. No statistically significant antimicrobial effect was detected. Overall sensory acceptability was not significantly affected by CEO treatment in the original exploratory analysis, although this finding does not establish sensory equivalence. Overall, CEO, particularly at 500 ppm, showed potential to reduce secondary lipid oxidation during prolonged frozen stora…",
+      "authors": "Maria Inês Rouxinol, Sara Ricardo-Rodrigues, Patrícia Capelo Soares et al.",
+      "published": "Dec 2026",
+      "feedName": "Frontiers Food Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2051766",
       "image": "",
       "screen": "left"
     },
@@ -212,32 +222,22 @@
       "screen": "left"
     },
     {
-      "title": "Non-ionizing radiation for stabilizing millet, sorghum, and legume flours: a systematic review of enzyme inactivation, oxidative stability, and techno-functional quality",
-      "abstract": "BackgroundMillet, sorghum, and legume flours are nutritious, climate-resilient foods, but they turn rancid within days to weeks of milling because lipase and lipoxygenase degrade their lipids. Non-ionizing radiation (microwave, radiofrequency, infrared, ultraviolet, and pulsed light) can inactivate these enzymes rapidly without chemicals. This review evaluated how well these technologies stabilize such flours and their effects on nutritional and techno-functional quality.MethodsFollowing PRISMA 2020, Scopus was searched on 23 November 2026. Two reviewers independently screened records against PICOS criteria, data on treatments, enzyme activity, lipid oxidation, storage, and quality were extracted, and methodological and reporting characteristics were appraised against six criteria. Evidence was synthesized narratively by technology and crop, and the literature was mapped bibliometrically.ResultsOf 193 records, 35 studies with a stabilization outcome formed the core synthesis and nine provided contextual evidence. Microwave was tested in 16 studies, infrared in 15, radiofrequency in four, ultraviolet in three, and pulsed light in one; pearl millet was the most studied crop. Optimized microwave, radiofrequency, and infrared treatments of tempered grain reduced lipase activity by 48% to more than 99% and inactivated peroxidase almost completely, with grain moisture as the main process variable. Only 13 studies tested storage, and only three did so under ambient conditions (30–120 days); infrared-micronized maize flour kept its quality for 120 days instead of 30. Ultraviolet (3…",
-      "authors": "Nani Gopal Mudoi, Mriganka Shekhar Borah, Ajita Tiwari",
+      "title": "Correction: Edible oil microencapsulation for food fortification: technologies, encapsulating systems, and functional applications",
+      "abstract": "",
+      "authors": "Tayane de Jesus Freitas, Deborah Murowaniecki Otero, Fabiane do Espírito Santo de Jesus et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2032519",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.2076865",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Production, biological functions, and health implications of bioactive peptides from dairy proteins",
-      "abstract": "Milk proteins, especially caseins and whey, are significant precursors of bioactive peptides that may influence cardiovascular, metabolic, immune, gastrointestinal, and nervous system functions. This review systematically summarizes the main production routes of dairy-derived peptides, including gastrointestinal digestion, controlled enzymatic hydrolysis, fermentation processes using lactic acid bacteria, and novel techniques for increasing peptide digestibility and release, such as emerging non-thermal methods. It then provides an overview of recovery and characterization approaches, including membrane-based fractionation, chromatographic recovery, mass-spectrometric tools for peptidomics, and bioinformatics tools for identification, ranking, and validation of peptide sequences with targeted biological activities. Special attention is given to the role of peptide size, sequence, terminal residues, hydrophobicity, and charge in determining the structure–activity relationships for antihypertensive, antioxidant, antimicrobial, immunomodulatory, antidiabetic, antiobesity, mineral-binding, and anticancer properties, as well as their potential in functional dairy products, nutraceuticals, and medical nutrition formulations. Additionally, the review critically examines the existing evidence on the health benefits of dairy peptides in the prevention and management of non-communicable diseases. It highlights that most current evidence is derived from in vitro and animal studies, while human international trials remain limited. Therefore, well-designed human trials, robust bioavaila…",
-      "authors": "Shaikh Adil, Madhu Sharma, Ruchi Vaidya et al.",
+      "title": "Investigating the potential of active chitosan-tamarind seed polysaccharide biodegradable film functionalized with polyphenol resveratrol for shelf life extension of pampus argenteus fillets",
+      "abstract": "The highly perishable nature of fish demands immediate preservation after its harvesting to prevent quality loss and spoilage. In this study, an active chitosan-tamarind seed polysaccharide based films containing resveratrol were developed and characterized. The resveratrol was loaded at 0% (C), 1% (CTSPR1), 5% (CTSPR2) and 10% (CTSPR3) levels in the films. The structural, thermal, morphological and barrier properties of film were determined by FTIR, DSC, SEM and WVTR techniques. The impact of films on the physicochemical, lipid oxidation, antimicrobial activity and textural attributes of fish were periodically evaluated during 12 days of refrigerated storage. The results showed that films infused with resveratrol exhibited better antioxidant in terms of DPPH activity. The antimicrobial activity against Aeromonas hydrophila and Staphylococcus aureus was found significantly higher in CTSPR3 among all films. The films were able to reduce the total viable count (TVC) and psychrotrophic load, maintain better texture, decrease TBARS value, and slow down the increases in pH and total volatile basic nitrogen (TVB-N).",
+      "authors": "Sajad A. Mir, Zahida Naseem, Inuganti P. Vikranth",
       "published": "Dec 2026",
       "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1985018",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Comparative growth modeling of three major foodborne pathogens using ComBase: single-pathogen versus multi-pathogen prediction and transferability across food matrices",
-      "abstract": "IntroductionFoodborne diseases caused by Escherichia coli, Salmonella spp., and Listeria monocytogenes threaten public health. Although ComBase-based machine-learning models exist for individual and multiple pathogen groups, it remains unclear whether pooling data across pathogens improves predictive performance over single-pathogen models and how well culture-medium-trained models transfer to food matrices.MethodsCulture-medium records for E. coli, Salmonella spp., and L. monocytogenes/innocua (3,368 growth curves) were used to develop single-pathogen and multi-pathogen models using ridge regression, Random Forest, and XGBoost. Viable cell counts were predicted from temperature, pH, water activity, initial cell count, and time. Models were evaluated using five-fold curve-level cross-validation. A food dataset (1,193 growth curves, 13 food categories) was excluded from fitting and tuning and used to evaluate them.ResultsIn culture-medium cross-validation, multi-pathogen Random Forest and XGBoost models achieved RMSE of 0.95–1.26 (R2 0.68–0.83). Application to food without retraining increased RMSE by 0.325–0.647 versus curve-level cross-validation and reduced R2 to 0.23–0.48, but RMSE differences versus listed-source cross-validation were −0.161 to 0.225. Compared with single-pathogen models, multi-pathogen models reduced RMSE by 0.119–0.320 for Salmonella spp. and E. coli, the two groups with fewer culture-medium records, but provided no clear improvement for L. monocytogenes/innocua. Six of 11 interpretable pathogen–food combinations showed evidence of systematic bias, wi…",
-      "authors": "Soo Jin Kong, Ki Sun Yoon",
-      "published": "Dec 2026",
-      "feedName": "Frontiers Food Science",
-      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1999370",
+      "url": "https://www.frontiersin.org/articles/10.3389/frfst.2026.1966878",
       "image": "",
       "screen": "left"
     },
@@ -482,42 +482,42 @@
       "screen": "right"
     },
     {
-      "title": "Oral antioxidant supplementation is associated with improved sperm motility and altered ferroptosis- and cuproptosis-related gene expression in subfertile men: a single-arm pilot trial",
-      "abstract": "BackgroundMale subfertility associated with abnormal semen parameters remains a significant clinical challenge. While antioxidant therapies are widely utilized to improve conventional semen characteristics, the downstream molecular mechanisms safeguarding spermatozoa against novel forms of regulated cell death remain poorly understood. This single-arm pilot study investigated changes in semen quality after an oral antioxidant nutritional supplement, together with sperm mitochondrial redox status and the expression of ferroptosis- and cuproptosis-related genes.MethodsIn this single-center, prospective, open-label, single-arm pilot trial (NCT06339996), 30 subfertile men with poor semen quality received a multi-ingredient oral antioxidant supplement for 3 months. Twenty-eight men with evaluable specimens were analyzed and were randomly assigned in a 1:1 ratio to flow-cytometry (n = 14) or quantitative real-time polymerase chain reaction (qPCR) (n = 14) laboratory subgroups because specimen volume did not permit both analyses in the same participant. Semen analysis and high-sensitivity flow cytometry were used to assess conventional and mitochondrial surrogate outcomes; ferroptosis- and cuproptosis-related qPCR profiling was exploratory and post hoc.ResultsTotal motile sperm count and progressive motility were higher after 3 months of supplementation (nominal p < 0.05, unadjusted for multiple comparisons). Flow cytometry showed lower mitochondrial superoxide (MitoSOX) and higher mitochondrial mass and membrane potential after supplementation, whereas whereas the paired change i…",
-      "authors": "Yin-Shen Chen, Pei-Hsuan Lin, Li-Te Lin et al.",
+      "title": "Associations of the cardiometabolic index with insulin resistance, ovulation, and live birth in women with polycystic ovary syndrome: a secondary analysis of the PCOSAct trial",
+      "abstract": "BackgroundPolycystic ovary syndrome (PCOS) is a common endocrine disorder with overlapping reproductive and metabolic features, and insulin resistance (IR) is a central clinical component. The cardiometabolic index (CMI), derived from the waist-to-height ratio (WHtR) and the triglyceride-to-high-density lipoprotein cholesterol (TG/HDL-C) ratio, combines central adiposity and dyslipidemia in a simple measure. Its association with IR and reproductive outcomes in women with PCOS remains insufficiently characterized.MethodsThis secondary analysis included 944 women with PCOS enrolled in the multicenter PCOSAct trial. Spearman correlation assessed the relationship between CMI and HOMA-IR. Logistic regression was used to assess the association between CMI and IR, defined primarily as HOMA-IR ≥ 2.69. Restricted cubic splines were applied to evaluate nonlinear dose response relationships, and subgroup analyses were performed to examine potential effect modification. Separate Cox models examined their associations with time to ovulation and live birth under identical adjustment conditions. Average marginal effects were calculated from a mutually adjusted model.ResultsHigher CMI was associated with increased odds of IR in women with PCOS. CMI correlated positively with HOMA-IR (ρ = 0.522, 95% CI 0.472–0.570). In the fully adjusted model, each unit increase in CMI was associated with higher odds of IR (OR: 1.97, 95% CI: 1.68–2.32). The association was nonlinear, with an inflection point at CMI = 1.03 (p for nonlinearity < 0.001). The CMI-IR association was broadly consistent across ag…",
+      "authors": "Yang Liu, Yi Gong, Jiaxing Feng et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1975280",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2043087",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Association of the prognostic nutritional index with catheter dysfunction and development of a prediction model in patients undergoing hemodialysis",
-      "abstract": "ObjectiveTo investigate the association between baseline prognostic nutritional index (PNI) and first tunneled cuffed catheter (TCC) dysfunction in hemodialysis patients and explore its incremental value for 180-day risk prediction.MethodsThis single-center retrospective cohort study included 310 maintenance hemodialysis patients between January 2020 and December 2025. Baseline PNI was calculated from serum albumin and lymphocyte count. First catheter dysfunction was the primary outcome, with death treated as a competing event. Aalen–Johansen estimates and cause-specific Cox regression assessed cumulative incidence and associations. Exploratory prediction models were internally validated using 500 bootstrap resamples.ResultsDuring follow-up, 39 patients experienced catheter dysfunction and 14 died before dysfunction. The low- and high-PNI groups each included 155 patients, with 29 and 10 dysfunction events, respectively. Lower PNI was associated with a higher risk of catheter dysfunction (adjusted HR per 5-point decrease = 1.73, 95% CI: 1.12–2.66; p = 0.013). The association was stronger within 180 days (HR = 2.13, 95% CI: 1.28–3.55; p = 0.004), although the PNI-by-time interaction was not statistically significant (p = 0.150). Adding PNI numerically increased the optimism-corrected AUC from 0.627 to 0.677 (ΔAUC = 0.050, 95% CI − 0.012 to 0.112), while the Brier score decreased from 0.082 to 0.080.ConclusionLower baseline PNI was associated with increased catheter dysfunction risk. However, limited events, uncertain predictive improvement, and calibration uncertainty restri…",
-      "authors": "Bo Li, Yueqi Cao, Haiyan Chen et al.",
+      "title": "Low dose arabinoxylan dietary fiber selectively modulates gut microbiota and improves lipid profiles in healthy, overweight adults",
+      "abstract": "BackgroundDietary fiber comprises a heterogeneous group of compounds with distinct physicochemical properties and biological effects. As such, functional outcomes observed for one fiber cannot be generalized to others. Some fermentable fibers, such as arabinoxylan, may exert biologically selective effects across multiple physiological domains, highlighting the need to evaluate individual ingredients for their domain-specific activity in controlled human studies.MethodsIn this randomized, double-blind, parallel, 3-arm, placebo-controlled trial, healthy, overweight adults were assigned to consume one of two low doses of an arabinoxylan dietary fiber (3.5 g or 5 g) or placebo over 4 to 12 weeks. Self-reported appetite sensations were assessed as the primary outcome using validated visual analogue scales. Secondary and exploratory endpoints included lipid parameters, gastrointestinal outcomes, mood-related measures, and gut microbiota composition and fermentation-derived metabolites. Analyses were conducted in the full analysis set and a high-compliance population to assess responses under sustained intake conditions, as per the intended dosing regimen.ResultsThe primary endpoint of appetite sensations did not differ between either arabinoxylan group and placebo. In contrast, evidence of selective microbiota engagement was observed at week 4. Several changes in lipid parameters occurred under conditions of sustained intake after 12 weeks, including reductions in triglycerides. Additional outcomes, including gastrointestinal symptoms and mood, demonstrated domain-specific respon…",
+      "authors": "Ainsley C. Arreza, Jun Wang, Stephanie-Anne Girard et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1990871",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1913162",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Abnormal Anal Evacuation Syndrome (AAES): a nutrition- related syndrome of the anus with inflammatory and acquired behavioral-evacuatory components within the spectrum of microbiome–gut–brain interaction",
-      "abstract": "Defecation is a complex process through which stools are eliminated via the anus. Normal fecal evacuation is characterized by the absence of symptoms and, according to available data, may occur in only a limited proportion of the general population. Abnormal evacuation of feces is characterized by the presence of symptoms. Symptoms of the anus are common in the general population and in primary care practice, but they are often simplistically attributed to common benign diseases of the anus such as hemorrhoids and anal fissure. However, the literature shows a substantial discrepancy between symptoms of the anus and the presumed diagnosis. Recent studies have described anusitis, defined as inflammation of the lining of the anus, as one of the most commonly missed diagnoses in the anal area, causing bleeding and/or pain more often than hemorrhoids. Furthermore, alteration of the gut microbiome and dysbiosis in the anal canal and perianal region appear to represent important contributors to local inflammation and common diseases of the anus. Current knowledge of microbiome–gut–brain axis dysfunction supports a biological connection among inflammation, benign diseases of the anus, disorders of defecation, psychological and behavioral aspects of proctological symptoms, and non-physiological, acquired, abnormal fecal evacuation habit patterns. We observe a significant subgroup of otherwise healthy patients who present with symptoms of the anus, often persistent, whether treated or untreated, that are disproportionate to the possible local clinical pathology, which is most often n…",
-      "authors": "Ioannis Papagiannopoulos",
+      "title": "Effects of a multicomponent lifestyle intervention on health outcomes in Chinese people living with HIV and dyslipidemia: a randomized controlled trial",
+      "abstract": "BackgroundMulticomponent lifestyle interventions have been widely supported by evidence for their beneficial effects on metabolic health, physical activity levels, and mental health. However, standardized multicomponent lifestyle intervention models specifically targeting Chinese people living with HIV (PLWH) and dyslipidemia remain insufficiently established. Integrating healthy behaviors into daily routines represents a promising intervention approach. Accordingly, our research team developed a multicomponent intervention program incorporating various lifestyle components. This study aimed to evaluate the effects of the program on lipid profiles, anthropometric parameters, health-promoting lifestyles, and quality of life among Chinese PLWH with dyslipidemia, and to preliminarily explore its potential mechanisms of action in relation to metabolic and psychosocial health.MethodsA randomized controlled trial was conducted involving 124 eligible PLWH and dyslipidemia recruited from a tertiary Grade A hospital in China. Eligible participants were randomly assigned in a 1:1 ratio to either the intervention group (multicomponent lifestyle intervention) or the control group (usual care). The 24-week multicomponent lifestyle intervention comprised nutrition education sessions, exercise interventions incorporating both aerobic and resistance training, and the management of other health behaviors, including sleep and sedentary behavior. Follow-up was conducted through telephone calls, WeChat, and smartwatches. The outcome measures included triglycerides (TG), total cholesterol (TC),…",
+      "authors": "Mingdan Li, Qiaoqiao Yao, Ting Yang et al.",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1919512",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2064491",
       "image": "",
       "screen": "right"
     },
     {
-      "title": "Effects of pretreatment order with Saccharomyces cerevisiae var. boulardii and a three-strain lactic acid bacterial mixture on DSS-induced colitis severity in mice",
-      "abstract": "Ulcerative colitis involves recurrent colonic inflammation and mucosal barrier injury. Whether administration order affects the outcomes of combined probiotic interventions remains unclear. Male C57BL/6J mice received Saccharomyces cerevisiae var. boulardii and a three-strain lactic acid bacterial mixture in yeast-first (YEF), bacteria-first (LAF), or simultaneous (LAYE) schedules over a 14-day pretreatment period. Microbial dosing stopped when the 7-day dextran sulfate sodium (DSS) challenge began. At the end of the DSS challenge, colon length was greater in the YEF group than in the DSS group (6.33 ± 0.43 vs. 5.20 ± 0.41 cm, mean ± SD; P = 0.0027). The YEF group also showed less mucosal injury and a distinct gut bacterial community profile compared with the DSS group. In matched samples from the normal control, DSS, and YEF groups, serum ornithine was positively correlated with the relative abundance of Lactococcus and negatively correlated with that of Alistipes. Serum ornithine was also negatively correlated with colonic MMP9 abundance. Among the microbial pretreatment schedules tested, YEF showed the most consistent attenuation of disease severity in this acute DSS mouse model.",
-      "authors": "Kai Ji, Yaru Xia, Chunyu Gu et al.",
+      "title": "Taste, tradition, and coexistence: culinary practices and food identity in Hatay-Türkiye, UNESCO City of Gastronomy",
+      "abstract": "IntroductionTraditional methods of preparing food have a significant purpose in relation to maintaining traditions, as well as in the development of a shared identity in relation to food. However, the social and cultural ways in which knowledge is passed down from one generation to the next, and how this transfer of knowledge is affected after an event such as a natural disaster, remain relatively unknown. This research looks at the way that traditional culinary techniques shape, maintain, and communicate food identity in Hatay’s multicultural UNESCO Creative City of Gastronomy.MethodsThe methodology employed a qualitative phenomenological research design grounded in Practice Theory, Habitus, and Intangible Cultural Heritage conceptual frameworks. Interviews were conducted to obtain information from a non-random sample of 25 active home cooks and cultural experts in the Hatay region.ResultsThe research shows that culinary practices in Hatay involve a high degree of tacit, sensual, and non-discursive knowledge. They are passed on from generation to generation through the family socialization process. Other key cultural elements that anchor the unique tastes of the region are special heat control methods and the use of traditional equipment such as stone ovens, tandoors, and copper plates. Centuries of interaction among different ethnic and religious groups have created a common taste profile that has enhanced social bonds. However, modern-day urbanization and changing eating habits among young people, combined with the immense physical destruction of housing and public infra…",
+      "authors": "Nurhayat İflazoğlu",
       "published": "Dec 2026",
       "feedName": "Frontiers Nutrition",
-      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2025304",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1975982",
       "image": "",
       "screen": "right"
     },
@@ -789,7 +789,7 @@
       "venue": "Toxins",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6a6854e55ee8f5a8ace3025ba0d32e33a650343",
       "url": "https://doi.org/10.3390/toxins16030163",
@@ -809,7 +809,7 @@
       "venue": "Foods",
       "feedName": "Lab Research",
       "citationCount": 44,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q2",
       "s2_paper_id": "58107c8058774580a57d044f21566325035de229",
       "url": "https://doi.org/10.3390/foods11233858",
@@ -819,6 +819,106 @@
       "researcher": {
         "name": "Loai Basheer",
         "photo": "media/photos/loai_basheer.png"
+      }
+    },
+    {
+      "title": "Dictated cell adhesion and migration using microfluidic-controlled synthetic hydrogels exhibiting programmable viscoelasticities.",
+      "abstract": "Mechanosensing interactions between the extracellular matrix (ECM) and the intracellular cytoskeleton are fundamental to cellular functions such as motility, proliferation, and adhesion, driven by the dynamic, bidirectional, tension-regulated maturation of focal adhesion (FA) sites. We demonstrate that native mechanosensing interactions and their downstream functions are precisely controlled using synthetic hydrogels. We introduce a microfluidic-assisted synthesis of imine-crosslinked hyaluronic acid-gelatin copolymer hydrogels (HAG), enabling controlled, predefined gradient viscoelasticity. Specifically, three native tissues (muscle, epidermis, and cartilage)-mimicking HAG hydrogels were prepared, matching their effective Young's modulus (Ymod) and stress relaxation time (τ1/2). Enhanced cell spreading and directional cell migration are observed, with a preference for substrates with tissue-matching viscoelasticity. These mechanosensing reactions are confirmed by traction force microscopy, revealing a tight correlation between native tissue mechano-properties and the hydrogel viscoelastic parameters. We demonstrate that the signaling efficacies of the FAK and associated YAP/TAZ pathways, central regulators of FA formation and cell migration, are tuned by substrate tissue-matching viscoelasticity. We implement these preprogrammed viscoelastic gradient hydrogels as spatiotemporal cell-separation matrices, enabling viscoelasticity-driven migration of binary cell mixtures. This work provides a potent platform for studying cell-material interactions, offering significant potent…",
+      "authors": "Haochen Yang, Ziyuan Li, Gilad Davidson-Rozenfeld et al.",
+      "published": "2026",
+      "venue": "Journal of materials chemistry. B",
+      "feedName": "Lab Research",
+      "citationCount": 1,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "1d4f87214f79048150a17cc2d0738bf0fb72b106",
+      "url": "https://doi.org/10.1039/d6tb00438e",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Gilad Davidson-Rozenfeld",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=vh7tqKQAAAAJ"
+      }
+    },
+    {
+      "title": "Redox- and Photo-Responsive Fe3+/2+-Cross-Linked Carboxymethyl Cellulose Methacrylate Dissipative Gels: Synthesis and Applications",
+      "abstract": "The synthesis of redox-active Fe3+-cross-linked carboxymethyl cellulose methacrylate cryogels (Fe 3+ -CMCMA), revealing switchable, transient, dissipative stiffness properties, is introduced. The switchable, transient functions are triggered by ascorbate-mediated reduction of the high-stiffness gel to the lower-stiffness Fe2+-CMCMA gel, and the concomitant aerobic oxidation of the Fe2+-CMCMA to the Fe3+-CMCMA gel state. Alternatively, integration of native photosynthetic photosystem-I (PS-I) into the cryogel matrix allows the photosensitized reduction of the Fe3+-CMCMA cryogel to the lower stiffness state Fe2+-CMCMA, and the concomitant, temporal, aerobic recovery of Fe2+-CMCMA to the high-stiffness Fe3+-CMCMA gel. The transient dissipative stiffness of the Fe3+/2+-CMCMA cryogel is characterized by temporal rheometry, dynamic stretching stress–strain experiments, XPS, and SEM imaging. The transient chemical/light-triggered stiffness functions of the Fe3+/2+-CMCMA, or PS-I-integrated Fe3+/2+-CMCMA gels are applied to develop transient self-healing matrices, and frameworks for cyclic, transient release of loads integrated in the gel matrices. This is exemplified by the ascorbate/light-induced cyclic transient release of tetramethyl rhodamine-dextran (TMR-D), insulin, and the anti-VEGF aptamer loads. In addition, the stimuli-responsive Fe3+/2+-CMCMA cryogel is used to construct a bilayer-soft-robotic bending device. Bilayer composite consisting of thermoresponsive poly-N-isopropylacrylamide (pNIPAM)/Fe3+/2+-CMCMA, or pNIPAM/PS-I-loaded-Fe3+/2+-CMCMA devices are assembled. Swit…",
+      "authors": "Jiang-He Zhao, Yun-Long Qin, Muhammad Abdel-Haq et al.",
+      "published": "2026",
+      "venue": "ACS Applied Materials and Interfaces",
+      "feedName": "Lab Research",
+      "citationCount": 1,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "daeea6fa97917f764c7ad91e09d41dbb9652690e",
+      "url": "https://doi.org/10.1021/acsami.6c07915",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Gilad Davidson-Rozenfeld",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=vh7tqKQAAAAJ"
+      }
+    },
+    {
+      "title": "Chemical and Photochemical-Driven Dissipative Fe3+/Fe2+-Ion Cross-Linked Carboxymethyl Cellulose Gels Operating Under Aerobic Conditions: Applications for Transient Controlled Release and Mechanical Actuation",
+      "abstract": "A Fe3+-ion cross-linked carboxymethyl cellulose, Fe3+-CMC, redox-active gel exhibiting dissipative, transient stiffness properties is introduced. Chemical or photosensitized reduction of the higher-stiffness Fe3+-CMC to the lower-stiffness Fe2+-CMC gel, accompanied by the aerobic reoxidation of the Fe2+-CMC matrix, leads to the dissipative, transient stiffness, functional matrix. The light-induced, temporal, transient release of a load (Texas red dextran) and the light-triggered, transient mechanical bending of a poly-N-isopropylacrylamide (p-NIPAM)/Fe3+-CMC bilayer construct are introduced, thus demonstrating the potential use of the dissipative Fe3+-CMC gel for controlled drug release or soft robotic applications.",
+      "authors": "R. Baretta, Gilad Davidson-Rozenfeld, V. Gutkin et al.",
+      "published": "2024",
+      "venue": "Journal of the American Chemical Society",
+      "feedName": "Lab Research",
+      "citationCount": 29,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "e8f95caa1e8ece0c16f246b34ead0788c6d4b146",
+      "url": "https://doi.org/10.1021/jacs.4c00625",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Gilad Davidson-Rozenfeld",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=vh7tqKQAAAAJ"
+      }
+    },
+    {
+      "title": "Stimuli-Responsive DNA-Based Hydrogels on Surfaces for Switchable Bioelectrocatalysis and Controlled Release of Loads",
+      "abstract": "The assembly of enzyme [glucose oxidase (GOx)]-loaded stimuli-responsive DNA-based hydrogels on electrode surfaces, and the triggered control over the stiffness of the hydrogels, provides a means to switch the bioelectrocatalytic functions of the hydrogels. One system includes the assembly of GOx-loaded, pH-responsive, hydrogel matrices cross-linked by two cooperative nucleic acid motives comprising permanent duplex nucleic acids and “caged” i-motif pH-responsive duplexes. Bioelectrocatalyzed oxidation of glucose leads to the formation of gluconic acid that acidifies the hydrogel resulting in the separation of the i-motif constituents and lowering the hydrogel stiffness. Loading of the hydrogel matrices with insulin results in the potential-triggered, glucose concentration-controlled, switchable release of insulin from the hydrogel-modified electrodes. The switchable bioelectrocatalyzed release of insulin is demonstrated in the presence of ferrocenemethanol as a diffusional electron mediator or by applying an electrically wired integrated matrix that includes ferrocenyl-modified GOx embedded in the hydrogel. The second GOx-loaded, stimuli-responsive, DNA-based hydrogel matrix associated with the electrode includes a polyacrylamide hydrogel cooperatively cross-linked by duplex nucleic acids and “caged” G-quadruplex-responsive duplexes. The hydrogel matrix undergoes K+-ions/crown ether-triggered stiffness changes by the cyclic K+-ion-stimulated formation of G-quadruplexes (lower stiffness) and the crown ether-induced separation of the G-quadruplexes (higher stiffness). The hy…",
+      "authors": "M. Fadeev, Gilad Davidson-Rozenfeld, Zhen-Zhen Li et al.",
+      "published": "2023",
+      "venue": "ACS Applied Materials and Interfaces",
+      "feedName": "Lab Research",
+      "citationCount": 19,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "0cd0b8a2502ea570ed30a29089c9004f8ad62735",
+      "url": "https://doi.org/10.1021/acsami.3c06230",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Gilad Davidson-Rozenfeld",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=vh7tqKQAAAAJ"
+      }
+    },
+    {
+      "title": "Stiffness‐Switchable, Biocatalytic pH‐Responsive DNA‐Functionalized Polyacrylamide Cryogels and their Mechanical Applications",
+      "abstract": "The large‐pore interconnected channels in cryogels, allow convectional flow and rapid mass‐transport of solute constituents between the solution and cryogel polymer framework, as compared to slower, diffusionally‐controlled mass‐transport in small‐pore hydrogels. These features are applied to develop enzyme‐loaded polyacrylamide (pAAm) cryogels, and glucose oxidase (GOx)‐loaded pH‐responsive DNA‐based pAAm cryogels, revealing enhanced biocatalytic transformations, enhanced temporal stiffness changes, and mechanical bending functions, as compared to analog hydrogels. DNA‐based pAAm cryogel/hydrogel matrices, revealing pH‐switchable stiffness properties through reversible reconfiguration of DNA‐bridging units into i‐motif structures, are introduced. Enhanced switchable stiffness changes of DNA‐based pAAm cryogels, as compared to analog hydrogels, are demonstrated upon subjecting the cryogel/hydrogel matrices to auxiliary pH‐changes, or by integration of GOx into the frameworks, and driving pH‐changes through GOx‐catalyzed aerobic oxidation of glucose to gluconic acid. Enhanced stiffness changes of pAAm cryogels represent a major advance to control the mechanical properties of cryogels and are attributed to the convectionally‐controlled mass‐transport in the cryogel matrices. Moreover, bilayer constructs consisting of poly‐N‐isopropylacrylamide (pNIPAM) cryogels and pH‐responsive DNA‐based pAAm cryogel or hydrogel structures are constructed. Enhanced pH/glucose triggered mechanical bending rates of the pNIPAM cryogel/pAAm cryogel or pNIPAM cryogel/GOx‐loaded pAAm cryogel, as c…",
+      "authors": "Gilad Davidson-Rozenfeld, Xing-Hua Chen, Yun-Long Qin et al.",
+      "published": "2023",
+      "venue": "Advanced Functional Materials",
+      "feedName": "Lab Research",
+      "citationCount": 24,
+      "recentCitations": 0,
+      "quartile": "Q1",
+      "s2_paper_id": "f8de42bddd0ecab555075b5f1e2cdce6f18f1a56",
+      "url": "https://doi.org/10.1002/adfm.202306586",
+      "image": "",
+      "screen": "both",
+      "lab_paper": true,
+      "researcher": {
+        "name": "Gilad Davidson-Rozenfeld",
+        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=vh7tqKQAAAAJ"
       }
     },
     {
@@ -889,7 +989,7 @@
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",
@@ -1069,7 +1169,7 @@
       "venue": "Clean Technology",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
       "url": "https://doi.org/10.3390/cleantechnol5030043",

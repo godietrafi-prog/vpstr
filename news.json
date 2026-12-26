@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:46:37Z",
+  "updated": "2026-12-26T04:01:48Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -522,6 +522,16 @@
       "screen": "right"
     },
     {
+      "title": "Nutrients, Vol. 19, Pages 78: Development and Effectiveness of a Tailored Nutritional Education Program Utilizing Saudi Sign Language for Adults with Profound Hearing Loss",
+      "abstract": "Background/Objectives: Individuals with profound hearing impairment experience limited awareness of health and nutritional recommendations, which may predispose them to malnutrition. This study develops and evaluates the effectiveness of a Saudi Sign Language-based nutrition education program to improve nutritional status and knowledge among adult Saudis with profound hearing impairment. Methods: We developed an educational program that included videos in Saudi Sign Language. The intervention group received nutrition education through group counseling using Saudi Sign Language translations provided by a sign language interpreter in both videos and in-person sessions. The control group watched the same video footage as a PowerPoint presentation. We collected anthropometric data, body composition data, a 3-day food diary, and GNKQ data at baseline and 12 weeks later. Results: Of 76 randomized participants, 52 completed follow-up and were included in the analysis (control n = 24; intervention n = 28). After adjustment for baseline values and sex, nutritional knowledge improved more in the intervention group than in the control group (adjusted difference in total GNKQ score 13.3 points; 95% CI 8.6 to 17.9). There were no significant between-group differences in BMI, other anthropometric or body-composition measures, or dietary intake after correction for multiple comparisons. At baseline, nominal associations between nutritional knowledge and dietary intake did not remain significant after false discovery rate correction. Conclusions: A combined educational approach, comprising…",
+      "authors": "Jenan M. Aljubair, Mahmoud M. A. Abulmeaty, Eman Bandael et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/19/1/78",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
       "title": "Nutrients, Vol. 19, Pages 77: Machine Learning Detection of Nutrition Misinformation in Reddit Cancer and Stroke Discussions",
       "abstract": "Background/Objectives: Online cancer and stroke communities can spread misleadingnutrition claims. We characterized nutrition discussions in Reddit cancer and strokecommunities and evaluated machine learning detection of misleading claims at the levelof individual claims. Methods: We analyzed 4925 records (2020&ndash;2026) with BERTopic andVOSviewer. Records were segmented into verbatim atomic nutrition claims, which werelabelled under a written codebook and validated by nutrition experts, giving 3550 claims (755misinformation, 21.3%). Eleven transformer classifiers and two TF-IDF baselines were trainedwith five random seeds on group-disjoint partitions and explained with SHAP, LIME, andIntegrated Gradients. Results: Nutrition topics formed the largest theme (26.6% of records).Misleading claims were more common in aging communities (31.7% vs. 20.6%). On 357 testclaims, transformers reached mean macro-F1 of 0.548&ndash;0.609 and ROC-AUC of 0.655&ndash;0.704,against 0.517&ndash;0.520 and 0.622&ndash;0.629 for TF-IDF baselines, and differences among the leadingmodels were small. Models transferred poorly between cancer and stroke. Explanations werefaithful to the models but showed reliance on general dietary vocabulary and certainty cues.Conclusions: At the claim level, automated detection of nutrition misinformation issubstantially harder than document-level results suggest; current models could at most assistexpert review.",
       "authors": "Grace Ataguba, Segun Olatinwo, Fidelia Orji et al.",
@@ -549,16 +559,6 @@
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/19/1/74",
       "image": "https://mdpi-res.com/nutrients/nutrients-19-00074/article_deploy/html/images/nutrients-19-00074-ag-550.jpg",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 19, Pages 75: Lessons from Fragile X: The Impact of Diet on Translational Research",
-      "abstract": "Fragile X syndrome (FXS) serves as the leading model for translational research in neurodevelopmental disorders. Since the discovery of the fragile X messenger ribonucleoprotein 1 (FMR1) gene in 1991, major advances have been made regarding causal mechanism, development of animal models, and target-based drug development. Unfortunately, despite strong mechanistic biology and decades of preclinical success, the translation of robust therapies from bench-to-bedside has been unsuccessful. The objective of this review article is to discuss the role of diet on Fmr1KO outcome measures and the need for increased rigor in reporting feed details in publications and testing outcome measures as a function of diet in preclinical research. We summarize differences in drug development results between preclinical and clinical studies, outline Fmr1KO outcomes as a function of dietary protein, and screen a subset of the Fmr1KO behavioral data literature to demonstrate the lack of reporting of environmental factors, including diet. We find that only 9% of publications reporting Fmr1KO behavioral data report diet in enough detail to discern macro- and micronutrient content.",
-      "authors": "Brynne Boeck, Elizabeth Poad, Nathan Ripp et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/75",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
@@ -929,7 +929,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 4,
-      "recentCitations": 0,
+      "recentCitations": 3,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",

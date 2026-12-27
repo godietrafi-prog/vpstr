@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:19:38Z",
+  "updated": "2026-12-27T20:23:58Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -452,6 +452,16 @@
       "screen": "right"
     },
     {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "abstract": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "authors": "",
+      "published": "Dec 2026",
+      "feedName": "ScienceDaily Nutrition",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
+      "screen": "right"
+    },
+    {
       "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
       "abstract": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
       "authors": "",
@@ -469,16 +479,6 @@
       "feedName": "ScienceDaily Nutrition",
       "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
       "image": "https://www.sciencedaily.com/images/1920/weight-loss-molecule-woman.webp",
-      "screen": "right"
-    },
-    {
-      "title": "Eating less sugar early in life may protect your mental health for decades",
-      "abstract": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
-      "authors": "",
-      "published": "Dec 2026",
-      "feedName": "ScienceDaily Nutrition",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-      "image": "https://www.sciencedaily.com/images/1920/happy-baby-eating-lollipop.webp",
       "screen": "right"
     },
     {
@@ -709,7 +709,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 0,
+      "recentCitations": 2,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
@@ -989,7 +989,7 @@
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",
@@ -1169,7 +1169,7 @@
       "venue": "Clean Technology",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 0,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
       "url": "https://doi.org/10.3390/cleantechnol5030043",

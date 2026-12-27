@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:03:51Z",
+  "updated": "2026-12-27T15:19:38Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -42,42 +42,42 @@
       "screen": "left"
     },
     {
-      "title": "Tailored whey protein-anthocyanin-xanthan gum particles for Pickering emulsion: Insights into preparation and characterization",
+      "title": "Effects of Issatchenkia terricola and Saccharomyces cerevisiae co-fermentation strategies on the flavor and metabolic profiles of Lonicera caerulea wine",
       "abstract": "",
-      "authors": "Tong Kou, Xinyue Zhang, Miaoyan Zhang et al.",
+      "authors": "Lijuan Qian, Suyue Nan, Yong Chen et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049563?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626050053?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Aroma modulation of soybean-based cheese via co-fermentation of Pichia fermentans RS-13 and Pediococcus acidilactici FR-23",
+      "title": "On-site detection of lactoferrin: A MIPs functionalized fluorescent test strip with dual-mode analysis",
       "abstract": "",
-      "authors": "Huaixiang Tian, Saiya Li, Liwei Fu et al.",
+      "authors": "Run-tian Ma, Cheng Wang, Ling-jia Zhang et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049873?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626050016?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Kinetics- and structure-informed sandwich immunoassay for extractable ovomucoid in processed egg-containing food matrices",
+      "title": "Reinforced emulsion gels from glycyrrhizic acid and hydroxypropyl methylcellulose for enhanced curcumin delivery",
       "abstract": "",
-      "authors": "Jing Xiao, Min-Ling Liu, Yu-Peng Zhao et al.",
+      "authors": "Pingping Zhang, Xiaoxiao Fan, Ziwei Liu et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626050107?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626050119?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
     {
-      "title": "Chemically modified canola protein for enhanced material properties in canola protein-based nanocomposites",
+      "title": "Lipidomic markers of freshness decline in refrigerated triploid Pacific oyster ( Crassostrea gigas ): ether phospholipid loss and lysophospholipid accumulation separated in time",
       "abstract": "",
-      "authors": "Vidheesha Abeysinghe, Dylan Jubinville, Debela Tadele et al.",
+      "authors": "Jimin Hyun, Ji-Eun Lee, Jae-Young Oh et al.",
       "published": "Feb 2027",
       "feedName": "Food Chemistry",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049368?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0308814626049290?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -242,6 +242,16 @@
       "screen": "left"
     },
     {
+      "title": "Application of biochar and Bacillus subtilis to soilless substrates for control of Salmonella and Listeria monocytogenes during hydroponic lettuce seed germination period",
+      "abstract": "",
+      "authors": "Eric Nuertey Tetteh, Ryan W. Dickson, Rupesh Kariyat et al.",
+      "published": "Jun 2027",
+      "feedName": "Food Microbiology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003667?dgcid=rss_sd_all",
+      "image": "",
+      "screen": "left"
+    },
+    {
       "title": "Antibacterial effects of Houttuynia cordata extract against Cronobacter sakazakii : Physiological characterization and multi-omics analysis",
       "abstract": "",
       "authors": "Yunhe Chang, Shancha Yang, Mingfa Song et al.",
@@ -268,16 +278,6 @@
       "published": "Jun 2027",
       "feedName": "Food Microbiology",
       "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003783?dgcid=rss_sd_all",
-      "image": "",
-      "screen": "left"
-    },
-    {
-      "title": "Monitoring of late blowing defect–causing Clostridium tyrobutyricum and Clostridium butyricum during cheese manufacturing using loop-mediated isothermal amplification assays",
-      "abstract": "",
-      "authors": "Hui-yeon Suh, Yoon-Soo Gwak, Hyeong-Rak Yoon et al.",
-      "published": "Jun 2027",
-      "feedName": "Food Microbiology",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0740002026003898?dgcid=rss_sd_all",
       "image": "",
       "screen": "left"
     },
@@ -522,42 +522,42 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 93: Artificial Intelligence in Personalized Nutrition: Opportunities, Risks, and the Role of Nutrition Professionals",
-      "abstract": "Generative artificial intelligence (AI) and large language models (LLM) now allow anyone to obtain apparently personalized meal plans within seconds, raising the question of whether such outputs can substitute for professional nutritional care. This narrative review examines the role of AI in nutritional counseling and dietary planning. It covers the main technologies applied to nutrition (machine learning, recommendation systems, computer vision and LLM), the factors shaping users&rsquo; trust in AI-generated dietary advice, and the accuracy and clinical risks of automatically generated meal plans. Available studies consistently report that LLM-generated diets may underestimate prescribed energy targets, deviate from macronutrient and micronutrient requirements, and perform less reliably in complex scenarios such as chronic kidney disease, diabetes, food allergies and multimorbidity. Particular concerns arise for vulnerable groups, including children and adolescents, pregnant and lactating women, older adults, individuals with eating disorders and athletes. Ethical, legal and data-protection issues are discussed with reference to the GDPR, the EU AI Act, the Medical Device Regulation and WHO guidance. Most evidence derives from hypothetical scenarios rather than real-world use, and data on adherence and clinical outcomes remain scarce. We propose a risk-proportionate, human-in-the-loop pathway in which AI supports information collection, education and preliminary meal-plan drafting, while qualified nutrition professionals retain responsibility for assessment, verification …",
-      "authors": "Pasquale Perrone, Marta Mallardo, Girolamo Di Maio et al.",
+      "title": "Nutrients, Vol. 19, Pages 100: Folate Status and the Association of Per- and Polyfluoroalkyl Substances with Gestational Diabetes",
+      "abstract": "Background: Per- and polyfluoroalkyl substances (PFAS) exposure is linked to a higher risk of gestational diabetes mellitus (GDM), while folate might reduce this risk. However, it remains unclear whether folate modifies the PFAS&ndash;GDM association. Objectives: To evaluate the modifying role of maternal folate metabolic status in associations between prenatal PFAS exposure and GDM risk. Methods: This prospective study included 510 pregnant women from the subcohort of China National Birth Cohort. Thirty-three legacy and emerging PFAS congeners were measured in first-trimester maternal serum. Maternal folate metabolic status was characterized by 3 folate metabolites, 6 one-carbon metabolisms and 3 folate receptor autoantibodies. GDM was diagnosed during the second trimester. Logistic regression and quantile g-computation estimated associations of individual PFAS and their mixture with GDM. Different percentile-based cutoffs of each folate metabolic marker were used to assess effect modification. Results: Among women with low total folate levels, nine PFAS congeners were positively associated with GDM, with odds ratios (ORs) from 1.27 (95% CI: 1.03, 1.57) for 8:2 Cl-PFESA to 2.49 (95% CI: 1.50, 4.15) for PFNA. PFAS mixture was also associated with increased GDM risk (OR = 2.25; 95% CI: 1.20, 4.19). These associations were generally strengthened at a lower cutoff. Similar patterns were found for unmetabolized folic acid, 5-methyltetrahydrofolate, vitamin B12, vitamin B6, and the SAM/SAH ratio. Folate receptor alpha autoantibodies showed the opposite direction. Conclusion: Our…",
+      "authors": "Yujie Cao, Xuchen Li, Hai Lin et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/93",
+      "url": "https://www.mdpi.com/2072-6643/19/1/100",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 92: Association Between Maternal Gestational Diabetes Mellitus and Infant Growth Trajectories During the First Year of Life: A Multicenter Prospective Cohort Study",
-      "abstract": "Background: Evidence regarding the association between gestational diabetes mellitus (GDM) and early postnatal growth remains inconsistent. This study investigated the associations between maternal GDM and infant growth trajectories during the first year of life. Methods: This multicenter cohort study used longitudinal data from the control arm of a randomized controlled trial (2019&ndash;2020). GDM was diagnosed using a 75 g oral glucose tolerance test. Infant growth was assessed using weight-for-age (WAZ), length-for-age (LAZ), weight-for-length (WLZ), and body mass index-for-age (BMIZ) z-scores. Exploratory generalized additive mixed models (GAMMs) and piecewise linear mixed-effects models (LMMs) were applied. Interaction and sensitivity analyses were conducted, along with sex-stratified analyses, with multiplicity adjustment where appropriate. Results: Among 2135 mother&ndash;infant pairs, 456 had maternal GDM. A significant GDM-by-sex interaction was consistently observed for WAZ in both GAMM (&beta; &plusmn; SE: &minus;0.191 &plusmn; 0.073, adjusted p = 0.036) and piecewise LMM (&beta; &plusmn; SE: &minus;0.193 &plusmn; 0.075, adjusted p = 0.044). In the piecewise LMMs without the GDM-by-sex interaction term, maternal GDM was not significantly associated with WAZ, LAZ, WLZ, and BMIZ. Although maternal GDM was positively associated with WAZ among boys in the piecewise LMM incorporating the GDM-by-sex interaction term, this association did not remain significant after correction for multiple testing. Furthermore, the GDM-by-sex interaction for WAZ was attenuated and no …",
-      "authors": "Yuyan Li, Xuhong Zhao, Yan Zhang et al.",
+      "title": "Nutrients, Vol. 19, Pages 99: Does Genotype-Informed Personalization Enhance the Benefits of a Mediterranean Diet-Based Lifestyle Intervention? An Exploratory Non-Randomized Controlled Study",
+      "abstract": "Background: Personalised nutrition (PN) is increasingly proposed for the prevention and management of obesity and its metabolic complications, but evidence for its effectiveness in clinical practice remains scarce. This study aimed to evaluate the efficacy of a genotype-guided PN plan, based on a commercially available nutrigenetic platform, in improving diet quality, body composition, and metabolic health, compared with conventional phenotype-based counselling. Methods: A 6-month, open-label, non-randomized controlled nutritional intervention was completed by 134 adults (102 women and 32 men; BMI 18&ndash;35 kg/m2, without major cardiometabolic disease), who were allocated in a 2:1 ratio to either a genotype-guided PN or conventional Mediterranean diet counselling individualized according to phenotypic characteristics. Physical activity recommendations were provided to both groups, although these were complemented by genetically informed guidance in the PN group. Results: Both interventions improved anthropometric measures, diet quality and physical activity. Improvements in diet quality were consistently greater with PN in both sexes: higher intakes of unsaturated fatty acids and of most vitamins and minerals, and greater adherence to the Mediterranean diet at 6 months. In women, the PN group showed a greater reduction in body fat percentage than the control group (relative mean difference: &minus;4.09%, 95% CI &minus;7.30 to &minus;0.88; p = 0.013). BMI also decreased to a greater extent in the PN group, although the between-group difference was not statistically signifi…",
+      "authors": "Sebastià Galmés, Violeta Ramírez, Andreu Palou-March et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/92",
+      "url": "https://www.mdpi.com/2072-6643/19/1/99",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 91: Preoperative Prognostic Nutritional Index as a Predictor of Physical Performance Before and After Left Ventricular Assist Device Implantation",
-      "abstract": "Background: Left ventricular assist device (LVAD) implantation improves circulation in advanced heart failure, yet patients achieve different levels of physical performance at hospital discharge. Immunonutritional impairment may accompany skeletal muscle dysfunction. We examined preoperative Prognostic Nutritional Index (PNI) associations with performance, muscle characteristics, and early outcomes. Methods: Sixty HeartMate 3 recipients underwent discharge assessments of handgrip strength (HGT), six-minute walk test (6MWT), Timed Up and Go (TUG), and 30-s chair stand test (30CST). Quadriceps ultrasound, psoas computed tomography (CT), and in-hospital outcomes were assessed. Results: Preoperative PNI correlated with all four discharge physical performance tests (all q &lt; 0.05). After adjustment for age, BMI, INTERMACS profile, and NT-proBNP, each 5-point increase in PNI was associated with greater 6MWT distance (+23.8 m; 95% CI 3.4&ndash;44.1; q = 0.046), shorter TUG time (&minus;1.05 s; 95% CI &minus;1.49 to &minus;0.61; q &lt; 0.001) and more 30CST repetitions (+0.80; 95% CI 0.05&ndash;1.55; q = 0.049). After additional adjustment for baseline physical performance, associations remained significant for 6MWT (+26.8 m; q = 0.031) and TUG (&minus;0.80 s; q = 0.003), not for 30CST or HGT. PNI correlated with preoperative TAPSE (&rho; = 0.471; p &lt; 0.001) and psoas radiodensity (&rho; = 0.412; q = 0.022). Association with nadir quadriceps thickness was nonsignificant after FDR correction (q = 0.144). No significant associations with in-hospital outcomes were observed after …",
-      "authors": "Karolina Szcześniak, Kamil Szcześniak, Karolina Pełka et al.",
+      "title": "Nutrients, Vol. 19, Pages 98: Dietary Fat Energy Share (30.9% to 39.3%) and Rising Diabetes Prevalence: A Three-Round Repeated Cross-Sectional Surveillance of 10,076 Adults in Guangdong, 2002–2022",
+      "abstract": "Background/Objectives: In Guangdong (2002&ndash;2022), adult fat energy share rose from 30.9% to 39.3% while diabetes more than doubled (2.6-fold crude; 2.5-fold age-standardized). We assessed dietary-composition&ndash;diabetes associations and burden. Methods: Three repeated cross-sectional surveys (2002, 2012, 2022; n = 10,076, 24-h recalls) used site-clustered logistic regression (200 kcal isocaloric substitution, per-standard-deviation [SD] fat share, 10 food groups, exploratory 2002 reduced-rank regression [RRR]), 2002 population attributable fraction (PAF), Kitagawa decomposition, and g-computation (multiple imputation). Results: Overall associations (200 kcal fat-for-carbohydrate OR = 1.10, 95% CI: 1.02&ndash;1.20; per-SD fat share OR = 1.15, 1.04&ndash;1.26; adjusted 1.14) showed round heterogeneity (Pinteraction = 0.008), led by 2002 (fat share 1.43; 200 kcal substitution 1.34 vs. protein 1.08, p = 0.337; cooking oil 1.26, q = 0.002; meat 1.24, q = 0.050; exploratory RRR 1.71), whereas 2012 (1.09; exploratory &ge;60-year subgroup 1.19) and 2022 (1.02) lay near unity. Aging led the non-additive decomposition (35% Kitagawa; 40.4% g-computation), alongside BMI (24.1%), fat shifts (10.3%; joint fat + BMI 33.1%), and 2002 PAF (32.4%, 95% CI: 14.2&ndash;50.9%). Conclusions: Higher dietary fat share is associated positively with diabetes overall&mdash;driven predominantly by the 2002 baseline alongside cooking-oil and meat signals. Near-unity estimates in 2012&ndash;2022 may reflect widespread &gt;30% exposure, convergent risk profiles in the &le;30% group (older age, com…",
+      "authors": "Qiuyi Ke, Jian Wen, Pengkun Song et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/91",
+      "url": "https://www.mdpi.com/2072-6643/19/1/98",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 90: Diurnal Urinary Sodium and Potassium Patterns and Nocturnal Blood Pressure: Limited Added Information from Potassium in the TEST Study",
-      "abstract": "Background/Objectives: High sodium and low potassium intake influence blood pressure (BP), and both electrolytes exhibit diurnal excretion patterns. We investigated the association between the night:day urinary sodium-to-potassium (Na/K) ratio and ambulatory BP, nocturnal dipping and carotid&ndash;femoral pulse wave velocity (cf-PWV), and assessed whether potassium provides additional information beyond sodium alone. Methods: In 729 adults (708&ndash;719 in fully adjusted models) from the population-based cross-sectional Ticino Epidemiological Stiffness Study, daytime and nighttime urine were collected separately during ambulatory BP monitoring. Daytime and nighttime periods were defined using individual urine collection diaries. Regression models were adjusted for demographic and cardiometabolic covariates. Results: Each standard deviation increase in the night:day Na/K ratio was associated with higher nighttime systolic BP (SBP; &beta; = 1.54 mmHg, 95% CI 0.74 to 2.35), reduced SBP dipping (&beta; = &minus;1.06 percentage points, 95% CI &minus;1.53 to &minus;0.58) and a higher prevalence of non-dipping (prevalence ratio 1.09, 95% CI 1.03 to 1.16). No significant associations were observed with adjusted daytime BP or cf-PWV. The combined ratio provided little additional explanatory information beyond the creatinine-normalized sodium ratio. Higher nighttime, but not daytime, sodium excretion rates were associated with nighttime SBP and dipping. Conclusions: Diurnal urinary sodium patterns were associated with nocturnal BP regulation, with limited additional information from…",
-      "authors": "Koryna Lottenbach, Sébastien Sare, Sandro Bonetti et al.",
+      "title": "Nutrients, Vol. 19, Pages 97: Whole-Grain Knowledge, Food Identification, and Self-Reported Practices Among Adults in Saudi Arabia: A Cross-Sectional Study",
+      "abstract": "Background/Objectives: Understanding whole grains and identifying whole-grain foods may support healthier dietary choices. This study assessed whole-grain knowledge, attitudes, and practices among adults aged 18&ndash;40 years in Saudi Arabia and examined their relationships with self-reported consumption adequacy. Methods: A cross-sectional online survey was conducted between October 2023 and January 2024 among 799 adults in Riyadh, Jeddah, and Dammam. The questionnaire assessed whole-grain knowledge, food identification, perceived health benefits, and consumption practices. Sociodemographic differences and associations between knowledge, label checking, and perceived consumption adequacy were examined using chi-squared tests. Results: Only 36.6% correctly defined whole grains, with higher proportions among women and participants with higher education and income. Whole oats and whole-wheat bread were correctly identified by 53.2% and 52.1%, respectively; 32.4% identified brown rice as a whole grain, while 29.5% incorrectly classified white rice. Overall, 60.8% reported consuming enough whole grains, and 71.8% reported checking food labels. Perceived consumption adequacy was higher among label checkers than non-checkers (73.0% versus 29.8%). Neither correct definition nor knowledge of nutritional superiority was significantly associated with perceived consumption adequacy. Among 627 respondents included in the attitudes analysis, 81.0% agreed that whole grains provide fibre. Conclusions: Whole-grain identification was limited despite positive attitudes toward health benefit…",
+      "authors": "Ayesha S. Al Al Dhaheri, Samara Joy Smith, Dhabia Al Zaffin et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/90",
+      "url": "https://www.mdpi.com/2072-6643/19/1/97",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -709,7 +709,7 @@
       "venue": "Food and Bioprocess Technology",
       "feedName": "Lab Research",
       "citationCount": 7,
-      "recentCitations": 2,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
       "url": "https://doi.org/10.1007/s11947-025-03873-y",
@@ -989,7 +989,7 @@
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",
@@ -1169,7 +1169,7 @@
       "venue": "Clean Technology",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
       "url": "https://doi.org/10.3390/cleantechnol5030043",

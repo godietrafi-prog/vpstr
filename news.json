@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:38:54Z",
+  "updated": "2026-12-30T11:38:35Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -522,42 +522,42 @@
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 124: Dietary Quality, Nutrient Intake and Circulating Vitamin E Status in Metabolic Dysfunction–Associated Steatotic Liver Disease",
-      "abstract": "Background/Objectives: The associations of dietary quality, nutrient intake, and circulating fat-soluble vitamins with metabolic dysfunction-associated steatotic liver disease (MASLD) remain incompletely understood, particularly regarding lipid-adjustment methods for vitamin E. Methods: This cross-sectional study used 2016&ndash;2018 Korea National Health and Nutrition Examination Survey data from 14,275 eligible adults, including 5901 eligible for circulating vitamin analyses. MASLD was identified using the hepatic steatosis index, cardiometabolic criteria, and alcohol intake. Survey-weighted multivariable linear and logistic regression analyses included false discovery rate (FDR) correction where applicable. Ratio-based and regression-based lipid-adjustment approaches were evaluated. Results: Adjusted odds ratios for MASLD per standard deviation increase were 1.32 (95% CI, 1.21&ndash;1.44) for serum vitamin E, 0.76 (0.67&ndash;0.87) for vitamin E normalized to total cholesterol (TC) plus triglycerides (TG), 1.25 (1.13&ndash;1.38) for vitamin E normalized to TC, and 1.26 (1.16&ndash;1.38) for serum vitamin A (all FDR-adjusted p &lt; 0.001). The positive association of serum vitamin E with MASLD was no longer significant after regression-based adjustment for TG. Dietary vitamin A and E intakes did not differ significantly after FDR correction. Participants with MASLD had lower overall Korea Healthy Eating Index scores despite limited differences in individual nutrient intakes. No significant sex interactions were observed in primary analyses after FDR correction. Conclusion…",
-      "authors": "Seung Hee Kim, Yeong Sook Yoon",
+      "title": "Nutrients, Vol. 19, Pages 131: Collagen Supplementation for Tendon Health in Athletes: Dietary Context, Tendon Adaptation, Tendinopathy, and Return-to-Sport Outcomes: A Critical Narrative Review",
+      "abstract": "Athletes use oral collagen during training and rehabilitation. We examined how background diet and comparator composition affect the interpretation of tendon and sport outcomes. We searched PubMed on 3 September 2026, supplemented by citation tracking and trial registries. This critical narrative review distinguished circulating markers, tendon measurements, symptoms and function, and sport participation. We assessed one randomized trial reported in a conference abstract as preliminary clinical evidence. Collagen and gelatin increased circulating collagen-associated amino acids. Some trials in healthy participants found greater gains in tendon cross-sectional area or stiffness with collagen, whereas others found similar changes with placebo. Regimens included 5 g daily and 30 g per training session two or three times weekly. Five of nine longer-term trials in the dietary audit reported quantitative three-day food records. Energy-matched carbohydrate controls provided less protein than collagen. In a 20-participant Achilles tendinopathy pilot, the mean three-month improvement in pain and function before crossover was 12.6 points with collagen and 5.3 with placebo on the Victorian Institute of Sports Assessment&ndash;Achilles scale. A conference abstract involving 36 male elite athletes with symptoms at different sites reported no significant between-group difference in pain during sport. Some tendon properties improved in healthy participants. Clinical benefit and superiority to other proteins remain uncertain. The studies provide no controlled estimate of earlier unrestrict…",
+      "authors": "Chun-Shyang Chang, Ru-Ping Lee, Wen-Tien Wu et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/124",
+      "url": "https://www.mdpi.com/2072-6643/19/1/131",
+      "image": "https://mdpi-res.com/nutrients/nutrients-19-00131/article_deploy/html/images/nutrients-19-00131-ag-550.jpg",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 19, Pages 129: Elevated Copper Chaperone for Superoxide Dismutase (CCS) Despite Adequate Copper Intake in Patients with GLUT1 Deficiency Syndrome on Ketogenic Therapy: An Exploratory Cross-Sectional Study",
+      "abstract": "Background/Objectives: Ketogenic therapy (KT) is the standard treatment for GLUT1 deficiency syndrome (GLUT1DS), but its relationship with copper intake, plasma copper levels and oxidative stress is unknown. We compared copper intake, plasma copper, and oxidative stress in patients with GLUT1DS on KT versus controls. Methods: This cross-sectional study included 15 patients and 15 sex- and age-matched controls (13 distinct controls). Copper intake was estimated from three 24-h dietary recalls, including formulas and supplements. Plasma copper, copper chaperone for superoxide dismutase 1 (CCS), total superoxide dismutase (SOD) activity, and malondialdehyde (MDA) were measured. Groups were compared with Mann&ndash;Whitney tests. Results: GLUT1DS patients had higher copper intake (median 1000 vs. 700 &micro;g/day; p = 0.003) and higher CCS (3.1 vs. 0.9 ng/mL; p = 0.007), whereas plasma copper (89.7 vs. 102.0 &micro;g/dL), SOD, and MDA did not differ. In patients, CCS correlated positively with MDA (exploratory). Conclusions: Patients on KT had higher copper intake and higher CCS than matched controls. All patients received KT, and none without it were included, so disease and treatment effects are inseparable. Elevated CCS is exploratory; whether it reflects tissue copper availability remains to be established; longitudinal studies with a non-KT comparison group and additional copper biomarkers are needed.",
+      "authors": "Valentina Parga, María Florencia Salazar, Rodrigo Pulgar et al.",
+      "published": "Dec 2026",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/19/1/129",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 123: Neurospora crassa Fermentation Enhances the Bioactive Profile and Healthy Aging Effects of Pomelo Seed Extract in Caenorhabditis elegans",
-      "abstract": "Background/Objectives: Aging is closely associated with oxidative stress and functional decline. Dietary interventions using plant-derived bioactive compounds offer a promising strategy for promoting healthy aging. Microbial fermentation can transform food-derived substrates and generate bioactive metabolites with potential benefits for host health. Pomelo seeds are rich in potentially bioactive constituents, yet their health-promoting potential after microbial fermentation remains poorly understood. Methods: This study investigated whether solid-state fermentation with Neurospora crassa (N. crassa) could remodel the metabolite profile of pomelo seed extract and enhance its health-promoting effects in Caenorhabditis elegans (C. elegans). Results: Initially, fermented pomelo seed extract (FPS) showed lower DPPH IC50 (0.631 vs. 1.161 mg/mL; 45.6% reduction) and ABTS+ IC50 (0.393 vs. 0.459 mg/mL, 14.4% reduction) than unfermented extract (UPS). Subsequently, FPS at 1 mg/mL extended mean lifespan in C. elegans by 21.16% versus the control and by 5.31% versus UPS and increased paraquat-stress survival by 36.79% versus the control; heat-stress survival, locomotor function, intestinal green autofluorescence, and antioxidant biomarkers were also improved. Finally, metabolomic analysis revealed that fermentation profoundly remodeled the extract, notably enriching putatively annotated dipeptides/tripeptides (Val-Arg, Gly-Phe) and the phenylpropanoid p-coumaraldehyde. Conclusions: Overall, these findings indicate that N. crassa fermentation induces metabolic remodeling of pomelo seed …",
-      "authors": "Runtao Li, Xiaoyu Lin, Tingyu Liang et al.",
+      "title": "Nutrients, Vol. 19, Pages 130: Long-Term Ketogenic Diet Alters Blood Fatty Acid Profiles Across Six Months in Sprague–Dawley Rats",
+      "abstract": "Background: Ketogenic diets (KDs) induce substantial metabolic adaptations, yet the effects of prolonged ketogenic feeding on fatty acid profiles remain incompletely understood. This study investigated changes in blood fatty acid composition during a six-month ketogenic intervention in healthy rats. Methods: Seventy-two male Sprague&ndash;Dawley rats were randomly allocated to the ketogenic diet (KD) group (75.4% of total energy derived from fat) or the control group (n = 36 per group), with 71 animals completing the study. Each dietary group comprised six independent time-point subgroups, in accordance with a 6-month duration of the experiment. Fatty acid concentrations and relative class proportions were determined by gas chromatography, alongside selected metabolic parameters. Results: KD-fed rats exhibited greater body weight from month 2 onward and higher blood glucose concentrations at month 4 (q &lt; 0.001), without significant between-group differences in circulating &beta;-hydroxybutyrate. KD feeding increased overall total fatty acid concentration and MUFA proportions at months 1&ndash;3 and 6. The most pronounced overall alterations included lower C15:0 and C23:0 and higher C18:1n-9 and C20:1 concentrations (all q &lt; 0.001). Among n-3 PUFAs, EPA concentrations were 37% lower (q = 0.002), whereas DHA concentrations were 39% higher (q = 0.007) in the KD group across the experimental period. Conclusions: Long-term ketogenic diet feeding was associated with substantial remodeling of the blood fatty acid profile, with distinct temporal patterns and heterogeneous res…",
+      "authors": "Joanna Palma, Marta Skórka-Majewicz, Wojciech Żwierełło et al.",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/123",
-      "image": "https://mdpi-res.com/nutrients/nutrients-19-00123/article_deploy/nutrients-19-00123-ag.jpg",
+      "url": "https://www.mdpi.com/2072-6643/19/1/130",
+      "image": "https://mdpi-res.com/nutrients/nutrients-19-00130/article_deploy/html/images/nutrients-19-00130-ag-550.jpg",
       "screen": "right"
     },
     {
-      "title": "Nutrients, Vol. 19, Pages 122: Omega-3 Fatty Acids and Depression in Women Across the Life Course: From Adolescence to Menopause",
-      "abstract": "Depression is substantially more prevalent in women than in men, and while psychosocial factors certainly play a role, this gap cannot be fully explained without considering biology. Across a woman&rsquo;s life, hormonal transitions create distinct windows of vulnerability through shared neuroendocrine and neuroinflammatory mechanisms. Omega-3 polyunsaturated fatty acids, particularly eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), have attracted growing interest as adjunctive interventions in depression. To our knowledge, however, no review has examined their role across distinct hormonal phases of the female life course. This narrative review addressed that gap by synthesizing the biological and clinical evidence on omega-3 fatty acids and depression across four reproductive life stages: puberty and adolescence, the reproductive years, pregnancy and the postpartum period, and perimenopause and menopause. On this basis, it formulates the hypothesis that treatment response may differ by hormonal phase. We further examine the biological mechanisms that may explain why these effects are particularly relevant in women, from how oestrogen shapes omega-3 metabolism to the interplay between hormonal fluctuations, neuroinflammation, HPA axis dysregulation, BDNF signalling and serotonergic transmission. The clinical picture that emerges is not consistent. The biological rationale is clearest in the perinatal and perimenopausal contexts, whereas findings from adolescence and the reproductive years are sparse and difficult to compare. Some perinatal and perimenopausal stu…",
-      "authors": "Patrizia Genini, Floriana De Cillis, Annamaria Cattaneo",
+      "title": "Nutrients, Vol. 19, Pages 128: Higher-Volume Continuous Training and High-Intensity Interval Training Lower Liver Fat and Elicit Distinct Hepatic Transcriptional Responses in Mice Fed a High-Fat Diet",
+      "abstract": "Background/Objectives: How continuous-training volume influences comparisons with high-intensity interval training (HIIT) in metabolic dysfunction-associated steatotic liver disease (MASLD) is unclear. We investigated whether longer continuous training and HIIT offer additional hepatic benefits during continued high-fat feeding and whether they share a transcriptional response. Methods: Male C57BL/6J mice fed a diet with 60% of energy from fat remained sedentary or underwent eight weeks of exercise. Relative to standard moderate-intensity continuous training (MICT), higher-volume MICT doubled running time at the same speed, and HIIT matched standard MICT for prescribed main-session distance. Sedentary control-diet mice provided a reference. We assessed metabolic outcomes and liver histology and performed RNA sequencing on 20 livers from 14 cages. Results: Relative to standard MICT, higher-volume MICT and HIIT each improved the same nine of 13 biochemical and morphometric outcomes, including hepatic triglyceride content. Mean Oil Red O-positive liver area was 22.0% with standard MICT, 9.7% with higher-volume MICT, and 10.6% with HIIT. The shared transcriptional signature comprised 200 genes meeting directional testing criteria with fitted expression closer to the control-diet mean. In the primary model, 159 genes differed between HIIT and higher-volume MICT. Gene-set enrichment showed relative enrichment of fatty acid metabolism in HIIT and xenobiotic metabolism in higher-volume MICT. Conclusions: Under continued high-fat feeding, both longer continuous training and interval…",
+      "authors": "Aozhe Wang, Haonan Tian",
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/122",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 19, Pages 121: GoldenBytes 2.0 the Feasibility and Preliminary Outcomes of a Technology Training and Nutrition Education Pilot Program for Rural-Community-Dwelling Older Adults",
-      "abstract": "Background/Objectives: GoldenBytes 2.0 is a community health program designed to address the challenges older adults (OAs) face in the digital age, particularly those living in rural areas with limited health services. Higher eHealth literacy is associated with positive health-promoting behaviors. Greater knowledge and adoption of health-promoting behaviors, like nutrition, can improve OA health and quality of life. The purpose of this study was to assess the program&rsquo;s feasibility and OAs&rsquo; satisfaction with the program, and to evaluate digital competence, eHealth and nutritional literacy, and diet quality. Methods: Participants lived in two rural New Jersey counties. OAs participated in 10+, 1 h student-led sessions at two public libraries. OAs completed a satisfaction survey and the following surveys both pre- and post-intervention: Digital Competence, eHealth Literacy Scale (eHEALS), Digital Dietary Literacy (DDL), Nutrition Literacy Scale (NHLS) and the Dietary Screening Tool (DST). Results: 39 OAs completed the study, with a mean age of 73 (74.35% were women). The completion rate was 88.64%, and 96.0% of OAs were satisfied with the program. Digital Competence (+8.99 &plusmn; 19.64, p = 0.007), eHEALS (+7.15 &plusmn; 6.63, p &le; 0.001), DDL (+2.26 &plusmn; 4.37, p = 0.003), and NHLS (+11.23 &plusmn; 9.62, p &lt; 0.001) scores increased significantly. After controlling for multiple comparisons, total DST scores remained significant. Conclusions: GoldenBytes 2.0 suggests that a library-based, intergenerational program may help support OAs in rural communities …",
-      "authors": "Dara Lyn LoBuono, Michael Milovich, Meagan Vermeulen et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/121",
+      "url": "https://www.mdpi.com/2072-6643/19/1/128",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -669,7 +669,7 @@
       "venue": "Science of the Total Environment",
       "feedName": "Lab Research",
       "citationCount": 10,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
@@ -699,86 +699,6 @@
       "researcher": {
         "name": "Iris Zohar",
         "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=YVQd-pwAAAAJ"
-      }
-    },
-    {
-      "title": "Effect of Quinoa Protein Concentrate in Particulate and Fibrillar Forms on the Physico-Chemical Properties of Quinoa Starch Gels",
-      "abstract": "The current study investigates the interactions between quinoa protein—both in particulate (protein concentrate, QPC) and fibrillar (QPF) forms—and quinoa starch (QS) gels, and how these interactions influence the thermal, pasting, and rheological properties of the gels. Gels were made by adding three different concentrations of QPC or QPF to a 10% QS dispersion (10, 25, and 50% w/w of starch). DSC results suggested an enhancement of amylopectin thermal stability and an acceleration of retrogradation upon a cooling stage by the addition of quinoa protein. FTIR spectra indicated that QS and QPC/QPF mostly interacted through hydrogen bonds. According to rheological measurements, in contrast to the increased G′ due to the addition of QPC (50%), only a slight increase in G′ was observed due to the addition of QPF (50%). Notably, this study is the first to directly compare the effects of QPC and QPF on starch gel properties, revealing that QPC markedly enhances gel elasticity. These findings highlight the potential application of the optimized quinoa starch-protein-based gels as functional ingredients in plant-based meat analogues, where improved textural and nutritional attributes are critical.",
-      "authors": "Shir Segev, Eden Eran-Nagar, G. Rytwo et al.",
-      "published": "2025",
-      "venue": "Food and Bioprocess Technology",
-      "feedName": "Lab Research",
-      "citationCount": 7,
-      "recentCitations": 2,
-      "quartile": "Q1",
-      "s2_paper_id": "034d8c4f0c0f5607a4e6727360aa5d7287e60d5b",
-      "url": "https://doi.org/10.1007/s11947-025-03873-y",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Ofir Benjamin",
-        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=FsjV0oIAAAAJ"
-      }
-    },
-    {
-      "title": "Relationships Between Chemical Compounds and Sensory Properties of Virgin Olive Oil in the US and Israel: Development of a Prediction Model for Defects",
-      "abstract": "Virgin olive oil (VOO) quality is defined by both chemical and sensory parameters. While the chemical parameters are objective and measured using instrument-based methods, sensory quality evaluation is based upon human panels, which can be subjective, have less repeatability, suffer from fatigue, and require long and costly training. Tasting biases could be minimized by a trained panel, but using humans as a testing instrument is inevitably prone to various psychological biases, stimulus-related factors, and carry-over effects. The objectives of this study were to evaluate instrumental methodologies that will assist the existing human panel in assessing the sensory characteristics of VOO and to develop chemistry-based predicting models for sensory properties in the oil using VOO samples originating from the US and Israel. Our results indicated that oil rancidity highly correlated with the contents of chemical components contents; 1-penten-3-one, 3-hexen-1-ol, (E)-2-pentanal, and 1-octen-3-ol are the major volatiles associated with rancidity defects (low concentrations of these compounds). Positive sensory attributes, such as fruitiness, correlated with 1- acetoxypinoresinol and hexanal, while bitterness correlated with pinoresinol, the aldehydic form of oleuropein aglycones, and the dialdehydic form of oleuropein aglycone. The random forest model suggested that luteolin, (E)-2-hexenal, 1-penten-3-one, and C18:0 are the most useful measurements in predicting the occurrence of sensory defects in the olive oil samples included. In other words, when these compounds are below or…",
-      "authors": "M. Calatayud, Xueqi Li, A. Dag et al.",
-      "published": "2024",
-      "venue": "Journal of Agricultural and Food Chemistry",
-      "feedName": "Lab Research",
-      "citationCount": 6,
-      "recentCitations": 0,
-      "quartile": "Q1",
-      "s2_paper_id": "2daf7bffd81d6b4f740d63bf18644047b1466c1f",
-      "url": "https://doi.org/10.1021/acs.jafc.4c06012",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Ofir Benjamin",
-        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=FsjV0oIAAAAJ"
-      }
-    },
-    {
-      "title": "Quality and Flavor of ‘Aliza’ Fruit: A Unique Pomelo × Mandarin Hybrid",
-      "abstract": "‘Aliza’ is a new pomelo × mandarin hybrid (Citrus maxima, cv. Red Chandler × Citrus reticulata, cv. Ora) developed by the Israeli citrus breeding program at the Volcani Institute. Here, we aimed to characterize the quality and flavor of ‘Aliza’ fruit as compared to other commercial citrus fruit, specifically pomelo (C. maxima), grapefruit (Citrus paradisi), orange (Citrus sinensis) and mandarin (C. reticulata). ‘Aliza’ fruits have a similar size as grapefruits, but have a thinner peel and a unique yellowish/golden color. ‘Aliza’ fruits are completely seedless and have especially high juice contents. They also have a unique, highly preferred flavor, characterized by high sweetness and moderate bitterness and acidity, with strong citrusy and tropical fruity aromas. Sensory analyses conducted with the aid of a trained panel and an electronic tongue revealed that the flavor of ‘Aliza’ fruits is different from the flavors of other citrus species. Consumer acceptance and preference tests revealed that ‘Aliza’ fruit are highly appreciated and favored. The aroma volatile profile of ‘Aliza’ fruit was somewhat similar to those of pomelo and grapefruit, but very different from those of orange and mandarin. Overall, ‘Aliza’ fruits can be distinguished from other citrus fruits by their unique color, high juice content and exceptional, unique flavor.",
-      "authors": "Hagar Pardo, A. Owoyemi, L. Goldenberg et al.",
-      "published": "2023",
-      "venue": "Horticulturae",
-      "feedName": "Lab Research",
-      "citationCount": 4,
-      "recentCitations": 0,
-      "quartile": null,
-      "s2_paper_id": "8fc9e49f80c03192aa54947839aa56e8d90f9d36",
-      "url": "https://doi.org/10.3390/horticulturae9040420",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Ofir Benjamin",
-        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=FsjV0oIAAAAJ"
-      }
-    },
-    {
-      "title": "Flavor release and stability comparison between nano and conventional emulsion as influenced by saliva",
-      "abstract": "Flavour release and emulsion stability depend on volatile organic compounds' environmental conditions, food microstructure, and physicochemical properties. The effect of pH (3.5 vs 7.0) and saliva addition on stability and flavour release from nano and conventional emulsions was investigated using particle size, charge and Lumisizer measurments. Larger particle sizes were observed at lower pressures and in saliva-containing emulsions. At 1700 bar, nano-emulsions (below 150 nm) were created at pH 3.5 and 7.0 including saliva-containing emulsions. As was clear from the creaming velocity measurements, saliva addition decreased the emulsion stability by reducing particle charges and increased viscosity by more than 50%, especially when prepared at pH 3.5 closer to the isoelectric point of the used emulsifier β-lactoglobulin (pH 5.2). (5.2). Flavour release from emulsions was measured at equilibrium using a phase ratio variation to determine partition coefficients and dynamically using an electronic nose. Partition coefficients of the flavour compounds for most conditions were two to four times lower in emulsions prepared at pH 7.0 than at pH 3.5 and in emulsions without saliva. Emulsions prepared with higher pressures showed stronger flavor release rates, while additional salvia dropped the release rate for ethyl acetate at pH 3.5. The physicochemical properties of flavour compounds, saliva addition and pH of emulsions influenced flavour release more than homogenization pressures. The potential in using nano-emulsions in food applications an be attributed higher stability and e…",
-      "authors": "O. Sanni, C. Lakemond, O. Benjamin",
-      "published": "2022",
-      "venue": "Journal of food science and technology",
-      "feedName": "Lab Research",
-      "citationCount": 13,
-      "recentCitations": 0,
-      "quartile": "Q1",
-      "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
-      "url": "https://doi.org/10.1007/s13197-022-05534-w",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Ofir Benjamin",
-        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=FsjV0oIAAAAJ"
       }
     },
     {
@@ -989,7 +909,7 @@
       "venue": "Brain, Behavior, & Immunity - Health",
       "feedName": "Lab Research",
       "citationCount": 22,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": null,
       "s2_paper_id": "e6bf6bc6dc39538aed6d5e9f0a2aad62f0702494",
       "url": "https://doi.org/10.1016/j.bbih.2024.100829",
@@ -1169,7 +1089,7 @@
       "venue": "Clean Technology",
       "feedName": "Lab Research",
       "citationCount": 2,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "15c76846e92aceb5369881927ee2bf9a91d232a6",
       "url": "https://doi.org/10.3390/cleantechnol5030043",

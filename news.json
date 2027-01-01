@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:13:06Z",
+  "updated": "2027-01-01T04:52:50Z",
   "items": [
     {
       "title": "Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip",
@@ -8,7 +8,7 @@
       "published": "Dec 2026",
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01477-z",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01477-z/MediaObjects/43016_2026_1477_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01477-z/MediaObjects/43016_2027_1477_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -18,7 +18,7 @@
       "published": "Dec 2026",
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01468-0",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01468-0/MediaObjects/43016_2026_1468_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01468-0/MediaObjects/43016_2027_1468_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -28,7 +28,7 @@
       "published": "Dec 2026",
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01466-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01466-2/MediaObjects/43016_2026_1466_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01466-2/MediaObjects/43016_2027_1466_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -38,7 +38,7 @@
       "published": "Dec 2026",
       "feedName": "Nature Food",
       "url": "https://www.nature.com/articles/s43016-026-01463-5",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01463-5/MediaObjects/43016_2026_1463_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs43016-026-01463-5/MediaObjects/43016_2027_1463_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -288,7 +288,7 @@
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01303-7",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01303-7/MediaObjects/41538_2026_1303_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01303-7/MediaObjects/41538_2027_1303_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -298,7 +298,7 @@
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01309-1",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01309-1/MediaObjects/41538_2026_1309_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01309-1/MediaObjects/41538_2027_1309_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -308,7 +308,7 @@
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01316-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01316-2/MediaObjects/41538_2026_1316_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01316-2/MediaObjects/41538_2027_1316_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -318,7 +318,7 @@
       "published": "Dec 2026",
       "feedName": "npj Science of Food",
       "url": "https://www.nature.com/articles/s41538-026-01340-2",
-      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01340-2/MediaObjects/41538_2026_1340_Fig1_HTML.png",
+      "image": "https://media.springernature.com/lw926/springer-static/image/art%3A10.1038%2Fs41538-026-01340-2/MediaObjects/41538_2027_1340_Fig1_HTML.png",
       "screen": "left"
     },
     {
@@ -522,6 +522,26 @@
       "screen": "right"
     },
     {
+      "title": "Nutrients, Vol. 19, Pages 140: Clinical Evidence on the Impact of Anti-Obesity Pharmacotherapy on Gut Microbiota and Gut Barrier Integrity: A Scoping Review",
+      "abstract": "Background: Obesity is associated with alterations in gut microbiota (GM) composition and impaired intestinal barrier function. While anti-obesity medications (AOMs) are increasingly used in clinical practice, their effects on the GM remain incompletely understood. Objectives: This scoping review aimed to map and synthesize the available evidence on the effects of FDA- and/or EMA-approved AOMs for long-term obesity treatment (orlistat, naltrexone/bupropion, liraglutide, semaglutide, tirzepatide, phentermine/topiramate, and orforglipron) on GM composition, microbiota-derived metabolites, and gut barrier integrity. Methods: A literature search was conducted using PubMed/Medline, Embase and the Cochrane Library online databases. All clinical studies involving individuals with overweight or obesity following obesity pharmacotherapy using AOMs, reporting outcomes related to GM or microbiota-related biomarkers, published by 18 December 2026 were considered. Studies were screened and extracted, with 33 reports meeting inclusion criteria. Data extraction included study and participant characteristics, intervention and comparator details, methods and outcomes related to GM, GM-derived metabolites and intestinal barrier function. Results: Of the 33 included records (29 distinct studies), 22 investigated liraglutide, fivesemaglutide, and five orlistat. One study involved a head-to-head comparison of semaglutide and tirzepatide. No eligible human studies were identified for orforglipron, naltrexone/bupropion, or phentermine/topiramate. GM outcomes were reported in 23 reports, microbiot…",
+      "authors": "Małgorzata Moszak, Joanna Michałowska, Marta Pelczyńska et al.",
+      "published": "Jan 2027",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/19/1/140",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
+      "title": "Nutrients, Vol. 19, Pages 139: Dietary Outcomes and Multidomain Mobile Health App Engagement in Inflammatory Arthritis: An Exploratory Observational Study",
+      "abstract": "Background: Lifestyle factors, including diet, are increasingly recognized as relevant to the management of inflammatory arthritis. However, access to individualized lifestyle counselling is limited by healthcare resources. Mobile applications incorporating artificial intelligence-assisted counselling may provide a scalable approach to support patients in modifying health-related behaviours. Objective: To explore the associations between engagement with lifestyle counselling modules delivered through a mobile application and dietary habits in patients with inflammatory arthritis. Methods: We assessed combined app usage data of a dedicated rheumatological, multimodal health app (MIDA app, Germany) of an observational cohort and real-life data in patients with inflammatory arthritis. We analysed data from 404 patients with inflammatory arthritis who had at least two eligible dietary assessments. Repeated MEDAS assessments were available for 161 participants, and repeated app-based food-frequency assessments were available for 325 participants; a total of 82 patients in these two groups overlapped. App engagement was quantified using the number of counselling modules completed with at least 60% adherence. Associations between module engagement and dietary outcomes were assessed using regression models adjusted for baseline dietary values in patients with complete data, along with sensitivity analyses for imputed data, or additional confounders. The analyses examined overall module use and selected lifestyle domains, including nutrition, physical activity, social support, relax…",
+      "authors": "Türker Kurt, Falk Schumacher, Martin Kleefisch et al.",
+      "published": "Jan 2027",
+      "feedName": "Nutrients (MDPI)",
+      "url": "https://www.mdpi.com/2072-6643/19/1/139",
+      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
+      "screen": "right"
+    },
+    {
       "title": "Nutrients, Vol. 19, Pages 138: Tracking Adherence to the Planetary Health Diet in Chinese Adults: Insights from the China Health and Nutrition Survey",
       "abstract": "Background: The Planetary Health Diet (PHD) promotes human health and environmental sustainability, yet its adoption in China, a country undergoing rapid nutrition transition, remains understudied. This study aimed to examine levels, trends, trajectories, and determinants of PHD adherence among Chinese adults. Methods: We conducted a secondary analysis of 55,717 observations from 18,516 adults across six waves of the China Health and Nutrition Survey (CHNS) (1997&ndash;2011). PHD scores (0&ndash;140) were calculated from three-day 24-h dietary recalls and household food inventories. Associations between demographic subgroups and PHD score were assessed using two-level models. Age, period, and cohort effects were examined with hierarchical cross-classified random-effects models. Group-based trajectory modeling was applied to identify trajectories of the PHD score. We further examined associations of socio-demographic, behavioral and health factors with PHD adherence in each survey and trajectory membership. Results: The age- and sex-standardized mean PHD score increased from 54.1 (1997) to 58.9 (2011), with upward trends across subgroups. Fruit, nuts, and dairy intakes remained below recommendations, whereas livestock and eggs exceeded them. Two trajectories were identified: Class 1 (89.3%) with lower but rising PHD scores, and Class 2 (10.7%) with higher but fluctuating scores, with the between-class gap narrowing by the final wave. Urban residence, higher income, higher education, and light occupational activity were associated with higher adherence and Class 2 membership.…",
       "authors": "Meng Chen, Weiyuan Yao, Haifeng Xu et al.",
@@ -538,26 +558,6 @@
       "published": "Dec 2026",
       "feedName": "Nutrients (MDPI)",
       "url": "https://www.mdpi.com/2072-6643/19/1/137",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 19, Pages 136: Taurine Regulates Glucolipid Metabolism and Inhibits M1 Polarization of Hepatic Macrophages in MASLD Mice",
-      "abstract": "Background: Metabolic dysfunction-associated steatotic liver disease (MASLD) represents a globally prevalent metabolic disorder with a rapidly rising disease burden, characterized by hepatic steatosis, systemic metabolic dysregulation, and chronic low-grade inflammation. Hepatic macrophage polarization toward the pro-inflammatory M1 phenotype, driven predominantly by lipotoxicity and gut-derived lipopolysaccharide (LPS), is recognized as a core pathogenic event underlying MASLD progression. Taurine is an endogenous sulfur-containing amino acid with well-documented anti-inflammatory and immunometabolic properties. However, the specific mechanisms underlying its regulatory effects on hepatic macrophage-mediated inflammation and the associated glucolipid metabolic reprogramming in the context of MASLD remain incompletely elucidated. Methods: Integrated in vivo and in vitro experiments were conducted in this study. For in vivo investigations, a murine MASLD model was established via 16-week high-fat diet feeding, and taurine was administered via drinking water. Hepatic function, serum lipid profiles, histopathological changes, macrophage accumulation, M1-associated marker levels, and untargeted liver metabolomics were systematically assessed. For in vitro studies, RAW264.7 macrophages were challenged with palmitic acid (PA) or LPS to induce lipotoxicity- and endotoxin-mediated inflammatory activation. Results: Our results showed that taurine administration significantly ameliorated hepatic steatosis and liver injury in MASLD mice, reduced hepatic macrophage infiltration, and do…",
-      "authors": "Wenke Sun, Jishuang San, Meichao Dai et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/136",
-      "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
-      "screen": "right"
-    },
-    {
-      "title": "Nutrients, Vol. 19, Pages 135: Age-Related Decline in Taste Perception in the Elderly: Mechanisms, Nutritional Consequences, and Clinical Implications",
-      "abstract": "Age-related gustatory decline may compromise food enjoyment, dietary quality, and nutritional status in older adults. This narrative review integrates mechanistic, clinical, and nutritional evidence on gustatory aging, with emphasis on modifiable contributors and individualized management. Meta-analyses indicate age-related differences in sweet, salty, and umami perception, whereas findings for bitter and sour remain less consistent. Experimental evidence implicates impaired taste-cell renewal, inflammatory remodeling, and altered neuroepithelial interactions, although their contributions to human presbygeusia remain incompletely established. We propose an integrative framework distinguishing local inflammatory mechanisms potentially impairing gustatory function from systemic neuroimmune mechanisms that may influence appetite independently of measurable taste loss. Modality-specific alterations may affect food preferences, dietary variety, and nutrient intake, but causal relationships with malnutrition, sarcopenia, and frailty remain uncertain. Subjective taste complaints show more consistent associations with appetite and dietary quality than objectively measured gustatory deficits do with malnutrition. Clinical management should combine sensory and nutritional assessments, identification of reversible contributors, and individualized dietary adaptations. Evidence supporting flavor enhancement and zinc supplementation remains heterogeneous. Future longitudinal studies and randomized trials should determine whether improvements in gustatory function translate into meaningfu…",
-      "authors": "Amel Zoubeyda Merzouk, Amira Sayed Khan, Aziz Hichami et al.",
-      "published": "Dec 2026",
-      "feedName": "Nutrients (MDPI)",
-      "url": "https://www.mdpi.com/2072-6643/19/1/135",
       "image": "https://mdpi-res.com/img/journals/nutrients-logo-social.png?4274a4476c57475f",
       "screen": "right"
     },
@@ -669,7 +669,7 @@
       "venue": "Science of the Total Environment",
       "feedName": "Lab Research",
       "citationCount": 10,
-      "recentCitations": 1,
+      "recentCitations": 0,
       "quartile": "Q1",
       "s2_paper_id": "716a87e9602f04f6b3d7fe6c3b411a15d1beaf4a",
       "url": "https://doi.org/10.1016/j.scitotenv.2024.174719",
@@ -762,26 +762,6 @@
       }
     },
     {
-      "title": "Flavor release and stability comparison between nano and conventional emulsion as influenced by saliva",
-      "abstract": "Flavour release and emulsion stability depend on volatile organic compounds' environmental conditions, food microstructure, and physicochemical properties. The effect of pH (3.5 vs 7.0) and saliva addition on stability and flavour release from nano and conventional emulsions was investigated using particle size, charge and Lumisizer measurments. Larger particle sizes were observed at lower pressures and in saliva-containing emulsions. At 1700 bar, nano-emulsions (below 150 nm) were created at pH 3.5 and 7.0 including saliva-containing emulsions. As was clear from the creaming velocity measurements, saliva addition decreased the emulsion stability by reducing particle charges and increased viscosity by more than 50%, especially when prepared at pH 3.5 closer to the isoelectric point of the used emulsifier β-lactoglobulin (pH 5.2). (5.2). Flavour release from emulsions was measured at equilibrium using a phase ratio variation to determine partition coefficients and dynamically using an electronic nose. Partition coefficients of the flavour compounds for most conditions were two to four times lower in emulsions prepared at pH 7.0 than at pH 3.5 and in emulsions without saliva. Emulsions prepared with higher pressures showed stronger flavor release rates, while additional salvia dropped the release rate for ethyl acetate at pH 3.5. The physicochemical properties of flavour compounds, saliva addition and pH of emulsions influenced flavour release more than homogenization pressures. The potential in using nano-emulsions in food applications an be attributed higher stability and e…",
-      "authors": "O. Sanni, C. Lakemond, O. Benjamin",
-      "published": "2022",
-      "venue": "Journal of food science and technology",
-      "feedName": "Lab Research",
-      "citationCount": 13,
-      "recentCitations": 0,
-      "quartile": "Q1",
-      "s2_paper_id": "435cee3aeeb4f44de0a7eef6197bce01a348c990",
-      "url": "https://doi.org/10.1007/s13197-022-05534-w",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Ofir Benjamin",
-        "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=FsjV0oIAAAAJ"
-      }
-    },
-    {
       "title": "New Analytical Approach to Quinolizidine Alkaloids and Their Assumed Biosynthesis Pathways in Lupin Seeds",
       "abstract": "Alkaloids play an essential role in protecting plants against herbivores. Humans can also benefit from the pharmacological effects of these compounds. Plants produce an immense variety of structurally different alkaloids, including quinolizidine alkaloids, a group of bi-, tri-, and tetracyclic compounds produced by Lupinus species. Various lupin species produce different alkaloid profiles. To study the composition of quinolizidine alkaloids in lupin seeds, we collected 31 populations of two wild species native to Israel, L. pilosus and L. palaestinus, and analyzed their quinolizidine alkaloid contents. Our goal was to study the alkaloid profiles of these two wild species to better understand the challenges and prospective uses of wild lupins. We compared their profiles with those of other commercial and wild lupin species. To this end, a straightforward method for extracting alkaloids from seeds and determining the quinolizidine alkaloid profile by LC–MS/MS was developed and validated in-house. For the quantification of quinolizidine alkaloids, 15 analytical reference standards were used. We used GC–MS to verify and cross-reference the identity of certain alkaloids for which no analytical standards were available. The results enabled further exploration of quinolizidine alkaloid biosynthesis. We reviewed and re-analyzed the suggested quinolizidine alkaloid biosynthesis pathway, including the relationship between the amino acid precursor l-lysine and the different quinolizidine alkaloids occurring in seeds of lupin species. Revealing alkaloid compositions and highlighting so…",
       "authors": "D. Namdar, Patrick P. J. Mulder, E. Ben-Simchon et al.",
@@ -802,29 +782,9 @@
       }
     },
     {
-      "title": "Valorization of Local Legumes and Nuts as Key Components of the Mediterranean Diet",
-      "abstract": "Legumes and nuts are components of high importance in the diet of many countries, mainly those in the Mediterranean region. They are also very versatile and culturally diverse foods found all over the world, acting as a basic protein source in certain countries. Their genetic diversity is needed to sustain the food supply and security for humans and livestock, especially because of the current loss of habitats, species, and genetic diversity worldwide, but also because of the ever present need to feed the increasing human population. Even though both legumes and nuts are considered as high-protein food and environmentally friendly crops, developed countries have lower consumption rates when compared to Asia or Africa. With a view to increasing the consumption of legumes and nuts, the objective of this review is to present the advantages on the use of autochthonous varieties from different countries around the world, thus providing a boost to the local market in the area. The consumption of these varieties could be helped by their use in ready-to-eat foods (RTE), which are now on the rise thanks to today’s fast-paced lifestyles and the search for more nutritious and sustainable foods. The versatility of legumes and nuts covers a wide range of possibilities through their use in plant-based dairy analogues, providing alternative-protein and maximal amounts of nutrients and bioactive compounds, potential plant-based flours for bakery and pasta, and added-value traditional RTE meals. For this reason, information about legume and nut nutrition could possibly increase its acceptan…",
-      "authors": "Israel Hernández-López, J. Ortiz-Solà, C. Alamprese et al.",
-      "published": "2022",
-      "venue": "Foods",
-      "feedName": "Lab Research",
-      "citationCount": 44,
-      "recentCitations": 1,
-      "quartile": "Q2",
-      "s2_paper_id": "58107c8058774580a57d044f21566325035de229",
-      "url": "https://doi.org/10.3390/foods11233858",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Loai Basheer",
-        "photo": "media/photos/loai_basheer.png"
-      }
-    },
-    {
       "title": "Dictated cell adhesion and migration using microfluidic-controlled synthetic hydrogels exhibiting programmable viscoelasticities.",
       "abstract": "Mechanosensing interactions between the extracellular matrix (ECM) and the intracellular cytoskeleton are fundamental to cellular functions such as motility, proliferation, and adhesion, driven by the dynamic, bidirectional, tension-regulated maturation of focal adhesion (FA) sites. We demonstrate that native mechanosensing interactions and their downstream functions are precisely controlled using synthetic hydrogels. We introduce a microfluidic-assisted synthesis of imine-crosslinked hyaluronic acid-gelatin copolymer hydrogels (HAG), enabling controlled, predefined gradient viscoelasticity. Specifically, three native tissues (muscle, epidermis, and cartilage)-mimicking HAG hydrogels were prepared, matching their effective Young's modulus (Ymod) and stress relaxation time (τ1/2). Enhanced cell spreading and directional cell migration are observed, with a preference for substrates with tissue-matching viscoelasticity. These mechanosensing reactions are confirmed by traction force microscopy, revealing a tight correlation between native tissue mechano-properties and the hydrogel viscoelastic parameters. We demonstrate that the signaling efficacies of the FAK and associated YAP/TAZ pathways, central regulators of FA formation and cell migration, are tuned by substrate tissue-matching viscoelasticity. We implement these preprogrammed viscoelastic gradient hydrogels as spatiotemporal cell-separation matrices, enabling viscoelasticity-driven migration of binary cell mixtures. This work provides a potent platform for studying cell-material interactions, offering significant potent…",
-      "authors": "Haochen Yang, Ziyuan Li, Gilad Davidson-Rozenfeld et al.",
+      "authors": "Haochen Yang, Zi-Yuan Li, Gilad Davidson-Rozenfeld et al.",
       "published": "2026",
       "venue": "Journal of materials chemistry. B",
       "feedName": "Lab Research",
@@ -929,7 +889,7 @@
       "venue": "BMC Medical Education",
       "feedName": "Lab Research",
       "citationCount": 4,
-      "recentCitations": 2,
+      "recentCitations": 1,
       "quartile": "Q1",
       "s2_paper_id": "5ee7aceac233a82917e92f646d2284fffcfd28b2",
       "url": "https://doi.org/10.1186/s12909-025-07674-x",
@@ -1193,46 +1153,6 @@
       "quartile": "Q1",
       "s2_paper_id": "24b00441179d960e6384e16a6b767b5f7c14a478",
       "url": "https://doi.org/10.5194/acp-23-4881-2023",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Giora Rytwo",
-        "photo": "media/photos/giora_rytwo.jpg"
-      }
-    },
-    {
-      "title": "Carbamazepine Removal by Clay-Based Materials Using Adsorption and Photodegradation",
-      "abstract": "Carbamazepine (CBZ) is one of the most common emerging contaminants released to the aquatic environment through domestic and pharmaceutical wastewater. Due to its high persistence through conventional degradation treatments, CBZ is considered a typical indicator for anthropogenic activities. This study tested the removal of CBZ through two different clay-based purification techniques: adsorption of relatively large concentrations (20–500 μmol L−1) and photocatalysis of lower concentrations (<20 μmol L−1). The sorption mechanism was examined by FTIR measurements, exchangeable cations released, and colloidal charge of the adsorbing clay materials. Photocatalysis was performed in batch experiments under various conditions. Despite the neutral charge of carbamazepine, the highest adsorption was observed on negatively charged montmorillonite-based clays. Desorption tests indicate that adsorbed CBZ is not released by washing. The adsorption/desorption processes were confirmed by ATR-FTIR analysis of the clay-CBZ particles. A combination of synthetic montmorillonite or hectorite with low H2O2 concentrations under UVC irradiation exhibits efficient homo-heterogeneous photodegradation at μM CBZ levels. The two techniques presented in this study suggest solutions for both industrial and municipal wastewater, possibly enabling water reuse.",
-      "authors": "Ilil Levakov, Yuval Shahar, G. Rytwo",
-      "published": "2022",
-      "venue": "Water",
-      "feedName": "Lab Research",
-      "citationCount": 8,
-      "recentCitations": 0,
-      "quartile": "Q1",
-      "s2_paper_id": "ac6397222c96e268d9875d49caffce160835579a",
-      "url": "https://doi.org/10.3390/w14132047",
-      "image": "",
-      "screen": "both",
-      "lab_paper": true,
-      "researcher": {
-        "name": "Giora Rytwo",
-        "photo": "media/photos/giora_rytwo.jpg"
-      }
-    },
-    {
-      "title": "Comment on egusphere-2022-526",
-      "abstract": "Abstract. Smectites, like other clay minerals, have been shown to promote ice nucleation in immersion freezing mode and likely contribute to the population of ice nucleating particles (INPs) in the atmosphere. Smectites are layered aluminosilicates, which form platelets that depending on composition might swell or even delaminate in water by intercalation of water molecules between their layers. They comprise among others montmorillonites, hectorites, beidellites, and nontronites. In this study, we investigate the ice nucleation (IN) activity of a variety of natural and synthetic smectite samples with different exchangeable cations. The montmorillonites STx-1b and SAz-1, the nontronite SWa-1, and the hectorite SHCa-1 are all rich in Ca2+ as the exchangeable cation, the bentonite MX-80 is rich in Na+ with a minor contribution of Ca2+, the synthetic Laponite is a pure Na+ smectite. The bentonite SAu-1 is rich in Mg2+ with a minor contribution of Na+, and the synthetic interstratified mica-montmorillonite Barasym carries NH4+ as the exchangeable cation. In emulsion freezing experiments, all samples except Laponite exhibited one or two heterogeneous freezing peaks with onsets between 239 K and 248 K and a quite large variation in IN activity, yet without clear correlation with the exchangeable cation, with the type of smectite, or with mineralogical impurities in the samples. To further investigate the role of the exchangeable cation, we performed ion exchange experiments. Replacing NH4+ with Ca2+ in Barasym reduced its IN activity to the one of other Ca-rich montmorillonites. …",
-      "authors": "Amit Kumar, Kristian Klumpp, Chen Barak et al.",
-      "published": "2022",
-      "venue": "",
-      "feedName": "Lab Research",
-      "citationCount": 0,
-      "recentCitations": 0,
-      "quartile": null,
-      "s2_paper_id": "d2f58630c5b33511a9ff3fe822b2154de726bbcb",
-      "url": "https://doi.org/10.5194/egusphere-2022-526-rc1",
       "image": "",
       "screen": "both",
       "lab_paper": true,
